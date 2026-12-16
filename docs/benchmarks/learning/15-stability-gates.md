@@ -9,6 +9,6 @@ seeds et du maintien du holdout fermé pour un candidat instable.
 
 **Décision.** Seuils gelés ; ne pas les optimiser sur le holdout.
 
-Source logicielle : [tests des règles et du maintien du holdout fermé](../../../tests/test_overfitting_control.py).
+Source logicielle : [tests des règles et du maintien du holdout fermé](../../../tests/training/test_overfitting_control.py).
 
 Protocole commun : [conventions et limites](README.md).

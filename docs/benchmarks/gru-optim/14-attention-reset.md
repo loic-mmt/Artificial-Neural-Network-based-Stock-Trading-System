@@ -12,4 +12,4 @@ L'attention gagne en Sharpe dans 3/9 paires face au natif et 3/9 face au manuel.
 
 Je garde la cellule native. Le reset attention n'apporte pas de gain moyen et ajoute environ 14 % de paramètres ainsi qu'un déroulement moins optimisé. Cette adaptation locale ne reproduit pas le MCI-GRU complet. Holdout fermé, fills réels non testés.
 
-Sources : [27 résultats](../../../artifacts/comparisons/gru-optim/14-attention-reset-post-open/results.json), [équations et lancement](../../plan/attention-reset-post-open.md).
+Sources : [27 résultats](../../../artifacts/comparisons/gru-optim/14-attention-reset-post-open/results.json), [équations et lancement](../../plan/training/attention-reset-post-open.md).

@@ -34,11 +34,11 @@ Protocole : [learning improvements](benchmarks/learning/README.md).
 
 | Benchmark | Conclusion | Détail |
 | --- | --- | --- |
-| Comparaison initiale M0 à M3 | Triple Barrier devient la piste principale. Le décalage labels parfaits/modèle motive le travail sur l'apprentissage. | [Labels et modèles](benchmarks/label-methods.md) |
-| Qualité des labels US, sans entraînement | Triple-barrier fragmenté visuellement, intraday plus coûteux en turnover, volatilité plus persistante. L'irrégularité ne prouve pas l'inapprenabilité. | [Qualité des labels](benchmarks/label-quality-us.md) |
-| Labels/losses US après l'open, 99 entraînements | Intraday pénalisé par les frais, inversion non retenue. Overnight : CE volatilité au signe +42,81 %, financière +35,48 %, buy-and-hold +58,62 %. Les hybrides ne diversifient pas réellement les décisions. Cette étude motive S0-S3 ; holdout fermé. | [Résultats et décisions](benchmarks/us-label-loss-post-open.md) |
-| États de trade S0-S3, 72 entraînements | Financière S3 au signe +51,15 %, Sharpe 0,961, mais aucune trajectoire ne dépasse buy-and-hold en rendement. Gain surtout long/exposition ; CE au signe instable et shorts prolongés encore présents. Cette étude motive les contrôles de gradients et la spécialisation short. | [Résultats et suite](benchmarks/us-trade-state-overnight.md) |
-| Spécialisation short, 81 fits | Deux GRU financiers : +48,39 % continu, +52,39 % binaire, mais gain fragile et shorts moyens perdants. Long/Flat gelé gagne dans 159/162 comparaisons ; meilleur Long/Flat fermé +55,47 %, sous always-long +58,62 %. Pas de nouveau défaut ; holdout fermé. | [Analyse des shorts](benchmarks/us-short-decisions.md) |
+| Comparaison initiale M0 à M3 | Triple Barrier devient la piste principale. Le décalage labels parfaits/modèle motive le travail sur l'apprentissage. | [Labels et modèles](benchmarks/labels/label-methods.md) |
+| Qualité des labels US, sans entraînement | Triple-barrier fragmenté visuellement, intraday plus coûteux en turnover, volatilité plus persistante. L'irrégularité ne prouve pas l'inapprenabilité. | [Qualité des labels](benchmarks/labels/label-quality-us.md) |
+| Labels/losses US après l'open, 99 entraînements | Intraday pénalisé par les frais, inversion non retenue. Overnight : CE volatilité au signe +42,81 %, financière +35,48 %, buy-and-hold +58,62 %. Les hybrides ne diversifient pas réellement les décisions. Cette étude motive S0-S3 ; holdout fermé. | [Résultats et décisions](benchmarks/labels/us-label-loss-post-open.md) |
+| États de trade S0-S3, 72 entraînements | Financière S3 au signe +51,15 %, Sharpe 0,961, mais aucune trajectoire ne dépasse buy-and-hold en rendement. Gain surtout long/exposition ; CE au signe instable et shorts prolongés encore présents. Cette étude motive les contrôles de gradients et la spécialisation short. | [Résultats et suite](benchmarks/trading/us-trade-state-overnight.md) |
+| Spécialisation short, 81 fits | Deux GRU financiers : +48,39 % continu, +52,39 % binaire, mais gain fragile et shorts moyens perdants. Long/Flat gelé gagne dans 159/162 comparaisons ; meilleur Long/Flat fermé +55,47 %, sous always-long +58,62 %. Pas de nouveau défaut ; holdout fermé. | [Analyse des shorts](benchmarks/trading/us-short-decisions.md) |
 | 01. Baseline | GRU gagne en macro-F1. Pas de preuve de rentabilité robuste. | [01](benchmarks/learning/01-baseline.md) |
 | 02. Estimateur | `rolling_std` en classification initiale ; ATR challenger financier. | [02](benchmarks/learning/02-volatility-estimator.md) |
 | 03. Barrières | `0.75/0.75`. Les branches macro-F1/PnL sont identiques, pas deux réplications. | [03](benchmarks/learning/03-profit-stop-barriers.md) |
@@ -86,39 +86,39 @@ Protocole : [GRU optim](benchmarks/gru-optim/README.md). Numérotation indépend
 
 | Benchmark | Conclusion | Détail |
 | --- | --- | --- |
-| 72 entraînements, 143 actions | Plus de rendement brut GNN, mais plus d'exposition. GRU meilleur Sharpe moyen. | [US](benchmarks/us-relational-market-benchmark.md) |
-| Exposition égale | Le gain de rendement GNN persiste, mais identité fait presque aussi bien. Pas d'alpha relationnel démontré. | [Comparaison](benchmarks/us-exposure-comparison.md) |
-| Interaction features/gate | 108/108 terminés. Cap32 conservé, gate désactivé par défaut ; identité32 + marché challenger fragile. Pas d'avantage relationnel stable. | [Résultats](benchmarks/us-feature-gate-interaction.md) |
-| Diagnostic GRU32 avec traces | 9/9 terminés. Optimisation numérique fonctionne, mais solutions très dépendantes des seeds. Shorts présents ; AAPL reste short environ trois ans dans un checkpoint. Loss financière sans imitation des labels ni sortie triple-barrier imposée. | [Diagnostic](benchmarks/gru-learning-diagnostics.md) |
+| 72 entraînements, 143 actions | Plus de rendement brut GNN, mais plus d'exposition. GRU meilleur Sharpe moyen. | [US](benchmarks/gnn/us-relational-market-benchmark.md) |
+| Exposition égale | Le gain de rendement GNN persiste, mais identité fait presque aussi bien. Pas d'alpha relationnel démontré. | [Comparaison](benchmarks/gnn/us-exposure-comparison.md) |
+| Interaction features/gate | 108/108 terminés. Cap32 conservé, gate désactivé par défaut ; identité32 + marché challenger fragile. Pas d'avantage relationnel stable. | [Résultats](benchmarks/gnn/us-feature-gate-interaction.md) |
+| Diagnostic GRU32 avec traces | 9/9 terminés. Optimisation numérique fonctionne, mais solutions très dépendantes des seeds. Shorts présents ; AAPL reste short environ trois ans dans un checkpoint. Loss financière sans imitation des labels ni sortie triple-barrier imposée. | [Diagnostic](benchmarks/training/gru-learning-diagnostics.md) |
 
 ## Sentiment news
 
 | Benchmark | Conclusion | Détail |
 | --- | --- | --- |
-| Pilote RSS et FinBERT | Collecte, scoring et exports vérifiés sur 409 articles ; validation technique, sans conclusion de PnL. | [RSS](benchmarks/news-sentiment-rss-pilot.md) |
-| FNSPID, 53 actions et cinq permutations | 81 entraînements terminés. Les cinq mélanges dépassent l'original en Sharpe moyen ; avantage du neutralisé fragile, positif seulement sur 4/9 couples. Pas d'apport robuste de polarité démontré. | [FNSPID](benchmarks/news-sentiment-fnspid.md) |
+| Pilote RSS et FinBERT | Collecte, scoring et exports vérifiés sur 409 articles ; validation technique, sans conclusion de PnL. | [RSS](benchmarks/news-sentiment/news-sentiment-rss-pilot.md) |
+| FNSPID, 53 actions et cinq permutations | 81 entraînements terminés. Les cinq mélanges dépassent l'original en Sharpe moyen ; avantage du neutralisé fragile, positif seulement sur 4/9 couples. Pas d'apport robuste de polarité démontré. | [FNSPID](benchmarks/news-sentiment/news-sentiment-fnspid.md) |
 
 ## MT5 et portefeuille
 
 | Test | Conclusion | Détail |
 | --- | --- | --- |
-| France, statique puis walk-forward | Réentraînement par blocs de 20 séances, pas quotidien. Le signe améliore ce test France. | [France](benchmarks/mt5-france.md) |
-| US, walk-forward | Le signe à 100 % reste perdant : l'écart n'est pas seulement dû aux quantités. | [US](benchmarks/mt5-us.md) |
-| Décodages | Seuil de confiance sélectionné sur validation meilleur dans ce test. | [Décodages](benchmarks/mt5-decoders.md) |
-| Fréquences 5/10/20/40/60 | 40 meilleur score brut, 10 drawdown plus faible, 60 sans confirmation. Une seule période/seed. | [Fréquences](benchmarks/mt5-retraining.md) |
-| Régime et shorts | Gain surtout dû au retrait des shorts en période haussière. Régime baissier non validé. | [Régime](benchmarks/market-regime-short-filter.md) |
-| Tickers | Erreurs de direction/timing, pas seulement coûts ou volatilité. Pas de blacklist a posteriori. | [Diagnostic](benchmarks/us-ticker-diagnostics.md) |
-| Allocation | Égale entre actifs non FLAT. Sizing par performances et inversion après pertes non validés. | [Allocation](benchmarks/mt5-allocation.md) |
-| Live | Publication journalière disponible. Filtrer les 106 Sharpes positifs reste exploratoire. | [Live](benchmarks/mt5-live.md) |
+| France, statique puis walk-forward | Réentraînement par blocs de 20 séances, pas quotidien. Le signe améliore ce test France. | [France](benchmarks/trading/mt5-france.md) |
+| US, walk-forward | Le signe à 100 % reste perdant : l'écart n'est pas seulement dû aux quantités. | [US](benchmarks/trading/mt5-us.md) |
+| Décodages | Seuil de confiance sélectionné sur validation meilleur dans ce test. | [Décodages](benchmarks/trading/mt5-decoders.md) |
+| Fréquences 5/10/20/40/60 | 40 meilleur score brut, 10 drawdown plus faible, 60 sans confirmation. Une seule période/seed. | [Fréquences](benchmarks/trading/mt5-retraining.md) |
+| Régime et shorts | Gain surtout dû au retrait des shorts en période haussière. Régime baissier non validé. | [Régime](benchmarks/training/market-regime-short-filter.md) |
+| Tickers | Erreurs de direction/timing, pas seulement coûts ou volatilité. Pas de blacklist a posteriori. | [Diagnostic](benchmarks/training/us-ticker-diagnostics.md) |
+| Allocation | Égale entre actifs non FLAT. Sizing par performances et inversion après pertes non validés. | [Allocation](benchmarks/trading/mt5-allocation.md) |
+| Live | Publication journalière disponible. Filtrer les 106 Sharpes positifs reste exploratoire. | [Live](benchmarks/trading/mt5-live.md) |
 
 ## Trading
 
 | Test | Conclusion | Détail |
 | --- | --- | --- |
-| Premier replay OHLC | Le paquet de règles réduit presque toute l'exposition. Son petit drawdown n'est pas un gain de qualité du signal. | [Replay](benchmarks/trading-initial-replay.md) |
-| TP, durée, SL et trailing | Certaines règles bloquent presque toute réentrée. Les modifier change aussi exposition et frais. | [Sorties](benchmarks/trading-exit-ablation.md) |
-| Ornstein-Uhlenbeck | Pas de gain robuste, peu de fits admissibles, fragilité aux coûts. Désactivé. | [OU](benchmarks/trading-ou-validation.md) |
+| Premier replay OHLC | Le paquet de règles réduit presque toute l'exposition. Son petit drawdown n'est pas un gain de qualité du signal. | [Replay](benchmarks/trading/trading-initial-replay.md) |
+| TP, durée, SL et trailing | Certaines règles bloquent presque toute réentrée. Les modifier change aussi exposition et frais. | [Sorties](benchmarks/trading/trading-exit-ablation.md) |
+| Ornstein-Uhlenbeck | Pas de gain robuste, peu de fits admissibles, fragilité aux coûts. Désactivé. | [OU](benchmarks/trading/trading-ou-validation.md) |
 
 Le trading reste une couche optionnelle, séparée du modèle. Après tout changement de décodage ou de sizing, je recalcule coûts et turnover.
 
-Les prochaines étapes sont dans [plan](plan/README.md), le fonctionnement du code dans [src](src/README.md). Les sources scientifiques sont dans [papers](papers/).
+Les prochaines étapes sont dans [plan](plan/README.md), le fonctionnement du code dans [src](src/README.md). Les sources scientifiques sont référencées sous `docs/papers/`, absent de ce checkout.

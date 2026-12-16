@@ -16,4 +16,4 @@ L'attention entre actions ne bat son contrôle sur soi qu'en 4/9 paires, en Shar
 
 Univers fixe de dix tickers, holdout fermé. StockMixer apprend par place de ticker : ce test ne prouve pas une généralisation à un autre univers. Les résultats du témoin sont proches, mais pas identiques à ceux du pilote 11 ; je compare les variantes à leur propre témoin.
 
-Sources : [45 résultats](../../../artifacts/comparisons/gru-optim/12-stock-mixer-post-open/results.json), [protocole et lancement](../../plan/stock-mixer-post-open.md).
+Sources : [45 résultats](../../../artifacts/comparisons/gru-optim/12-stock-mixer-post-open/results.json), [protocole et lancement](../../plan/training/stock-mixer-post-open.md).

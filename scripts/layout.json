@@ -1,0 +1,241 @@
+{
+  "version": 2,
+  "non_argument_entrypoints": [
+    "scripts/labels/compare_labels_vs_buyhold.py",
+    "scripts/training/run_single_ticker.py",
+    "scripts/training/run_single_ticker_features.py",
+    "scripts/training/run_single_ticker_long_short.py",
+    "scripts/training/run_single_ticker_long_short_features.py",
+    "scripts/training/run_multi_ticker.py",
+    "scripts/training/run_multi_ticker_long_short.py"
+  ],
+  "strategy": "Physical domain CLI implementations; legacy root commands and adapters removed.",
+  "completed_blocks": [
+    "labels",
+    "trading",
+    "visualization",
+    "gnn",
+    "training",
+    "features",
+    "models",
+    "core"
+  ],
+  "blocks": {
+    "labels": {
+      "scripts": {
+        "scripts/analyze_labels.py": "scripts/labels/analyze_labels.py",
+        "scripts/compare_labels_vs_buyhold.py": "scripts/labels/compare_labels_vs_buyhold.py",
+        "scripts/plot_ticker_labels.py": "scripts/labels/plot_ticker_labels.py",
+        "scripts/run_label_gridsearch.py": "scripts/labels/run_label_gridsearch.py",
+        "scripts/run_label_loss_benchmark.py": "scripts/labels/run_label_loss_benchmark.py",
+        "scripts/run_oracle_labels.py": "scripts/labels/run_oracle_labels.py"
+      },
+      "tests": {
+        "tests/test_labels.py": "tests/labels/test_labels.py",
+        "tests/test_breakout_m0.py": "tests/labels/test_breakout_m0.py",
+        "tests/test_forward_return_m1.py": "tests/labels/test_forward_return_m1.py",
+        "tests/test_volatility_position_m2.py": "tests/labels/test_volatility_position_m2.py",
+        "tests/test_triple_barrier_m3.py": "tests/labels/test_triple_barrier_m3.py",
+        "tests/test_triple_barrier_estimators.py": "tests/labels/test_triple_barrier_estimators.py",
+        "tests/test_intraday_return_labels.py": "tests/labels/test_intraday_return_labels.py",
+        "tests/test_label_benchmark.py": "tests/labels/test_label_benchmark.py",
+        "tests/test_label_diagnostics.py": "tests/labels/test_label_diagnostics.py",
+        "tests/test_label_loss_benchmark.py": "tests/labels/test_label_loss_benchmark.py",
+        "tests/test_label_loss_evaluation.py": "tests/labels/test_label_loss_evaluation.py",
+        "tests/test_label_loss_trainer.py": "tests/labels/test_label_loss_trainer.py",
+        "tests/test_plot_ticker_labels.py": "tests/labels/test_plot_ticker_labels.py"
+      },
+      "docs": {
+        "docs/src/label-diagnostics.md": "docs/src/labels/label-diagnostics.md",
+        "docs/src/label-loss-benchmark.md": "docs/src/labels/label-loss-benchmark.md",
+        "docs/plan/plan-benchmark-labels.md": "docs/plan/labels/plan-benchmark-labels.md",
+        "docs/benchmarks/label-methods.md": "docs/benchmarks/labels/label-methods.md",
+        "docs/benchmarks/label-quality-us.md": "docs/benchmarks/labels/label-quality-us.md",
+        "docs/benchmarks/us-label-loss-post-open.md": "docs/benchmarks/labels/us-label-loss-post-open.md"
+      }
+    },
+    "trading": {
+      "scripts": {
+        "scripts/run_trading_backtest.py": "scripts/trading/run_trading_backtest.py",
+        "scripts/validate_trading_ou.py": "scripts/trading/validate_trading_ou.py",
+        "scripts/run_trade_state_benchmark.py": "scripts/trading/run_trade_state_benchmark.py",
+        "scripts/run_trade_state_gradient_benchmark.py": "scripts/trading/run_trade_state_gradient_benchmark.py",
+        "scripts/run_short_decision_benchmark.py": "scripts/trading/run_short_decision_benchmark.py"
+      },
+      "tests": {
+        "tests/test_backtest_layers.py": "tests/trading/test_backtest_layers.py",
+        "tests/test_position_decoders.py": "tests/trading/test_position_decoders.py",
+        "tests/test_trading_module.py": "tests/trading/test_trading_module.py",
+        "tests/test_trading_ou.py": "tests/trading/test_trading_ou.py",
+        "tests/test_trade_state_benchmark.py": "tests/trading/test_trade_state_benchmark.py",
+        "tests/test_trade_state_gradients.py": "tests/trading/test_trade_state_gradients.py",
+        "tests/test_short_decision_benchmark.py": "tests/trading/test_short_decision_benchmark.py"
+      },
+      "docs": {
+        "docs/src/trading-module.md": "docs/src/trading/trading-module.md",
+        "docs/src/trading-ou.md": "docs/src/trading/trading-ou.md",
+        "docs/src/trade-state-benchmark.md": "docs/src/trading/trade-state-benchmark.md",
+        "docs/src/trade-state-gradients.md": "docs/src/trading/trade-state-gradients.md",
+        "docs/src/short-decision-benchmark.md": "docs/src/trading/short-decision-benchmark.md",
+        "docs/plan/trade-state-overnight.md": "docs/plan/trading/trade-state-overnight.md",
+        "docs/plan/trade-state-gradients.md": "docs/plan/trading/trade-state-gradients.md",
+        "docs/plan/short-decision-benchmark.md": "docs/plan/trading/short-decision-benchmark.md",
+        "docs/benchmarks/trading-initial-replay.md": "docs/benchmarks/trading/trading-initial-replay.md",
+        "docs/benchmarks/trading-exit-ablation.md": "docs/benchmarks/trading/trading-exit-ablation.md",
+        "docs/benchmarks/trading-ou-validation.md": "docs/benchmarks/trading/trading-ou-validation.md",
+        "docs/benchmarks/us-trade-state-overnight.md": "docs/benchmarks/trading/us-trade-state-overnight.md",
+        "docs/benchmarks/us-short-decisions.md": "docs/benchmarks/trading/us-short-decisions.md",
+        "docs/benchmarks/mt5-allocation.md": "docs/benchmarks/trading/mt5-allocation.md",
+        "docs/benchmarks/mt5-decoders.md": "docs/benchmarks/trading/mt5-decoders.md",
+        "docs/benchmarks/mt5-france.md": "docs/benchmarks/trading/mt5-france.md",
+        "docs/benchmarks/mt5-live.md": "docs/benchmarks/trading/mt5-live.md",
+        "docs/benchmarks/mt5-retraining.md": "docs/benchmarks/trading/mt5-retraining.md",
+        "docs/benchmarks/mt5-us.md": "docs/benchmarks/trading/mt5-us.md"
+      }
+    },
+    "visualization": {
+      "scripts": {
+        "scripts/run_visualization.py": "scripts/visualization/run_visualization.py"
+      },
+      "tests": {
+        "tests/test_visualization_analytics.py": "tests/visualization/test_visualization_analytics.py",
+        "tests/test_visualization_app.py": "tests/visualization/test_visualization_app.py",
+        "tests/test_visualization_charts.py": "tests/visualization/test_visualization_charts.py",
+        "tests/test_visualization_cli.py": "tests/visualization/test_visualization_cli.py",
+        "tests/test_visualization_data.py": "tests/visualization/test_visualization_data.py"
+      },
+      "docs": {
+        "docs/src/visualization.md": "docs/src/visualization/visualization.md"
+      }
+    },
+    "gnn": {
+      "scripts": {
+        "scripts/run_gnn_graph_comparison.py": "scripts/gnn/run_gnn_graph_comparison.py",
+        "scripts/run_market_gru_comparison.py": "scripts/gnn/run_market_gru_comparison.py",
+        "scripts/run_us_multimodal_study.py": "scripts/gnn/run_us_multimodal_study.py",
+        "scripts/compare_us_multimodal_study.py": "scripts/gnn/compare_us_multimodal_study.py",
+        "scripts/diagnose_gnn_fusion.py": "scripts/gnn/diagnose_gnn_fusion.py",
+        "scripts/diagnose_gnn_information.py": "scripts/gnn/diagnose_gnn_information.py",
+        "scripts/run_us_gnn_market_benchmark.sh": "scripts/gnn/run_us_gnn_market_benchmark.sh"
+      },
+      "tests": {
+        "tests/test_causal_graphs.py": "tests/gnn/test_causal_graphs.py",
+        "tests/test_graph_ablation.py": "tests/gnn/test_graph_ablation.py",
+        "tests/test_graph_artifacts_p0.py": "tests/gnn/test_graph_artifacts_p0.py",
+        "tests/test_graph_fusion_diagnostic.py": "tests/gnn/test_graph_fusion_diagnostic.py",
+        "tests/test_graph_information.py": "tests/gnn/test_graph_information.py",
+        "tests/test_graph_replay_p0.py": "tests/gnn/test_graph_replay_p0.py",
+        "tests/test_market_gru_ablation.py": "tests/gnn/test_market_gru_ablation.py",
+        "tests/test_multimodal_branches.py": "tests/gnn/test_multimodal_branches.py",
+        "tests/test_multimodal_contract.py": "tests/gnn/test_multimodal_contract.py",
+        "tests/test_multimodal_study.py": "tests/gnn/test_multimodal_study.py",
+        "tests/test_multimodal_study_artifacts.py": "tests/gnn/test_multimodal_study_artifacts.py",
+        "tests/test_multimodal_system.py": "tests/gnn/test_multimodal_system.py",
+        "tests/test_feature_gate_interaction.py": "tests/gnn/test_feature_gate_interaction.py",
+        "tests/test_feature_gate_planning.py": "tests/gnn/test_feature_gate_planning.py"
+      },
+      "docs": {
+        "docs/src/multimodal-contract.md": "docs/src/gnn/multimodal-contract.md",
+        "docs/src/us-multimodal-p0.md": "docs/src/gnn/us-multimodal-p0.md",
+        "docs/plan/next_steps.md": "docs/plan/gnn/next_steps.md",
+        "docs/plan/us-multimodal-optimization-plan.md": "docs/plan/gnn/us-multimodal-optimization-plan.md",
+        "docs/plan/us-feature-gate-interaction.md": "docs/plan/gnn/us-feature-gate-interaction.md",
+        "docs/benchmarks/us-relational-market-benchmark.md": "docs/benchmarks/gnn/us-relational-market-benchmark.md",
+        "docs/benchmarks/us-exposure-comparison.md": "docs/benchmarks/gnn/us-exposure-comparison.md",
+        "docs/benchmarks/us-feature-gate-interaction.md": "docs/benchmarks/gnn/us-feature-gate-interaction.md"
+      }
+    },
+    "training": {
+      "scripts": {
+        "scripts/run_attention_reset_ablation.py": "scripts/training/run_attention_reset_ablation.py",
+        "scripts/run_denoising_ablation.py": "scripts/training/run_denoising_ablation.py",
+        "scripts/run_stock_mixer_ablation.py": "scripts/training/run_stock_mixer_ablation.py",
+        "scripts/run_loss_comparison.py": "scripts/training/run_loss_comparison.py",
+        "scripts/run_model_comparison.py": "scripts/training/run_model_comparison.py",
+        "scripts/run_walkforward.py": "scripts/training/run_walkforward.py",
+        "scripts/run_gridsearch_walkforward.py": "scripts/training/run_gridsearch_walkforward.py",
+        "scripts/run_multi_ticker.py": "scripts/training/run_multi_ticker.py",
+        "scripts/run_multi_ticker_long_short.py": "scripts/training/run_multi_ticker_long_short.py",
+        "scripts/run_single_ticker.py": "scripts/training/run_single_ticker.py",
+        "scripts/run_single_ticker_features.py": "scripts/training/run_single_ticker_features.py",
+        "scripts/run_single_ticker_long_short.py": "scripts/training/run_single_ticker_long_short.py",
+        "scripts/run_single_ticker_long_short_features.py": "scripts/training/run_single_ticker_long_short_features.py",
+        "scripts/run_post_open_pilot.py": "scripts/training/run_post_open_pilot.py",
+        "scripts/diagnose_learning.py": "scripts/training/diagnose_learning.py",
+        "scripts/replay_gru_sharpe_cv.py": "scripts/training/replay_gru_sharpe_cv.py",
+        "scripts/compare_benchmark_exposure.py": "scripts/training/compare_benchmark_exposure.py",
+        "scripts/benchmark_memory.py": "scripts/training/benchmark_memory.py"
+      },
+      "tests": {
+        "tests/test_attention_reset_gru.py": "tests/training/test_attention_reset_gru.py",
+        "tests/test_denoising.py": "tests/training/test_denoising.py",
+        "tests/test_experiment_runner.py": "tests/training/test_experiment_runner.py",
+        "tests/test_exposure_comparison.py": "tests/training/test_exposure_comparison.py",
+        "tests/test_financial_loss.py": "tests/training/test_financial_loss.py",
+        "tests/test_financial_walkforward.py": "tests/training/test_financial_walkforward.py",
+        "tests/test_learning_diagnostics.py": "tests/training/test_learning_diagnostics.py",
+        "tests/test_learning_trace.py": "tests/training/test_learning_trace.py",
+        "tests/test_memory_optimizations.py": "tests/training/test_memory_optimizations.py",
+        "tests/test_model_comparison.py": "tests/training/test_model_comparison.py",
+        "tests/test_overfitting_control.py": "tests/training/test_overfitting_control.py",
+        "tests/test_post_open.py": "tests/training/test_post_open.py",
+        "tests/test_post_open_benchmark_labels.py": "tests/training/test_post_open_benchmark_labels.py",
+        "tests/test_post_open_panel.py": "tests/training/test_post_open_panel.py",
+        "tests/test_purged_cv.py": "tests/training/test_purged_cv.py",
+        "tests/test_replay_position_cv.py": "tests/training/test_replay_position_cv.py",
+        "tests/test_search_integrity.py": "tests/training/test_search_integrity.py",
+        "tests/test_stock_mixer_ablation.py": "tests/training/test_stock_mixer_ablation.py"
+      },
+      "docs": {
+        "docs/src/financial-loss.md": "docs/src/training/financial-loss.md",
+        "docs/src/purged-cv.md": "docs/src/training/purged-cv.md",
+        "docs/src/overfitting-control.md": "docs/src/training/overfitting-control.md",
+        "docs/src/learning-diagnostics.md": "docs/src/training/learning-diagnostics.md",
+        "docs/src/memory-optimization.md": "docs/src/training/memory-optimization.md",
+        "docs/src/post-open-pilot.md": "docs/src/training/post-open-pilot.md",
+        "docs/plan/GRU_optim.md": "docs/plan/training/GRU_optim.md",
+        "docs/plan/attention-reset-post-open.md": "docs/plan/training/attention-reset-post-open.md",
+        "docs/plan/denoising-post-open.md": "docs/plan/training/denoising-post-open.md",
+        "docs/plan/stock-mixer-post-open.md": "docs/plan/training/stock-mixer-post-open.md",
+        "docs/benchmarks/gru-learning-diagnostics.md": "docs/benchmarks/training/gru-learning-diagnostics.md",
+        "docs/benchmarks/us-ticker-diagnostics.md": "docs/benchmarks/training/us-ticker-diagnostics.md",
+        "docs/benchmarks/market-regime-short-filter.md": "docs/benchmarks/training/market-regime-short-filter.md"
+      }
+    },
+    "features": {
+      "scripts": {},
+      "tests": {
+        "tests/test_feature_expansion.py": "tests/features/test_feature_expansion.py",
+        "tests/test_fracdiff.py": "tests/features/test_fracdiff.py",
+        "tests/test_sample_weighting.py": "tests/features/test_sample_weighting.py",
+        "tests/test_sample_weighting_torch.py": "tests/features/test_sample_weighting_torch.py"
+      },
+      "docs": {
+        "docs/src/feature-expansion.md": "docs/src/features/feature-expansion.md",
+        "docs/src/fracdiff.md": "docs/src/features/fracdiff.md",
+        "docs/src/sample-weighting.md": "docs/src/features/sample-weighting.md"
+      }
+    },
+    "models": {
+      "scripts": {},
+      "tests": {
+        "tests/test_manual_ann.py": "tests/models/test_manual_ann.py",
+        "tests/test_model_integration.py": "tests/models/test_model_integration.py",
+        "tests/test_model_registry.py": "tests/models/test_model_registry.py",
+        "tests/test_neural_models.py": "tests/models/test_neural_models.py"
+      },
+      "docs": {}
+    },
+    "core": {
+      "scripts": {},
+      "tests": {
+        "tests/test_architecture.py": "tests/core/test_architecture.py",
+        "tests/test_artifacts.py": "tests/core/test_artifacts.py",
+        "tests/test_data_layers.py": "tests/core/test_data_layers.py",
+        "tests/test_gru_publishing.py": "tests/core/test_gru_publishing.py",
+        "tests/test_imports.py": "tests/core/test_imports.py"
+      },
+      "docs": {}
+    }
+  }
+}

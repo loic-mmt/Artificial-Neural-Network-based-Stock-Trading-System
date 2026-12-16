@@ -2,7 +2,7 @@
 
 Mise à jour : 3 octobre 2026. Je conserve les résultats observés et les
 décisions, avec une fiche par benchmark. Les hypothèses et étapes à venir restent dans
-[GRU_optim.md](../../plan/GRU_optim.md). Les `report.json` liés ci-dessous font foi pour les
+[GRU_optim.md](../../plan/training/GRU_optim.md). Les `report.json` liés ci-dessous font foi pour les
 valeurs non reprises ici.
 
 ## Règles de lecture

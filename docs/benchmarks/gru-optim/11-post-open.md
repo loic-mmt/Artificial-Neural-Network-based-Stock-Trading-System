@@ -11,4 +11,4 @@ Le gap gagne en Sharpe et en rendement dans 5 paires sur 9, mais son rendement m
 
 L'open ajusté J sert de proxy vers J+1. Observer l'open avant de décider ne garantit pas un fill à ce même prix. Les extrêmes high/low et les 250 tirages uniformes par paire sont des sensibilités mathématiques, pas des distributions de fills réels ni des intervalles de confiance. Le holdout CAC40 à partir du 10 mai 2022 reste fermé.
 
-Sources : [résultats](../../../artifacts/comparisons/gru-optim/11-post-open-pilot/results.json), [métadonnées](../../../artifacts/comparisons/gru-optim/11-post-open-pilot/metadata.json), [fonctionnement et commande](../../src/post-open-pilot.md).
+Sources : [résultats](../../../artifacts/comparisons/gru-optim/11-post-open-pilot/results.json), [métadonnées](../../../artifacts/comparisons/gru-optim/11-post-open-pilot/metadata.json), [fonctionnement et commande](../../src/training/post-open-pilot.md).

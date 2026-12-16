@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "subject": "Market-data acquisition, OHLCV cleaning, macro vintages and point-in-time context; no PFE or sentiment implementation moves",
+  "moves": {
+    "scripts": {
+      "scripts/download_market_data.py": "scripts/data/market/download_market_data.py",
+      "scripts/download_ticker_data.py": "scripts/data/market/download_ticker_data.py",
+      "scripts/auto_update_ticker_data.py": "scripts/data/market/auto_update_ticker_data.py",
+      "scripts/download_us_benchmark_data.py": "scripts/data/market/download_us_benchmark_data.py",
+      "scripts/clean_ohlc_data.py": "scripts/data/market/clean_ohlc_data.py",
+      "scripts/download_context_data.py": "scripts/data/context/download_context_data.py",
+      "scripts/auto_update_context_data.py": "scripts/data/context/auto_update_context_data.py",
+      "scripts/download_us_market_context.py": "scripts/data/context/download_us_market_context.py",
+      "scripts/download_fred_vintages.py": "scripts/data/context/download_fred_vintages.py",
+      "scripts/download_ecb_rtd_vintages.py": "scripts/data/context/download_ecb_rtd_vintages.py",
+      "scripts/enrich_feature_data.py": "scripts/data/context/enrich_feature_data.py"
+    },
+    "tests": {
+      "tests/test_download_rates.py": "tests/data/market/test_download_rates.py",
+      "tests/test_ohlc_cleaning.py": "tests/data/market/test_ohlc_cleaning.py",
+      "tests/test_ticker_updates.py": "tests/data/market/test_ticker_updates.py",
+      "tests/test_us_benchmark_download.py": "tests/data/market/test_us_benchmark_download.py",
+      "tests/test_us_market_context.py": "tests/data/context/test_us_market_context.py",
+      "tests/test_fred_vintages.py": "tests/data/context/test_fred_vintages.py",
+      "tests/test_ecb_rtd.py": "tests/data/context/test_ecb_rtd.py",
+      "tests/test_pit_context.py": "tests/data/context/test_pit_context.py",
+      "tests/test_optional_feature_sources.py": "tests/data/context/test_optional_feature_sources.py"
+    },
+    "docs": {
+      "docs/src/ticker-data-updates.md": "docs/src/data/market/ticker-data-updates.md",
+      "docs/src/point-in-time-context.md": "docs/src/data/context/point-in-time-context.md",
+      "docs/src/fred-alfred-vintages.md": "docs/src/data/context/fred-alfred-vintages.md",
+      "docs/src/ecb-rtd-vintages.md": "docs/src/data/context/ecb-rtd-vintages.md",
+      "docs/plan/data-acquisition-lse-sentiment.md": "docs/plan/data/data-acquisition-lse-sentiment.md"
+    }
+  },
+  "legacy_entrypoints": [],
+  "strategy": "Physical domain implementations; no root command aliases."
+}

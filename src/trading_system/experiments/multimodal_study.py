@@ -340,7 +340,7 @@ def plan_study(config: dict[str, Any], stage: str, destination: str | Path, *,
                           "variant_id": f"{run.variant_id}/{item['candidate']}"})
         planned.append({"variant_id": run.variant_id, "output_dir": str(output),
                         "arguments": args, "command": [sys.executable,
-                            "scripts/run_gnn_graph_comparison.py", *args],
+                            "scripts/gnn/run_gnn_graph_comparison.py", *args],
                         "metadata": plan["metadata"], "tasks": tasks,
                         "feature_preprocessing": _planned_feature_preprocessing(plan["task_specs"]),
                         "feature_cap": run.feature_cap, "gnn_layers": run.gnn_layers,

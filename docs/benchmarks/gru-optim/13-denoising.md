@@ -12,4 +12,4 @@ Les deux débruiteurs ne gagnent en Sharpe et rendement que dans 2/9 paires chac
 
 Je conserve les features brutes. Une meilleure reconstruction ne garantit pas une meilleure prévision financière. C'est une adaptation légère, pas une reproduction complète d'AGRUA. Les stress sont simulés et le holdout reste fermé.
 
-Sources : [27 résultats](../../../artifacts/comparisons/gru-optim/13-denoising-post-open/results.json), [protocole et lancement](../../plan/denoising-post-open.md).
+Sources : [27 résultats](../../../artifacts/comparisons/gru-optim/13-denoising-post-open/results.json), [protocole et lancement](../../plan/training/denoising-post-open.md).

@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "subject": "FNSPID, FinBERT and RSS news sentiment; separate from PFE news evidence",
+  "moves": {
+    "scripts": {
+      "scripts/run_fnspid_news_benchmark.py": "scripts/news_sentiment/fnspid/run_fnspid_news_benchmark.py",
+      "scripts/download_news_sentiment_pilot.py": "scripts/news_sentiment/pilot/download_news_sentiment_pilot.py",
+      "scripts/download_rss_news_sentiment_pilot.py": "scripts/news_sentiment/pilot/download_rss_news_sentiment_pilot.py",
+      "scripts/score_news_sentiment_pilot.py": "scripts/news_sentiment/pilot/score_news_sentiment_pilot.py",
+      "scripts/export_news_sentiment.py": "scripts/news_sentiment/export_news_sentiment.py",
+      "scripts/run_news_sentiment_comparison.py": "scripts/news_sentiment/run_news_sentiment_comparison.py",
+      "scripts/run_us_news_sentiment_benchmark.sh": "scripts/news_sentiment/run_us_news_sentiment_benchmark.sh"
+    },
+    "tests": {
+      "tests/test_fnspid_expanded_study.py": "tests/news_sentiment/fnspid/test_fnspid_expanded_study.py",
+      "tests/test_fnspid_import.py": "tests/news_sentiment/fnspid/test_fnspid_import.py",
+      "tests/test_fnspid_inventory.py": "tests/news_sentiment/fnspid/test_fnspid_inventory.py",
+      "tests/test_fnspid_news_study.py": "tests/news_sentiment/fnspid/test_fnspid_news_study.py",
+      "tests/test_fnspid_permutation_study.py": "tests/news_sentiment/fnspid/test_fnspid_permutation_study.py",
+      "tests/test_fnspid_polarity.py": "tests/news_sentiment/fnspid/test_fnspid_polarity.py",
+      "tests/test_fnspid_polarity_study.py": "tests/news_sentiment/fnspid/test_fnspid_polarity_study.py",
+      "tests/test_fnspid_protocol.py": "tests/news_sentiment/fnspid/test_fnspid_protocol.py",
+      "tests/test_fnspid_scoring.py": "tests/news_sentiment/fnspid/test_fnspid_scoring.py",
+      "tests/test_fnspid_study_cache.py": "tests/news_sentiment/fnspid/test_fnspid_study_cache.py",
+      "tests/test_news_collection.py": "tests/news_sentiment/pilot/test_news_collection.py",
+      "tests/test_news_pilot_scoring.py": "tests/news_sentiment/pilot/test_news_pilot_scoring.py",
+      "tests/test_rss_news_collection.py": "tests/news_sentiment/pilot/test_rss_news_collection.py",
+      "tests/test_news_sentiment_ablation.py": "tests/news_sentiment/test_news_sentiment_ablation.py",
+      "tests/test_news_sentiment_bridge.py": "tests/news_sentiment/test_news_sentiment_bridge.py"
+    },
+    "docs": {
+      "docs/src/news-sentiment-integration.md": "docs/src/news-sentiment/news-sentiment-integration.md",
+      "docs/plan/news-sentiment-pilot.md": "docs/plan/news-sentiment/news-sentiment-pilot.md",
+      "docs/plan/fnspid-pc-manual.md": "docs/plan/news-sentiment/fnspid-pc-manual.md",
+      "docs/benchmarks/news-sentiment-fnspid.md": "docs/benchmarks/news-sentiment/news-sentiment-fnspid.md",
+      "docs/benchmarks/news-sentiment-rss-pilot.md": "docs/benchmarks/news-sentiment/news-sentiment-rss-pilot.md"
+    }
+  },
+  "legacy_entrypoints": [],
+  "strategy": "Physical domain implementations; no root command aliases."
+}
