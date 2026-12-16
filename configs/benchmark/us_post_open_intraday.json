@@ -1,0 +1,22 @@
+{
+  "study": {
+    "start": "2025-10-14",
+    "development_end": "2026-07-14",
+    "holdout_end": "2026-10-14",
+    "context_sessions": 60,
+    "features": 1024,
+    "baseline_features": 32,
+    "price_source": "historical_daily",
+    "seeds": [1, 7, 19]
+  },
+  "training": {
+    "gru_layers": 2,
+    "hidden_size": 32,
+    "dropout": 0.5,
+    "weight_decay": 0.001,
+    "gnn_weight_decay": 0.00001,
+    "epochs": 300,
+    "patience": 20,
+    "asset_batch": 8
+  }
+}
