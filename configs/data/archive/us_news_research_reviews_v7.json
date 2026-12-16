@@ -1,0 +1,1695 @@
+{
+  "schema_version": 7,
+  "reviewer": "assistant-original-archive-review-20261017-v7; NOT independent human validation",
+  "review_notes": "Larger explicit archived-source review. Dates, aliases, literal short evidence and same-issuer/same-day duplicates are checked before publication. Routine dividends, debt issuance, buyback authorizations and marketing are not revenue or evidence of predictive value. Announced leadership changes, intended transactions, product announcements and commitments remain plans where realization is not proved. Subsidiaries are not collapsed to parent tickers from AI routing. No inferred fiscal ends, causal effects, compatibility-to-customer edges, historical backdating or automatic candidate promotion.",
+  "document_reviews": [
+    {
+      "prefixes": [
+        "1045bc87c0",
+        "0d08e1c1aa"
+      ],
+      "alias": "AEP",
+      "entity_id": "issuer:AEP",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "e7af86acae",
+        "a9507db2a7"
+      ],
+      "alias": "Deere",
+      "entity_id": "issuer:DE",
+      "event_type": "management_change"
+    },
+    {
+      "prefixes": [
+        "74428389a8"
+      ],
+      "alias": "Marriott International",
+      "entity_id": "issuer:MAR",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "19c260c318"
+      ],
+      "alias": "Sherwin-Williams",
+      "entity_id": "issuer:SHW",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "711f788f82"
+      ],
+      "alias": "Steel Dynamics",
+      "entity_id": "issuer:STLD",
+      "event_type": "management_change"
+    },
+    {
+      "prefixes": [
+        "4ba533bff3"
+      ],
+      "alias": "Steel Dynamics",
+      "entity_id": "issuer:STLD",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "0ebc60f7b5",
+        "4de6f5c540",
+        "fc549c27d8"
+      ],
+      "alias": "Honeywell",
+      "entity_id": "issuer:HON",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "d18a26fec8"
+      ],
+      "alias": "Realty Income",
+      "entity_id": "issuer:O",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "0c6eb97a4f",
+        "a7701d7ced",
+        "81359fa04c"
+      ],
+      "alias": "Caterpillar",
+      "entity_id": "issuer:CAT",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "6afd8b33bc",
+        "43c805b88b",
+        "fe988e1524",
+        "4b9b01295e",
+        "6d4c9b2d6f"
+      ],
+      "alias": "NIKE",
+      "entity_id": "issuer:NKE",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "3b0fee44bf"
+      ],
+      "alias": "Lockheed Martin",
+      "entity_id": "issuer:LMT",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "787b928feb",
+        "bc59f0d9e8"
+      ],
+      "alias": "Target",
+      "entity_id": "issuer:TGT",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "61c895f34a",
+        "63da911372",
+        "2bccd9c95c"
+      ],
+      "alias": "Simon",
+      "entity_id": "issuer:SPG",
+      "event_type": "management_change"
+    },
+    {
+      "prefixes": [
+        "a5ff299e2b"
+      ],
+      "alias": "Home Depot",
+      "entity_id": "issuer:HD",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "e8223551d0",
+        "5e1ba3af92",
+        "40d1678279"
+      ],
+      "alias": "Kimberly-Clark",
+      "entity_id": "issuer:KMB",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "f2d359b191"
+      ],
+      "alias": "3M",
+      "entity_id": "issuer:MMM",
+      "event_type": "management_change"
+    },
+    {
+      "prefixes": [
+        "076650d92b"
+      ],
+      "alias": "Ross",
+      "entity_id": "issuer:ROST",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "515c8e932e"
+      ],
+      "alias": "Cisco",
+      "entity_id": "issuer:CSCO",
+      "event_type": "management_change"
+    },
+    {
+      "prefixes": [
+        "cc78956d17"
+      ],
+      "alias": "Amgen",
+      "entity_id": "issuer:AMGN",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "c41be0413b",
+        "af899c1e8e"
+      ],
+      "alias": "S&P Global",
+      "entity_id": "issuer:SPGI",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "457188f406"
+      ],
+      "alias": "Sempra",
+      "entity_id": "issuer:SRE",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "8b226ce5bc"
+      ],
+      "alias": "Target",
+      "entity_id": "issuer:TGT",
+      "event_type": "management_change"
+    },
+    {
+      "prefixes": [
+        "0f350ec208"
+      ],
+      "alias": "Hershey",
+      "entity_id": "issuer:HSY",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "6040ceec89"
+      ],
+      "alias": "McDonald's",
+      "entity_id": "issuer:MCD",
+      "event_type": "management_change"
+    },
+    {
+      "prefixes": [
+        "a3d531a816"
+      ],
+      "alias": "CVS Health",
+      "entity_id": "issuer:CVS",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "8f651a8c0d"
+      ],
+      "alias": "NIKE",
+      "entity_id": "issuer:NKE",
+      "event_type": "management_change"
+    },
+    {
+      "prefixes": [
+        "bb35038c41"
+      ],
+      "alias": "Qualcomm",
+      "entity_id": "issuer:QCOM",
+      "event_type": "management_change"
+    },
+    {
+      "prefixes": [
+        "d97416dd69"
+      ],
+      "alias": "Cigna",
+      "entity_id": "issuer:CI",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "a75b448d5f"
+      ],
+      "alias": "Micron",
+      "entity_id": "issuer:MU",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "98cbeddb0b"
+      ],
+      "alias": "Simon",
+      "entity_id": "issuer:SPG",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "77732c7580",
+        "4cd3d4ea4c",
+        "b2bff6418a",
+        "42658b076e"
+      ],
+      "alias": "TI",
+      "entity_id": "issuer:TXN",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "c4154160d4",
+        "e4023b240b",
+        "897d7e4beb",
+        "0ab1f9b771",
+        "646f38608d"
+      ],
+      "alias": "Cisco",
+      "entity_id": "issuer:CSCO",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "e0f967fa62",
+        "c6b60992f3",
+        "10a3419db2",
+        "f24e3b1ebc"
+      ],
+      "alias": "IBM",
+      "entity_id": "issuer:IBM",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "aca3e10bbd",
+        "7a062d4a5a",
+        "93e73fd04b",
+        "7779f5ba81",
+        "d85b03c96a"
+      ],
+      "alias": "Nike",
+      "entity_id": "issuer:NKE",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "d7d29e7ad6",
+        "fa4036381d",
+        "d4736895a1",
+        "a3964176a5",
+        "30a6f88c03",
+        "6fdc49c33a",
+        "b6e92f0b4a"
+      ],
+      "alias": "Home Depot",
+      "entity_id": "issuer:HD",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "e85fc62c96",
+        "0d484db246"
+      ],
+      "alias": "Caterpillar",
+      "entity_id": "issuer:CAT",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "aa2562c981",
+        "1e93662492",
+        "772174f5c2",
+        "c2dfa8d0dd"
+      ],
+      "alias": "Micron",
+      "entity_id": "issuer:MU",
+      "event_type": "product_launch"
+    },
+    {
+      "prefixes": [
+        "6fdab6d4e3",
+        "6a8d30abcd",
+        "e4433ccce6",
+        "aa9094a8fd",
+        "2bb7344c20",
+        "20397690a6"
+      ],
+      "alias": "Target",
+      "entity_id": "issuer:TGT",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "8e619f5d26",
+        "89bcdf10e9",
+        "5be1346442",
+        "94ba3f5b85",
+        "567b14340a"
+      ],
+      "alias": "Lowe's",
+      "entity_id": "issuer:LOW",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "281ff13a05",
+        "dfb5eae63c",
+        "928422fd47",
+        "40baaf2eda",
+        "b0ce7fc446"
+      ],
+      "alias": "Qualcomm",
+      "entity_id": "issuer:QCOM",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "6e27fc16e2",
+        "2ea44019e0",
+        "3fd308437c",
+        "8293523d74",
+        "16b81365b2"
+      ],
+      "alias": "McDonald's",
+      "entity_id": "issuer:MCD",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "c4ed00cfc8",
+        "eb2dbc86b9",
+        "c028000403",
+        "813785bfe0",
+        "2385945850",
+        "8c3dca9f8e",
+        "05c9af56a1",
+        "9e095dfe92",
+        "329fa9591c",
+        "55b79d3e3d"
+      ],
+      "alias": "Emerson",
+      "entity_id": "issuer:EMR",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "88bfbc7a75"
+      ],
+      "alias": "Ross",
+      "entity_id": "issuer:ROST",
+      "event_type": "other",
+      "fields": {
+        "event_magnitude": 51,
+        "magnitude_unit": "stores"
+      }
+    },
+    {
+      "prefixes": [
+        "9321824a4a"
+      ],
+      "alias": "Lockheed Martin",
+      "entity_id": "issuer:LMT",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "a9bc74797c",
+        "c745c745fc",
+        "14de5e2b91"
+      ],
+      "alias": "SLB",
+      "entity_id": "issuer:SLB",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "cae3f8922a"
+      ],
+      "alias": "Walmart",
+      "entity_id": "issuer:WMT",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "b51c766f86"
+      ],
+      "alias": "eBay",
+      "entity_id": "issuer:EBAY",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "037e5922cf",
+        "fbc205ffa8"
+      ],
+      "alias": "Lowe's",
+      "entity_id": "issuer:LOW",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "3e3e2f00a2",
+        "4aa65fbaea"
+      ],
+      "alias": "Sherwin-Williams",
+      "entity_id": "issuer:SHW",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "110daf7685",
+        "9ad8508abf"
+      ],
+      "alias": "Simon",
+      "entity_id": "issuer:SPG",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "30ea816a5e",
+        "b64f626ce3"
+      ],
+      "alias": "Micron",
+      "entity_id": "issuer:MU",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "b6548567f3"
+      ],
+      "alias": "Target",
+      "entity_id": "issuer:TGT",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "6031937694"
+      ],
+      "alias": "Lowe's",
+      "entity_id": "issuer:LOW",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "496601f001"
+      ],
+      "alias": "Kimberly-Clark",
+      "entity_id": "issuer:KMB",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "93fbc17767",
+        "45d5037600"
+      ],
+      "alias": "AEP",
+      "entity_id": "issuer:AEP",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "e8a1166666"
+      ],
+      "alias": "Simon",
+      "entity_id": "issuer:SPG",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "4a2562f2a5",
+        "2e26b93a1e"
+      ],
+      "alias": "CVS Health",
+      "entity_id": "issuer:CVS",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "345e2a3626"
+      ],
+      "alias": "Kimberly-Clark",
+      "entity_id": "issuer:KMB",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "445b7af3ad",
+        "64e41efe8c"
+      ],
+      "alias": "Cisco",
+      "entity_id": "issuer:CSCO",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "17a766f85b"
+      ],
+      "alias": "Qualcomm",
+      "entity_id": "issuer:QCOM",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "dc459222e1",
+        "2f0222cfa2"
+      ],
+      "alias": "Caterpillar",
+      "entity_id": "issuer:CAT",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "2ec1e6c009",
+        "1f21ce7efc",
+        "600737ef16",
+        "f2cd7470c5"
+      ],
+      "alias": "Honeywell",
+      "entity_id": "issuer:HON",
+      "event_type": "guidance_revision",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "f79c007829"
+      ],
+      "alias": "Goldman Sachs",
+      "entity_id": "issuer:GS",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "425459704d"
+      ],
+      "alias": "Simon",
+      "entity_id": "issuer:SPG",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "295294b5db",
+        "8fe16f6f1b",
+        "239a09ca68",
+        "04249e9632",
+        "61bb22fbb6",
+        "f777b69617",
+        "d3528ac98a",
+        "54c98bf0a1",
+        "065c14ce1f",
+        "4ef55f0542",
+        "60c6bd123b",
+        "6048b52580",
+        "4dc1e31eef",
+        "03fd0f57f7"
+      ],
+      "alias": "Realty Income",
+      "entity_id": "issuer:O",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "d22cbc37fb",
+        "82a7e488d7",
+        "d89c5a75f6"
+      ],
+      "alias": "Realty Income",
+      "entity_id": "issuer:O",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "32d49d71b5",
+        "f4ce9eb66b"
+      ],
+      "alias": "Ross",
+      "entity_id": "issuer:ROST",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "f9e7f00a21",
+        "43d152b9c5",
+        "1afcbb86a3",
+        "c713c4714e"
+      ],
+      "alias": "Sherwin-Williams",
+      "entity_id": "issuer:SHW",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "9729bf0c81"
+      ],
+      "alias": "Air Products",
+      "entity_id": "issuer:APD",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "b666e8c832"
+      ],
+      "alias": "Lowe's",
+      "entity_id": "issuer:LOW",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "524a918ace",
+        "827544171b",
+        "111118d907",
+        "1ab6dc5ea8"
+      ],
+      "alias": "Steel Dynamics",
+      "entity_id": "issuer:STLD",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "6cfbc47deb"
+      ],
+      "alias": "Steel Dynamics",
+      "entity_id": "issuer:STLD",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "43d8f2cfdf",
+        "33ef961569"
+      ],
+      "alias": "AEP",
+      "entity_id": "issuer:AEP",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "2d6a461759"
+      ],
+      "alias": "Nucor",
+      "entity_id": "issuer:NUE",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "b0a92e03a4"
+      ],
+      "alias": "Amgen",
+      "entity_id": "issuer:AMGN",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "8d3dd62e79"
+      ],
+      "alias": "Kimberly-Clark",
+      "entity_id": "issuer:KMB",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "05b8563837"
+      ],
+      "alias": "General Dynamics",
+      "entity_id": "issuer:GD",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "ef14a1ed46"
+      ],
+      "alias": "Caterpillar",
+      "entity_id": "issuer:CAT",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "cdf66575b2",
+        "9a19d7f5d2"
+      ],
+      "alias": "Texas Instruments",
+      "entity_id": "issuer:TXN",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "849e851991",
+        "77d2f4c72f"
+      ],
+      "alias": "Marriott",
+      "entity_id": "issuer:MAR",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "9fff861944"
+      ],
+      "alias": "NextEra",
+      "entity_id": "issuer:NEE",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "8e1ecad719"
+      ],
+      "alias": "Southern Company",
+      "entity_id": "issuer:SO",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "e1b3cde7ad",
+        "6223874e44",
+        "ff0ebd506f",
+        "877aaaf1aa",
+        "8a57a000e1",
+        "58ae8eb046"
+      ],
+      "alias": "Simon",
+      "entity_id": "issuer:SPG",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "341667f6f9"
+      ],
+      "alias": "AT&T",
+      "entity_id": "issuer:T",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "385e654b96"
+      ],
+      "alias": "Marriott",
+      "entity_id": "issuer:MAR",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "e22e34b262"
+      ],
+      "alias": "Marriott",
+      "entity_id": "issuer:MAR",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "4c1abd2062"
+      ],
+      "alias": "Sherwin-Williams",
+      "entity_id": "issuer:SHW",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "df7fa57a8c",
+        "77bdd19232"
+      ],
+      "alias": "Steel Dynamics",
+      "entity_id": "issuer:STLD",
+      "event_type": "acquisition",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "54fb901494",
+        "e1fef32d40"
+      ],
+      "alias": "Lilly",
+      "entity_id": "issuer:LLY",
+      "event_type": "acquisition",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "6ebac945a7"
+      ],
+      "alias": "AT&T",
+      "entity_id": "issuer:T",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "1a322605b9"
+      ],
+      "alias": "S&P Global",
+      "entity_id": "issuer:SPGI",
+      "event_type": "acquisition",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "cf62b551ef"
+      ],
+      "alias": "S&P Global",
+      "entity_id": "issuer:SPGI",
+      "event_type": "acquisition"
+    },
+    {
+      "prefixes": [
+        "787cd80282"
+      ],
+      "alias": "IBM",
+      "entity_id": "issuer:IBM",
+      "event_type": "acquisition",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "5e610384ae"
+      ],
+      "alias": "IBM",
+      "entity_id": "issuer:IBM",
+      "event_type": "regulation"
+    },
+    {
+      "prefixes": [
+        "3004cf5250"
+      ],
+      "alias": "SLB",
+      "entity_id": "issuer:SLB",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "6c45950e8a"
+      ],
+      "alias": "Kimberly-Clark",
+      "entity_id": "issuer:KMB",
+      "event_type": "other",
+      "aliases": {
+        "NFI Industries": "external:nfi-industries"
+      }
+    },
+    {
+      "prefixes": [
+        "77f69384df"
+      ],
+      "alias": "NextEra",
+      "entity_id": "issuer:NEE",
+      "event_type": "acquisition",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "b7d8fb8825"
+      ],
+      "alias": "NextEra",
+      "entity_id": "issuer:NEE",
+      "event_type": "regulation",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "02190f7037",
+        "6e9e2c7469",
+        "e5afd5b24a"
+      ],
+      "alias": "NextEra",
+      "entity_id": "issuer:NEE",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "5e28b84f41"
+      ],
+      "alias": "Home Depot",
+      "entity_id": "issuer:HD",
+      "event_type": "acquisition",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "888ce3b741"
+      ],
+      "alias": "Deere",
+      "entity_id": "issuer:DE",
+      "event_type": "litigation"
+    },
+    {
+      "prefixes": [
+        "e86f2b8a99"
+      ],
+      "alias": "Target",
+      "entity_id": "issuer:TGT",
+      "event_type": "regulation"
+    },
+    {
+      "prefixes": [
+        "8778ea1314"
+      ],
+      "alias": "Medtronic",
+      "entity_id": "issuer:MDT",
+      "event_type": "regulation",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "213c29d450"
+      ],
+      "alias": "Medtronic",
+      "entity_id": "issuer:MDT",
+      "event_type": "regulation"
+    },
+    {
+      "prefixes": [
+        "f8dcb7285c"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "regulation"
+    },
+    {
+      "prefixes": [
+        "a5858c8b86"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "product_launch"
+    },
+    {
+      "prefixes": [
+        "c600a6b562",
+        "aab68d5aae",
+        "42d72478c9"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "daddb8e837"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "a2533ef449"
+      ],
+      "alias": "Cisco",
+      "entity_id": "issuer:CSCO",
+      "event_type": "acquisition",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "720793eaae"
+      ],
+      "alias": "Honeywell",
+      "entity_id": "issuer:HON",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "888ccda21f"
+      ],
+      "alias": "Home Depot",
+      "entity_id": "issuer:HD",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "5f5b335eb4"
+      ],
+      "alias": "IBM",
+      "entity_id": "issuer:IBM",
+      "event_type": "other",
+      "aliases": {
+        "OpenAI": "external:openai"
+      }
+    },
+    {
+      "prefixes": [
+        "89cb8ce9dc"
+      ],
+      "alias": "PepsiCo",
+      "entity_id": "issuer:PEP",
+      "event_type": "other",
+      "aliases": {
+        "Google Cloud": "issuer:alphabet"
+      }
+    },
+    {
+      "prefixes": [
+        "dd3c95d8ab"
+      ],
+      "alias": "Cisco",
+      "entity_id": "issuer:CSCO",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "aliases": {
+        "NVIDIA": "issuer:NVDA",
+        "Supermicro": "external:supermicro"
+      },
+      "quote": "Cisco (Nasdaq: CSCO) is expanding the Secure AI Factory with NVIDIA through a partnership with Supermicro"
+    },
+    {
+      "prefixes": [
+        "cb33422624"
+      ],
+      "alias": "AT&T",
+      "entity_id": "issuer:T",
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "aliases": {
+        "T-Mobile": "issuer:TMUS",
+        "Verizon": "issuer:VZ"
+      }
+    },
+    {
+      "prefixes": [
+        "09fc73a8f8"
+      ],
+      "alias": "Cisco",
+      "entity_id": "issuer:CSCO",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "aliases": {
+        "NVIDIA": "issuer:NVDA"
+      }
+    },
+    {
+      "prefixes": [
+        "50b5218f85"
+      ],
+      "alias": "TI",
+      "entity_id": "issuer:TXN",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "aliases": {
+        "NVIDIA": "issuer:NVDA"
+      }
+    },
+    {
+      "prefixes": [
+        "34a5f14e05"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "aliases": {
+        "Avio": "external:avio",
+        "Raytheon": "external:raytheon"
+      }
+    },
+    {
+      "prefixes": [
+        "f46ff281d6"
+      ],
+      "alias": "MSD",
+      "entity_id": "issuer:MRK",
+      "event_type": "regulation",
+      "quote": "MSD outside the United States and Canada, today announced that the U.S. Food and Drug Administration (FDA) has approved an update"
+    },
+    {
+      "prefixes": [
+        "457da6e370"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "regulation",
+      "quote": "Merck (NYSE: MRK), known as MSD outside of the United States and Canada, today announced that the European Commission (EC) has approved KEYTRUDA®",
+      "fields": {
+        "affected_products": [
+          "KEYTRUDA®"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "c44ab7b9c2"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "regulation",
+      "quote": "Merck (NYSE: MRK), known as MSD outside of the United States and Canada, today announced that the European Commission (EC) has approved a"
+    },
+    {
+      "prefixes": [
+        "354597001f"
+      ],
+      "alias": "MSD",
+      "entity_id": "issuer:MRK",
+      "event_type": "regulation",
+      "quote": "MSD outside of the United States and Canada, today announced that the U.S. Food and Drug Administration (FDA) has approved KEYTRUDA®",
+      "fields": {
+        "affected_products": [
+          "KEYTRUDA®"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "e577095e94"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "regulation",
+      "quote": "Merck (NYSE: MRK), known as MSD outside of the United States and Canada, announced today that the European Commission (EC) has approved ENFLONSIA™",
+      "fields": {
+        "affected_products": [
+          "ENFLONSIA™"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "a685fbda22"
+      ],
+      "alias": "MSD",
+      "entity_id": "issuer:MRK",
+      "event_type": "regulation",
+      "quote": "MSD outside of the United States and Canada, today announced the U.S. Food and Drug Administration (FDA) approved KEYTRUDA®",
+      "fields": {
+        "affected_products": [
+          "KEYTRUDA®"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "9d48ca3209"
+      ],
+      "alias": "MSD",
+      "entity_id": "issuer:MRK",
+      "event_type": "regulation",
+      "quote": "MSD outside of the United States and Canada, today announced that the U.S. Food and Drug Administration (FDA) has approved an expanded indication"
+    },
+    {
+      "prefixes": [
+        "8b6f3b9c70"
+      ],
+      "alias": "MSD",
+      "entity_id": "issuer:MRK",
+      "event_type": "regulation",
+      "quote": "MSD outside of the United States and Canada, today announced the U.S. Food and Drug Administration (FDA) approved KEYTRUDA®",
+      "fields": {
+        "affected_products": [
+          "KEYTRUDA®"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "d97abec672"
+      ],
+      "alias": "MSD",
+      "entity_id": "issuer:MRK",
+      "event_type": "regulation",
+      "quote": "MSD outside of the United States and Canada, today announced the U.S. Food and Drug Administration (FDA) approved KEYTRUDA®",
+      "fields": {
+        "affected_products": [
+          "KEYTRUDA®"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "8ed7770d6c"
+      ],
+      "alias": "Ross",
+      "entity_id": "issuer:ROST",
+      "event_type": "other",
+      "fields": {
+        "event_magnitude": 17,
+        "magnitude_unit": "stores"
+      }
+    },
+    {
+      "prefixes": [
+        "19c554c856"
+      ],
+      "alias": "Ross",
+      "entity_id": "issuer:ROST",
+      "event_type": "other",
+      "fields": {
+        "event_magnitude": 47,
+        "magnitude_unit": "stores"
+      }
+    }
+  ],
+  "extra_facts": [
+    {
+      "prefix": "5f5b335eb4",
+      "task": "A",
+      "quote": "IBM (NYSE: IBM) today announced it has joined the OpenAI Daybreak Cyber Partner Program",
+      "fields": {
+        "source_company": "IBM",
+        "related_entity": "OpenAI",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed relationship; no ownership, dependency percentage or compatibility-to-customer inference."
+    },
+    {
+      "prefix": "89cb8ce9dc",
+      "task": "A",
+      "quote": "PepsiCo (NASDAQ: PEP) today announced a strategic, multi-year collaboration with Google Cloud",
+      "fields": {
+        "source_company": "PepsiCo",
+        "related_entity": "Google Cloud",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed relationship; no ownership, dependency percentage or compatibility-to-customer inference."
+    },
+    {
+      "prefix": "09fc73a8f8",
+      "task": "A",
+      "quote": "Cisco (NASDAQ: CSCO) today announced a major expansion of its Secure AI Factory with NVIDIA",
+      "fields": {
+        "source_company": "Cisco",
+        "related_entity": "NVIDIA",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed relationship; no ownership, dependency percentage or compatibility-to-customer inference."
+    },
+    {
+      "prefix": "dd3c95d8ab",
+      "task": "A",
+      "quote": "Cisco (Nasdaq: CSCO) is expanding the Secure AI Factory with NVIDIA through a partnership with Supermicro",
+      "fields": {
+        "source_company": "Cisco",
+        "related_entity": "NVIDIA",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed relationship; no ownership, dependency percentage or compatibility-to-customer inference."
+    },
+    {
+      "prefix": "dd3c95d8ab",
+      "task": "A",
+      "quote": "Cisco (Nasdaq: CSCO) is expanding the Secure AI Factory with NVIDIA through a partnership with Supermicro",
+      "fields": {
+        "source_company": "Cisco",
+        "related_entity": "Supermicro",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed relationship; no ownership, dependency percentage or compatibility-to-customer inference."
+    },
+    {
+      "prefix": "6c45950e8a",
+      "task": "A",
+      "quote": "third-party logistics partner, NFI Industries. Kimberly-Clark (NASDAQ: KMB) can confirm there were no reported injuries",
+      "fields": {
+        "source_company": "Kimberly-Clark",
+        "related_entity": "NFI Industries",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed relationship; no ownership, dependency percentage or compatibility-to-customer inference."
+    },
+    {
+      "prefix": "50b5218f85",
+      "task": "A",
+      "quote": "TI unveils complete 800 VDC power architecture for future generation AI data centers with NVIDIA",
+      "fields": {
+        "source_company": "TI",
+        "related_entity": "NVIDIA",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "planned"
+      },
+      "note": "Explicit source-backed relationship; no ownership, dependency percentage or compatibility-to-customer inference."
+    },
+    {
+      "prefix": "cb33422624",
+      "task": "A",
+      "quote": "AT&T, T-Mobile, and Verizon have an agreement in principle to form a new JV",
+      "fields": {
+        "source_company": "AT&T",
+        "related_entity": "T-Mobile",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "planned"
+      },
+      "note": "Explicit source-backed relationship; no ownership, dependency percentage or compatibility-to-customer inference."
+    },
+    {
+      "prefix": "cb33422624",
+      "task": "A",
+      "quote": "AT&T, T-Mobile, and Verizon have an agreement in principle to form a new JV",
+      "fields": {
+        "source_company": "AT&T",
+        "related_entity": "Verizon",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "planned"
+      },
+      "note": "Explicit source-backed relationship; no ownership, dependency percentage or compatibility-to-customer inference."
+    },
+    {
+      "prefix": "cb33422624",
+      "task": "A",
+      "quote": "AT&T, T-Mobile, and Verizon have an agreement in principle to form a new JV",
+      "fields": {
+        "source_company": "T-Mobile",
+        "related_entity": "Verizon",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "planned"
+      },
+      "note": "Third pair of the explicitly announced three-party JV; not an operational venture."
+    },
+    {
+      "prefix": "34a5f14e05",
+      "task": "A",
+      "quote": "RTX's Raytheon, Avio sign MoU to establish new solid rocket motor facility in the U.S.",
+      "fields": {
+        "source_company": "Raytheon",
+        "related_entity": "Avio",
+        "relation_type": "partner",
+        "certainty": "possible",
+        "effective_status": "planned"
+      },
+      "note": "Raytheon operating business distinct from parent RTX; possible future facility under MoU, not a completed plant."
+    },
+    {
+      "prefix": "93fbc17767",
+      "task": "C",
+      "quote": "American Electric Power (Nasdaq: AEP) today reported first-quarter 2026 GAAP earnings of $874 million or $1.61 per share",
+      "fields": {
+        "company": "AEP",
+        "metric": "EPS",
+        "statement_type": "reported_actual",
+        "value": 1.61,
+        "currency": "$",
+        "fiscal_period_label": "first-quarter 2026"
+      },
+      "note": "Reported GAAP EPS, not operating EPS or net income; no inferred fiscal end."
+    },
+    {
+      "prefix": "45d5037600",
+      "task": "C",
+      "quote": "American Electric Power (Nasdaq: AEP) today reported second-quarter 2026 GAAP earnings of $713 million or $1.31 per share",
+      "fields": {
+        "company": "AEP",
+        "metric": "EPS",
+        "statement_type": "reported_actual",
+        "value": 1.31,
+        "currency": "$",
+        "fiscal_period_label": "second-quarter 2026"
+      },
+      "note": "Reported GAAP EPS, not operating EPS or net income; no inferred fiscal end."
+    },
+    {
+      "prefix": "93fbc17767",
+      "task": "C",
+      "quote": "AEP reaffirms full-year 2026 operating earnings guidance of $6.15 to $6.45 per share",
+      "fields": {
+        "company": "AEP",
+        "metric": "EPS",
+        "statement_type": "management_guidance",
+        "lower_bound": 6.15,
+        "upper_bound": 6.45,
+        "currency": "$",
+        "fiscal_period_label": "full-year 2026"
+      },
+      "note": "Non-GAAP operating EPS guidance range; no actual earnings, analyst consensus or midpoint."
+    },
+    {
+      "prefix": "445b7af3ad",
+      "task": "C",
+      "quote": "third quarter results for the period ended April 25, 2026. Cisco reported third quarter revenue of $15.8 billion",
+      "fields": {
+        "company": "Cisco",
+        "metric": "revenue",
+        "statement_type": "reported_actual",
+        "value": 15.8,
+        "currency": "$",
+        "unit_scale": "billion",
+        "fiscal_period_end": "2026-04-25",
+        "fiscal_period_label": "third quarter"
+      },
+      "note": "Quarter revenue, not hyperscaler guidance of 4 billion; explicit fiscal end."
+    },
+    {
+      "prefix": "64e41efe8c",
+      "task": "C",
+      "quote": "for the period ended July 25, 2026. Cisco reported fourth quarter revenue of $17.3 billion",
+      "fields": {
+        "company": "Cisco",
+        "metric": "revenue",
+        "statement_type": "reported_actual",
+        "value": 17.3,
+        "currency": "$",
+        "unit_scale": "billion",
+        "fiscal_period_end": "2026-07-25",
+        "fiscal_period_label": "fourth quarter"
+      },
+      "note": "Fourth-quarter revenue, not full-year 63.3 billion or AI segment revenue."
+    },
+    {
+      "prefix": "345e2a3626",
+      "task": "C",
+      "quote": "Diluted EPS attributable to Kimberly-Clark were $1.04; adjusted EPS attributable to Kimberly-Clark were $2.12, up 10.4 percent versus the prior year.",
+      "fields": {
+        "company": "Kimberly-Clark",
+        "metric": "EPS",
+        "statement_type": "reported_actual",
+        "value": 1.04,
+        "currency": "$"
+      },
+      "note": "Reported attributable EPS, not adjusted 2.12 or continuing-operations 1.22; period absent from excerpt remains null."
+    }
+  ],
+  "publication_reviews": [],
+  "title_reviews": [],
+  "excluded_reviews": [
+    {
+      "prefix": "9ec5e42515",
+      "reason": "Same-day AEP stock-offering launch retained as context, not a second independent financing event alongside the selected pricing announcement."
+    },
+    {
+      "prefix": "6a9a720bcf",
+      "reason": "Uppercase mirror of the selected Honeywell segment-realignment release f2cd7470c5; no second event."
+    },
+    {
+      "prefix": "f5ecb65039",
+      "reason": "IBM shareholder letter: alternative URLs and overlap require letter-level deduplication; not promoted as a new earnings release."
+    },
+    {
+      "prefix": "6e06e1b0dd",
+      "reason": "Alternate IBM shareholder-letter URL; held with f5ecb65039."
+    },
+    {
+      "prefix": "118f48dc03",
+      "reason": "FPL subsidiary headline alone does not establish parent NextEra's actor attribution in the short evidence."
+    },
+    {
+      "prefix": "216f5fc2a6",
+      "reason": "Alabama Power headline is not sufficient direct issuer:SO evidence."
+    },
+    {
+      "prefix": "133b233b2b",
+      "reason": "Georgia Power subsidiary attribution not collapsed into Southern Company."
+    },
+    {
+      "prefix": "0c10329e73",
+      "reason": "Georgia Power subsidiary attribution not collapsed into Southern Company."
+    },
+    {
+      "prefix": "327bc9bf2c",
+      "reason": "Georgia Power subsidiary attribution not collapsed into Southern Company."
+    },
+    {
+      "prefix": "b7825ec8a2",
+      "reason": "Georgia Power subsidiary attribution not collapsed into Southern Company."
+    },
+    {
+      "prefix": "e6799086d5",
+      "reason": "Georgia Power subsidiary attribution not collapsed into Southern Company."
+    },
+    {
+      "prefix": "8b17f6afee",
+      "reason": "Copley Place headline does not establish parent Simon identity."
+    },
+    {
+      "prefix": "0c498806c3",
+      "reason": "Transource/BHE transmission project is not proof of BRK-B or AEP actor identity."
+    },
+    {
+      "prefix": "970c742793",
+      "reason": "New Mexico transmission headline lacks explicit traded-issuer attribution."
+    },
+    {
+      "prefix": "1a7e584d0d",
+      "reason": "Project Star headline lacks explicit NextEra identity; AI route is not evidence."
+    },
+    {
+      "prefix": "5e76c7ac66",
+      "reason": "Grain/SpaceX spectrum headline does not support AMT/T/VZ issuer aliases."
+    },
+    {
+      "prefix": "fefbf2215e",
+      "reason": "Path to Pro brand headline requires explicit issuer attribution."
+    },
+    {
+      "prefix": "0c96147443",
+      "reason": "KFC brand headline alone does not prove a YUM issuer event."
+    },
+    {
+      "prefix": "90f8613a99",
+      "reason": "Colgate Optic White product-brand attribution needs explicit legal actor in selected source evidence."
+    },
+    {
+      "prefix": "8b1e37bbf9",
+      "reason": "REPATHA study is not a regulatory approval; legal actor and precise outcome need further body review."
+    },
+    {
+      "prefix": "11a8ae02b9",
+      "reason": "OneSubsea acquisition announcement: preserve subsidiary actor rather than automatically substituting SLB."
+    },
+    {
+      "prefix": "6ea95a8145",
+      "reason": "OneSubsea acquisition closing: preserve subsidiary actor rather than automatically substituting SLB."
+    },
+    {
+      "prefix": "cf23300f71",
+      "reason": "Leica subsidiary announcement not automatically substituted by DHR."
+    },
+    {
+      "prefix": "15869ed9c0",
+      "reason": "Leica subsidiary closing not automatically substituted by DHR."
+    },
+    {
+      "prefix": "a99dc714ed",
+      "reason": "SRS closing headline alone not substituted by Home Depot; parent announcement kept separately."
+    },
+    {
+      "prefix": "14701e61d1",
+      "reason": "Arduino launch and Qualcomm attribution need a short exact passage establishing actor, not product compatibility."
+    },
+    {
+      "prefix": "b58956b6a0",
+      "reason": "Raytheon Navy approval needs short explicit RTX parent-actor evidence."
+    },
+    {
+      "prefix": "3268dc89e7",
+      "reason": "Qualcomm/HUMAIN event date versus conference context needs further body review."
+    },
+    {
+      "prefix": "31d8a28587",
+      "reason": "Portuguese John Deere innovation headline needs review of actual launch versus demonstration."
+    },
+    {
+      "prefix": "e51e1cd688",
+      "reason": "Chinese Micron shipping release requires review of original body/product attribution; no translated evidence invented."
+    },
+    {
+      "prefix": "4d9352a16e",
+      "reason": "CVS Q3 2025 release already admitted under another PRNewswire URL."
+    },
+    {
+      "prefix": "1cfb8fdc97",
+      "reason": "Duke customer-cost release already admitted under canonical URL."
+    },
+    {
+      "prefix": "b3ca282dfb",
+      "reason": "Caterpillar/NVIDIA January 7 release already admitted from Caterpillar IR."
+    },
+    {
+      "prefix": "3c323b3667",
+      "reason": "Cisco Unified Edge November 3 release already admitted from Cisco newsroom."
+    }
+  ],
+  "source_qualification_notes": [
+    "Original archived publisher sources are reviewed; this is not independent human validation.",
+    "Publication dates are not evidence of historical possession. Actual capture, extraction and review clocks remain active.",
+    "Article coverage is not a complete daily news feed. Missing intervals are not no-news observations.",
+    "Google Cloud retains the previously declared issuer:alphabet alias; brand-level/current identity is not certified historical ownership. Raytheon is kept as its own operating actor, distinct from RTX.",
+    "Some Qualcomm archives contain only a publisher heading and metadata. Admission supports that announcement only; no unobserved body details, contract or realized dates are inferred.",
+    "Marriott/Lefay venture announcement and closing are separate other events, not proof of an ownership percentage or a partnership with a legal company named Lefay."
+  ]
+}

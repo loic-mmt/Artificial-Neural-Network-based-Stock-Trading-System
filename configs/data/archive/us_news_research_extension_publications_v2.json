@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "reviewer": "assistant inspection of original archived publication headers; no independent human validation",
+  "sources": [
+    {"prefix":"43b8dacff4","published_date":"2025-12-18","publication_quote":"December 18, 2025"},
+    {"prefix":"7b78762430","published_date":"2025-11-05","publication_quote":"November 5, 2025"},
+    {"prefix":"f92bcd5b8e","published_date":"2025-10-16","publication_quote":"October 16, 2025"},
+    {"prefix":"baf39463de","published_date":"2025-11-12","publication_quote":"November 12, 2025"},
+    {"prefix":"02cfeb4477","published_date":"2025-11-10","publication_quote":"Nov 10, 2025"},
+    {"prefix":"c6de323961","published_date":"2025-11-25","publication_quote":"November 25, 2025"},
+    {"prefix":"7546df9402","published_date":"2025-10-22","publication_quote":"October 22, 2025"},
+    {"prefix":"90d04607a3","published_date":"2025-11-12","publication_quote":"Nov 12, 2025"},
+    {"prefix":"e91ed3d69a","published_date":"2025-12-11","publication_quote":"Dec 11, 2025"},
+    {"prefix":"e561ab3b13","published_date":"2026-02-23","publication_quote":"February 23, 2026"},
+    {"prefix":"14abfae827","published_date":"2025-10-17","publication_quote":"Oct 17, 2025"},
+    {"prefix":"a3970aaf16","published_date":"2025-10-28","publication_quote":"October 28, 2025"},
+    {"prefix":"dafaa3ed57","published_date":"2025-10-21","publication_quote":"October 21, 2025"},
+    {"prefix":"43761a5253","published_date":"2025-10-27","publication_quote":"October 27, 2025"},
+    {"prefix":"f23a716c3b","published_date":"2025-12-02","publication_quote":"December 02, 2025"},
+    {"prefix":"561a33c7b8","published_date":"2025-10-30","publication_quote":"October 30, 2025"},
+    {"prefix":"da7dc47790","published_date":"2025-10-30","publication_quote":"October 30, 2025"},
+    {"prefix":"63450f617d","published_date":"2025-11-24","publication_quote":"Nov 24, 2025"},
+    {"prefix":"77038b57f1","published_date":"2025-11-03","publication_quote":"November 03, 2025"}
+  ]
+}

@@ -1,0 +1,2776 @@
+{
+  "schema_version": 4,
+  "review_method": "Independent official-source review; partial documentary network, not a certified historical security master",
+  "sources": {
+    "adi_tsmc24": {
+      "url": "https://investor.analog.com/node/28126/pdf",
+      "published_date": "2024-02-22",
+      "locator": "Official release main body and displayed publication date",
+      "summary": "Long-term wafer capacity via majority-owned JASM, 40nm and finer; no fabricated contract end"
+    },
+    "strategy_aws25": {
+      "url": "https://software.strategy.com/pl/blog/honoring-achievement-strategys-2025-partner-awards",
+      "published_date": "2025-05-06",
+      "locator": "Official release main body and displayed publication date",
+      "summary": "Strategy software business explicitly describes AWS strategic partnership; NOT bitcoin custody exposure"
+    },
+    "ross_credit25": {
+      "url": "https://www.sec.gov/Archives/edgar/data/745732/000074573225000036/rost-20250627.htm",
+      "published_date": "2025-06-30",
+      "locator": "Official release main body and displayed publication date",
+      "summary": "Bank named in 2025 revolving credit facility; availability is not drawn exposure",
+      "date_evidence_url": "https://www.sec.gov/Archives/edgar/data/745732/000074573225000036/0000745732-25-000036-index.html"
+    },
+    "usbank_fiserv25": {
+      "url": "https://www.usbank.com/about-us-bank/company-blog/article-library/us-bank-and-fiserv-create-market-leading-integrated-agent-card-issuance.html",
+      "published_date": "2025-06-13",
+      "locator": "Official release main body and displayed publication date",
+      "summary": "Elan Financial Services agent card issuance partnership; conversion forecast not treated as completed"
+    },
+    "kmb_suzano25": {
+      "url": "https://www.investor.kimberly-clark.com/news-releases/news-release-details/kimberly-clark-announces-major-step-forward-its-powering-care",
+      "published_date": "2025-06-05",
+      "locator": "Official release main body and displayed publication date",
+      "summary": "Announced international tissue/professional products strategic joint venture, subject to closing"
+    },
+    "starbucks_pepsi25": {
+      "url": "https://about.starbucks.com/stories/2025/new-ready-to-drink-starbucks-iced-energy-and-frappuccino-lite-now-available/",
+      "published_date": "2025-03-27",
+      "locator": "Official release main body and displayed publication date",
+      "summary": "North American Coffee Partnership, joint development of US ready-to-drink beverages"
+    },
+    "moodys_msft26": {
+      "url": "https://www.moodys.com/web/en/us/media-relations/press-releases/moodys-advances-decision-grade-credit-intelligence-powered-by-microsoft-365-copilot.html",
+      "published_date": "2026-04-21",
+      "locator": "Official release main body and displayed publication date",
+      "summary": "Credit intelligence integration and distribution through Microsoft AI workflows"
+    },
+    "pnc_coinbase25": {
+      "url": "https://pnc.mediaroom.com/2025-07-22-PNC-Bank,-Coinbase-Announce-Strategic-Partnership-to-Advance-Digital-Asset-Solutions-and-Expand-Banking-Services",
+      "published_date": "2025-07-22",
+      "locator": "Official release main body and displayed publication date",
+      "summary": "Banking services and Crypto-as-a-Service partnership; no fabricated financial weight"
+    },
+    "nee_meta25": {
+      "url": "https://newsroom.nexteraenergy.com/2025-12-08-NextEra-Energy-Resources-and-Meta-Strengthen-American-Energy-Leadership",
+      "published_date": "2025-12-08",
+      "locator": "Official release main body and displayed publication date",
+      "summary": "11 power purchase and two energy-storage agreements, approximately 2.5GW contracted; NOT all operating"
+    },
+    "aep_jv25": {
+      "url": "https://www.aep.com/news/stories/view/10047/",
+      "published_date": "2025-02-27",
+      "locator": "Official release main body and displayed publication date",
+      "summary": "Through Transource, Valley Link JV with Dominion and FirstEnergy, approved PJM transmission projects"
+    },
+    "sempra_kkr25": {
+      "url": "https://sempra.com/newsroom/press-releases/sempra-announces-strategic-transactions-advancing-goal-building-leading-us",
+      "published_date": "2025-09-23",
+      "locator": "Official release main body and displayed publication date",
+      "summary": "Agreement to sell 45% of SI Partners to KKR affiliates with CPP; closing not certified by this announcement"
+    },
+    "nucor_nuclear25": {
+      "url": "https://www.thenuclearcompany.com/posts/the-nuclear-company-collaborating-with-nucor-to-promote-the-rebuilding-of-the-u-s-nuclear-supply-chain",
+      "published_date": "2025-09-26",
+      "locator": "Official release main body and displayed publication date",
+      "summary": "Strategic agreement to evaluate nuclear-grade steel supply-chain development; not a firm steel order"
+    },
+    "cat_nvda26": {
+      "url": "https://investors.caterpillar.com/news/news-details/2026/Caterpillar-Teams-With-NVIDIA-to-Revolutionize-Heavy-Industry-with-Physical-AI-and-Robotics/default.aspx",
+      "published_date": "2026-01-07",
+      "locator": "Official release main body and displayed publication date",
+      "summary": "Expanded physical-AI and robotics collaboration across machines and manufacturing"
+    },
+    "up_ns25": {
+      "url": "https://www.up.com/press-releases/growth/norfolk-southern-transcontinental-nr-250729",
+      "published_date": "2025-07-29",
+      "locator": "Official release main body and displayed publication date",
+      "summary": "Proposed transcontinental railroad merger, subject to STB review; NOT completed ownership"
+    },
+    "spgi_aws25": {
+      "url": "https://press.aboutamazon.com/aws/2025/12/s-p-global-collaborates-with-aws-to-bring-trusted-data-directly-to-customer-ai-workflows",
+      "published_date": "2025-12-01",
+      "locator": "Official release main body and displayed publication date",
+      "summary": "S&P data and intelligence integrations in AWS AI workflows"
+    },
+    "cisco_nvda25": {
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2025/m10/cisco-delivers-ai-networking-innovations-across-neocloud-enterprise-and-telecom-with-nvidia.html",
+      "published_date": "2025-10-28",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Secure AI Factory and networking integration; refreshed deployed product collaboration"
+    },
+    "hp_platform26": {
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-powers-the-work-of-everyday-life.html",
+      "published_date": "2026-01-05",
+      "locator": "Official announcement body and displayed date",
+      "summary": "OmniBook processor options name this technology vendor; NOT proof of a direct HP procurement contract"
+    },
+    "microchip_tsmc24": {
+      "url": "https://www.microchip.com/en-us/about/news-releases/corporate/microchip-technology-expands-partnership-with-tsmc-to-strengthen",
+      "published_date": "2024-04-08",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Expanded specialized 40nm foundry capacity via JASM; no recent confirmation or exact end supplied"
+    },
+    "mrvl_aws24": {
+      "url": "https://www.marvell.com/company/newsroom/marvell-expands-strategic-collaboration-aws-enable-accelerated-infrastructure-ai-cloud.html",
+      "published_date": "2024-12-02",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Five-year agreement includes custom AI and data center semiconductors; term retained, not converted to an invented economic end"
+    },
+    "bkng_etraveli25": {
+      "url": "https://www.bookingholdings.com/press-releases/booking-com-and-etraveli-group-extend-strategic-partnership/",
+      "published_date": "2025-06-12",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Eight-year extension of existing flight distribution partnership; not an acquisition"
+    },
+    "ebay_klarna25": {
+      "url": "https://www.ebayinc.com/stories/news/ebay-and-klarna-deepen-global-strategic-partnership-to-empower-flexible-shopping-in-the-us/",
+      "published_date": "2025-04-23",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Flexible payment partnership expanded to the US marketplace"
+    },
+    "lowes_drone26": {
+      "url": "https://corporate.lowes.com/newsroom/press-releases/lowes-becomes-first-home-improvement-retailer-offer-drone-delivery",
+      "published_date": "2026-09-24",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Wing drone fulfillment pilot; Google issuer proxy, not duplicate GOOG/GOOGL companies"
+    },
+    "biogen_city25": {
+      "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-and-city-therapeutics-announce-strategic-research",
+      "published_date": "2025-05-27",
+      "locator": "Official announcement body and displayed date",
+      "summary": "RNAi research collaboration combining City engineering and Biogen delivery technology"
+    },
+    "cigna_headspace25": {
+      "url": "https://newsroom.cigna.com/2025-11-10-Headspace-for-Cigna-Healthcare-Enhances-Everyday-Mental-Health-Support-Through-Self-Guided%2C-Science-Backed-Resources",
+      "published_date": "2025-11-10",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Cigna Healthcare mental health service collaboration with Headspace"
+    },
+    "cvs_google26": {
+      "url": "https://www.cvshealth.com/news/company-news/cvs-health-and-google-cloud-announce-new-strategic-partnership.html",
+      "published_date": "2026-03-05",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Health100 consumer engagement collaboration powered by Google Cloud; future platform availability not inferred"
+    },
+    "danaher_astra25": {
+      "url": "https://investors.danaher.com/2025-05-29-Danaher-Announces-Diagnostic-Development-and-Commercialization-Partnership-to-Scale-Precision-Medicine",
+      "published_date": "2025-05-29",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Diagnostic development and commercialization partnership for precision medicine"
+    },
+    "humana_care25": {
+      "url": "https://policy.humana.com/news-and-resources/news-press/2025/humana-announces-new-agreements-to-expand-specialized-care",
+      "published_date": "2025-08-27",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Named value-based musculoskeletal care partner; individual rollout geography/dates not generalized nationwide"
+    },
+    "lilly_nvda26": {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-lilly-announce-co-innovation-lab-to-reinvent-drug-discovery-in-the-age-of-ai",
+      "published_date": "2026-01-12",
+      "locator": "Official announcement body and displayed date",
+      "summary": "AI co-innovation lab, joint prospective infrastructure/research investment"
+    },
+    "medtronic_philips25": {
+      "url": "https://news.medtronic.com/Medtronic-announces-strategic-partnership-with-Philips-to-expand-access-to-patient-monitoring-technology",
+      "published_date": "2025-07-02",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Renewed multi-year patient monitoring agreement; thirty-year relationship is not the new contract duration"
+    },
+    "thermo_nvda26": {
+      "url": "https://ir.thermofisher.com/investors/news-events/news/news-details/2026/Thermo-Fisher-Scientific-Announces-Strategic-Collaboration-With-NVIDIA-Leveraging-AI-to-Advance-Scientific-Instrumentation-and-Accelerate-Laboratory-Performance/default.aspx",
+      "published_date": "2026-01-12",
+      "locator": "Official announcement body and displayed date",
+      "summary": "AI instrumentation and laboratory automation collaboration"
+    },
+    "unh_fairview25": {
+      "url": "https://www.unitedhealthgroup.com/newsroom/posts/2025/2025-7-partnership-chronic-conditions.html",
+      "published_date": "2025-07-22",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Nutrition and chronic-condition program with strategic investment and technical assistance; not a disclosed supply contract"
+    },
+    "colgate_who26": {
+      "url": "https://www.colgatepalmolive.com/en-us/news/colgate-palmolive-and-who-foundation-announce-global-partnership-on-oral-health",
+      "published_date": "2026-01-20",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Four-year oral health funding commitment; public-health program, NOT commercial supply"
+    },
+    "digital_oracle25": {
+      "url": "https://www.digitalrealty.com/about/newsroom/press-releases/123332/digital-realty-teams-with-oracle-solution-centers-to-help-organizations-accelerate-ai-and-cloud-innovation",
+      "published_date": "2025-07-24",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Oracle Solution Centers and Digital Realty hybrid IT/AI collaboration"
+    },
+    "duke_load26": {
+      "url": "https://news.duke-energy.com/releases/duke-energy-protects-customers-from-data-center-costs",
+      "published_date": "2026-10-07",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Named participant in large-load customer protection agreement; not evidence of a quantified energy delivery contract"
+    },
+    "csx_cpkc25": {
+      "url": "https://www.csx.com/index.cfm/about-us/media/press-releases/csx-cpkc-create-faster-freight-solutions-with-southeast-mexico-express/",
+      "published_date": "2025-07-21",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Southeast Mexico Express rail routing collaboration, an operational corridor not ownership"
+    },
+    "deere_spacex24": {
+      "url": "https://www.deere.com/en/news/all-news/john-deere-partnership-with-spacex/",
+      "published_date": "2024-01-16",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Rural SATCOM service agreement using Starlink; no current-state refresh assumed"
+    },
+    "newmont_cat24": {
+      "url": "https://www.newmont.com/investors/news-release/news-details/2024/Newmont-Receives-First-Battery-Electric-Large-Mining-Truck/default.aspx",
+      "published_date": "2024-10-29",
+      "locator": "Official announcement body and displayed date",
+      "summary": "Strategic alliance confirmed by commissioning first battery-electric mining truck; no indefinite forward fill"
+    },
+    "morgan_openai24": {
+      "url": "https://www.morganstanley.com/press-releases/morgan-stanley-research-announces-askresearchgpt",
+      "published_date": "2024-10-23",
+      "locator": "Official announcement body and displayed date",
+      "summary": "AskResearchGPT deployment through existing OpenAI relationship; no exclusive supply inference"
+    },
+    "tx_invest25": {
+      "url": "https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html",
+      "published_date": "2025-06-18",
+      "locator": "Official announcement main body and date heading",
+      "summary": "Named strategic semiconductor technology partner in TI capacity announcement; no undisclosed individual procurement share inferred"
+    },
+    "bms_bolt25": {
+      "url": "https://news.bostonscientific.com/2025-04-23-Boston-Scientific-announces-results-for-first-quarter-2025?asPDF=1",
+      "published_date": "2025-04-23",
+      "locator": "Official announcement main body and date heading",
+      "summary": "Q1 release confirms completed Bolt Medical acquisition; completion day within quarter not invented"
+    },
+    "jnj_legend25": {
+      "url": "https://www.jnj.com/media-center/press-releases/single-infusion-of-carvykti-ciltacabtagene-autoleucel-delivered-lasting-treatment-free-remissions-for-at-least-five-years-in-patients-with-relapsed-or-refractory-multiple-myeloma",
+      "published_date": "2025-06-03",
+      "locator": "Official announcement main body and date heading",
+      "summary": "CARVYKTI worldwide license/development/commercialization collaboration, confirmed in trial update"
+    },
+    "parker_filter26": {
+      "url": "https://investors.parker.com/news-events/press-releases/detail/510/parker-completes-acquisition-of-filtration-group-corporation",
+      "published_date": "2026-08-13",
+      "locator": "Official announcement main body and date heading",
+      "summary": "Acquisition completion confirmed August 13, NOT August 6 as report 2 stated"
+    },
+    "eaton_satair25": {
+      "url": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2025/eaton-extends-global-exclusive-distribution-agreement-with-satai.html",
+      "published_date": "2025-10-15",
+      "locator": "Official announcement main body and date heading",
+      "summary": "Exclusive global distribution agreement extended for specified commercial fuel components"
+    },
+    "wmb_anchor24": {
+      "url": "https://www.williams.com/2024/11/06/williams-delivers-record-third-quarter-results-driven-by-continued-strength-of-base-business/",
+      "published_date": "2024-11-06",
+      "locator": "Official announcement main body and date heading",
+      "summary": "Williams commissioned facilities receiving Chevron Anchor production in August 2024"
+    },
+    "mondelez_accel25": {
+      "url": "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-joins-100-accelerator-help-advance-more/",
+      "published_date": "2025-06-02",
+      "locator": "Official announcement main body and date heading",
+      "summary": "100+ Accelerator corporate co-sponsor; innovation partnership, NOT a supplier/customer contract"
+    },
+    "yum_nvda25": {
+      "url": "https://investors.yum.com/news-events/financial-releases/news-details/2025/Yum-Brands-to-Accelerate-AI-Innovation-in-an-Industry-First-Collaboration-With-NVIDIA/default.aspx",
+      "published_date": "2025-03-18",
+      "locator": "Official announcement main body and date heading",
+      "summary": "AI restaurant technology collaboration; proprietary Yum technology stack"
+    },
+    "apd_taiwan26": {
+      "url": "https://www.sec.gov/Archives/edgar/data/2969/000000296926000034/exhibit99130jun26.htm",
+      "published_date": "2026-07-30",
+      "locator": "Official announcement main body and date heading",
+      "summary": "Long-term gas agreement for unnamed semiconductor maker, four air separation units; no guessed TSMC identity"
+    },
+    "pg_partners26": {
+      "url": "https://us.pg.com/blogs/supplier-excellence-awards/",
+      "published_date": "2026-01-26",
+      "locator": "Official announcement main body and date heading",
+      "summary": "Over 50000 external business partners, not 50000 known individual graph neighbors"
+    },
+    "gis_jvs25": {
+      "url": "https://investors.generalmills.com/press-releases/press-release-details/2025/General-Mills-Reports-Fiscal-2025-Fourth-quarter-and-Full-year-Results-and-Provides-Fiscal-2026-Outlook/default.aspx",
+      "published_date": "2025-06-25",
+      "locator": "Official announcement main body and date heading",
+      "summary": "Combined JV result from CPW and Haagen-Dazs Japan, NOT Nestle alone"
+    },
+    "xom_stabroek25": {
+      "url": "https://corporate.exxonmobil.com/news/news-releases/2025/0922_exxonmobil-guyana-expands-capacity-with-seventh-offshore-development",
+      "published_date": "2025-09-22",
+      "locator": "Official announcement main body and date heading",
+      "summary": "ExxonMobil Guyana operator holds 45% interest in Stabroek block"
+    },
+    "elv_nachc25": {
+      "url": "https://www.elevancehealth.com/newsroom/elevance-health-national-association-of-community-health-centers-partnership-integrates-food-as-medicine-with-primary-care",
+      "published_date": "2025-08-18",
+      "locator": "Official announcement main body and date heading",
+      "summary": "Food-as-medicine primary care collaboration with NACHC; distinct healthcare/public-health channel"
+    },
+    "honeywell_dow26": {
+      "url": "https://investor.honeywell.com/news-releases/news-release-details/honeywell-aerospace-department-war-sign-groundbreaking-agreement",
+      "published_date": "2026-03-25",
+      "locator": "Official announcement main body and date heading",
+      "summary": "Aerospace supplier framework; attribution to former Honeywell perimeter before known spin-off"
+    },
+    "honeywell_spin26": {
+      "url": "https://www.honeywell.com/us/en/news/press-releases/2026/06/honeywell-technologies-launches-independent-pure-play-automation-company-following-honeywell-aerospace-spin-off",
+      "published_date": "2026-06-29",
+      "locator": "Official announcement main body and date heading",
+      "summary": "Parent attribution censored after Aerospace separation; NOT assertion that the supply contract ended"
+    },
+    "northrop_framework26": {
+      "url": "https://northropgrumman.gcs-web.com/news-releases/news-release-details/northrop-grumman-enters-3-billion-landmark-agreements-accelerate",
+      "published_date": "2026-08-03",
+      "locator": "Official announcement main body and date heading",
+      "summary": "Missile interceptor multi-year framework agreement; combined award not assigned individually"
+    },
+    "mmm_msft26": {
+      "url": "https://news.3m.com/2026-07-15-3M-and-Microsoft-announce-strategic-partnership-to-advance-AI-data-center-infrastructure-and-enterprise-transformation",
+      "published_date": "2026-07-15",
+      "locator": "Official announcement main body and date heading",
+      "summary": "3M optical interconnect and Microsoft AI/enterprise transformation strategic partnership"
+    },
+    "amex25": {
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/axp-20251231.htm",
+      "published_date": "2026-02-06",
+      "locator": "Official announcement main body and date heading",
+      "summary": "Named cobrand card arrangement in FY2025 annual report",
+      "date_evidence_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/0000004962-26-000080-index.html"
+    },
+    "schwab_wealth25": {
+      "url": "https://pressroom.aboutschwab.com/press-releases/press-release/2025/Schwab-Announces-Strategic-Investment-in-Wealth-com-to-Support-Estate-Planning-Capabilities-for-Investors/default.aspx",
+      "published_date": "2025-04-16",
+      "locator": "Official announcement main body and date heading",
+      "summary": "Strategic investment in estate planning technology company; size and ownership share undisclosed"
+    },
+    "amgn_generate22": {
+      "url": "https://www.amgen.com/newsroom/press-releases/2022/01/amgen-and-generate-biomedicines-announce-multitarget-multimodality-research-collaboration-agreement",
+      "published_date": "2022-01-06",
+      "locator": "Official announcement main body and date heading",
+      "summary": "Historical research collaboration, upfront payment and conditional aggregate milestone potential"
+    },
+    "abbott25": {
+      "url": "https://abbott.mediaroom.com/2026-01-22-Abbott-Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-2026-Financial-Outlook",
+      "published_date": "2026-01-22",
+      "locator": "Official announcement main body and date heading",
+      "summary": "FY2025 consolidated sales; publication Jan22 NOT Jan23; T3 device figures not relabeled T4"
+    },
+    "blackrock_kia25": {
+      "url": "https://ir.blackrock.com/news-and-events/press-releases/press-releases-details/2025/MGX-BlackRock-Global-Infrastructure-Partners-and-Microsoft-Welcome-Kuwait-Investment-Authority-KIA-to-the-AI-Infrastructure-Partnership/default.aspx",
+      "published_date": "2025-06-03",
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "AI Infrastructure Partnership participants confirmed when KIA joined; GIP is part of BlackRock, not a second independent issuer"
+    },
+    "statestreet_apex25": {
+      "url": "https://investors.statestreet.com/investor-news-events/press-releases/news-details/2025/State-Street-Corporation-and-Apex-Fintech-Solutions-Announce-Strategic-Partnership-to-Address-Growing-Global-Wealth-Market-Opportunity/default.aspx",
+      "published_date": "2025-09-03",
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Digital custody and clearing strategic partnership"
+    },
+    "capital_discover25": {
+      "url": "https://investor.capitalone.com/news-releases/news-release-details/capital-one-completes-acquisition-discover/",
+      "published_date": "2025-05-18",
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Completed acquisition and merger; preserve historical Discover identity, not an autonomous ongoing partnership"
+    },
+    "goldman_apple26": {
+      "url": "https://www.goldmansachs.com/pressroom/press-releases/2026/goldman-sachs-announces-agreement-to-transition-apple-card-program-to-chase/",
+      "published_date": "2026-01-07",
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Goldman continues operating Apple Card until transition completes; approximate 24-month forecast is not a closing date"
+    },
+    "chase_apple26": {
+      "url": "https://www.jpmorganchase.com/newsroom/press-releases/2026/chase-to-become-new-issuer-of-apple-card",
+      "published_date": "2026-01-07",
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Announced future Apple Card issuer; roughly 24-month migration, not current ownership of every account"
+    },
+    "tgt_ulta25": {
+      "url": "https://www.ulta.com/investor/sec-filings/all-sec-filings/content/0001104659-25-078160/0001104659-25-078160.pdf",
+      "published_date": "2025-08-14",
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Existing shop-in-shop partnership until an unspecified day in August 2026; conservatively censored during that month"
+    },
+    "emerson_aspen25": {
+      "url": "https://www.emerson.com/en/corporate/news/2025/emerson-completes-acquisition-of-remaining-outstanding-shares-of-aspentech",
+      "published_date": "2025-03-12",
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "All previously unowned shares acquired March12; subsequent delisting does not create a separate tradable issuer"
+    },
+    "deere_spacex25": {
+      "url": "https://www.deere.com.au/en/news/all-news/jdlink-boost-enhances-connectivity/",
+      "published_date": "2025-07-17",
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "JDLink Boost uses SpaceX Starlink; Australian operating update refreshes the documented relationship, not worldwide uptake"
+    },
+    "psa_nsa26": {
+      "url": "https://investors.publicstorage.com/news-events/press-releases/news-details/2026/Public-Storage-Announces-Closing-of-National-Storage-Affiliates-Acquisition/default.aspx",
+      "published_date": "2026-07-22",
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Acquisition completed; transaction event, not an indefinitely independent operating counterparty"
+    },
+    "stld_nee23": {
+      "url": "https://ir.steeldynamics.com/steel-dynamics-accelerates-progress-towards-decarbonization-goals-with-renewable-energy/",
+      "published_date": "2023-07-31",
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Subsidiary renewable product purchase agreement, 308MW new wind project; no silent refresh to 2026"
+    },
+    "gilead_paho26": {
+      "url": "https://www.gilead.com/news/news-details/2026/gilead-and-paho-announce-milestone-partnership-to-accelerate-access-to-twice-yearly-lenacapavir-for-hiv-prevention-across-latin-america-and-the-caribbean",
+      "published_date": null,
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Lenacapavir access agreement for Latin America/Caribbean; publication not yet independently recovered, no historical backfill"
+    },
+    "cop_qatar_current": {
+      "url": "https://globallng.conocophillips.com/qatarenergy-lng/",
+      "published_date": null,
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Three named QatarEnergy LNG joint ventures confirmed by current company page; publication unknown"
+    },
+    "hershey_palm_current": {
+      "url": "https://www.thehersheycompany.com/en_us/home/sustainability/sustainability-issues/palm-oil.html",
+      "published_date": null,
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Named direct palm-oil supplier; current page, publication unverified"
+    },
+    "tjx_cards_current": {
+      "url": "https://tjmaxx.tjx.com/m/jump/topic/find-help/TJX-Rewards-Credit-Card/6500011p",
+      "published_date": null,
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "TJX Rewards credit card issuer identified on current page; no historical publication assumed"
+    },
+    "costco_cards_current": {
+      "url": "https://www.costco.com/credit-card.Html",
+      "published_date": null,
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Costco Anywhere co-branded card issued by Citi; current page, publication not certified"
+    },
+    "shw_boeing20": {
+      "url": "https://industrial.sherwin-williams.com/na/us/en/aerospace/media-center/news/boeing-premier-bidder-program.html",
+      "published_date": "2020-09-15",
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Aerospace coatings supplier admitted to Boeing Premier Bidder Program; no claim of current 2026 membership"
+    },
+    "gd_lmt24": {
+      "url": "https://news.lockheedmartin.com/2024-08-13-lockheed-martin-and-general-dynamics-announce-solid-rocket-motor-strategic-teaming-agreement",
+      "published_date": "2024-08-13",
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Solid rocket motor teaming agreement, initial GMLRS production intended from 2025; rollout not certified"
+    },
+    "abbott_q325": {
+      "url": "https://abbott.mediaroom.com/2025-10-15-Abbott-Reports-Third-Quarter-2025-Results-and-Reaffirms-Full-Year-Guidance",
+      "published_date": "2025-10-15",
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Medical Devices sales and Diabetes Care growth belong to Q3, NOT Q4 as report2 labeled"
+    },
+    "stryker_cmr26": {
+      "url": "https://www.stryker.com/us/en/about/news/2026/stryker-cmr-surgical-announce-strategic-alliance-advance-robotic-assisted-surgery.html",
+      "published_date": "2026-10-12",
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Preferred equity investment, option and US commercial agency announced; investment subject to closing conditions"
+    },
+    "intuitive_marketing26": {
+      "url": "https://isrg.intuitive.com/news-releases/news-release-details/intuitive-collaborates-deion-coach-prime-sanders-raise-patient/",
+      "published_date": "2026-07-27",
+      "locator": "Official release or filing: main body and displayed date",
+      "summary": "Patient awareness collaboration, marketing only; excluded from default business message network"
+    },
+    "homedepot_google26": {
+      "url": "https://www.googlecloudpresscorner.com/2026-01-11-The-Home-Depot-and-Google-Cloud-Launch-Agentic-AI-Tools-to-Help-Customers-and-Associates-Bring-Projects-from-How-to-to-Done",
+      "published_date": "2026-01-11",
+      "locator": "Official filing/announcement body and date heading",
+      "summary": "Expanded agentic AI retail technology partnership, not a disclosed inventory supply contract"
+    },
+    "altria_jt_current": {
+      "url": "https://www.altria.com/about-altria/our-companies/horizon",
+      "published_date": null,
+      "locator": "Official filing/announcement body and date heading",
+      "summary": "Majority-owned Horizon Innovations JV for US heated tobacco; August2025 event is not this page's publication date"
+    },
+    "merck_moderna25": {
+      "url": "https://www.merck.com/wp-content/uploads/sites/124/2025/10/3Q25-Form-10-Q-2025-11-05.pdf",
+      "published_date": "2025-11-05",
+      "locator": "Official filing/announcement body and date heading",
+      "summary": "Joint intismeran/V940 development and commercialization, collaboration confirmed in Q3 filing"
+    },
+    "gamestop_coinbase25": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000013/gme-20260131.htm",
+      "published_date": "2026-03-24",
+      "locator": "Official filing/announcement body and date heading",
+      "summary": "Coinbase Credit collateral/OTC derivative counterparty, agreement January16; not guessed bitcoin custody from wallet transfers",
+      "date_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000013/0001326380-26-000013-index.htm"
+    },
+    "prologis_q225": {
+      "url": "https://ir.prologis.com/financials/sec-filings/content/0000950170-25-096077/pld-ex99_1.htm",
+      "published_date": "2025-07-16",
+      "locator": "Official filing/announcement body and date heading",
+      "summary": "Named logistics-property customer; owned-and-managed net effective rent share, not customer consolidated revenue"
+    },
+    "prologis_q226": {
+      "url": "https://ir.prologis.com/financials/sec-filings/content/0001193125-26-305416/pld-ex99_1.htm",
+      "published_date": "2026-07-16",
+      "locator": "Official filing/announcement body and date heading",
+      "summary": "Named logistics-property customer; Q2 2026 owned-and-managed net effective rent share"
+    },
+    "realty_tenants25": {
+      "url": "https://www.realtyincome.com/sites/realty-income/files/2026-02/q4-2025-supplemental-report.pdf",
+      "published_date": "2026-02-24",
+      "locator": "Official filing/announcement body and date heading",
+      "summary": "Named leased-property client; percentage of annualized base rent, excluding stated financing income"
+    },
+    "american_tower25": {
+      "url": "https://americantower.gcs-web.com/static-files/66b0603a-d360-436a-93ec-1e9b3d369a83",
+      "published_date": "2026-02-24",
+      "locator": "Official filing/announcement body and date heading",
+      "summary": "Named tower tenant; share of AMT total FY2025 revenue, not individual telecom's costs",
+      "date_evidence_url": "https://americantower.gcs-web.com/sec-filings/sec-filing/10-k/0001053507-26-000035"
+    },
+    "ups_amazon25": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026008432/ups-20251231.htm",
+      "published_date": "2026-02-17",
+      "locator": "Official filing/announcement body and date heading",
+      "summary": "Amazon customer revenue concentration in FY2025; reduction plans do not imply termination",
+      "date_evidence_url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026008432/0001628280-26-008432-index.html"
+    },
+    "wm_stericycle24": {
+      "url": "https://investors.wm.com/news-releases/news-release-details/wm-completes-acquisition-stericycle/",
+      "published_date": "2024-11-04",
+      "locator": "Official filing/announcement body and date heading",
+      "summary": "Completed acquisition; historical former-listed company, not retained as a current tradable peer"
+    },
+    "wm_health25": {
+      "url": "https://investors.wm.com/news-releases/news-release-details/wm-announces-second-quarter-2025-earnings",
+      "published_date": "2025-07-28",
+      "locator": "Official filing/announcement body and date heading",
+      "summary": "Healthcare Solutions operating contribution and acquisition integration confirm acquired business in reporting perimeter"
+    },
+    "fcx_ptfi_current": {
+      "url": "https://www.fcx.com/operations/indonesia",
+      "published_date": null,
+      "locator": "Official filing/announcement body and date heading",
+      "summary": "Current ownership 48.76%, remainder held collectively by Indonesian state/regional entities; historical dates not recovered"
+    },
+    "simon_q126": {
+      "url": "https://investors.simon.com/news-releases/news-release-details/simonr-reports-first-quarter-2026-results-increases-full-year",
+      "published_date": "2026-05-11",
+      "locator": "Official filing/announcement body and date heading",
+      "summary": "US malls/Premium Outlets operating metrics, not named-tenant arcs"
+    },
+    "exelon25": {
+      "url": "https://investors.exeloncorp.com/static-files/9f98ddb6-3499-478c-8da7-615e3c6bf8a8",
+      "published_date": "2026-02-12",
+      "locator": "Official filing/announcement body and date heading",
+      "summary": "Regulated utility subsidiary; ownership share confirmed at FY2025 end",
+      "date_evidence_url": "https://investors.exeloncorp.com/sec-filings/sec-filing/10-k/0001109357-26-000018"
+    },
+    "southern_fiber25": {
+      "url": "https://southerncompany.mediaroom.com/2025-04-22-Southern-Telecom-secures-largest-fiber-deal-in-company-history-with-hyperscale-customer",
+      "published_date": "2025-04-22",
+      "locator": "Official filing/announcement body and date heading",
+      "summary": "Release explicitly identifies Southern Telecom as wholly owned; named hyperscale client remains anonymous"
+    },
+    "adobe_ecosystem26": {
+      "url": "https://news.adobe.com/news/2026/04/adobe-expands-partner-ecosystem",
+      "published_date": "2026-04-20",
+      "locator": "Official release/filing body, displayed date; scopes distinguish announcements from operations",
+      "summary": "Named agentic-workflow ecosystem collaborator; no common procurement weight inferred"
+    },
+    "ibm_salesforce25": {
+      "url": "https://newsroom.ibm.com/blog-how-ibm-is-helping-deliver-customers-trusted-data-across-salesforce-for-agentic-enterprises",
+      "published_date": "2025-10-15",
+      "locator": "Official release/filing body, displayed date; scopes distinguish announcements from operations",
+      "summary": "Data and agentic enterprise integration collaboration at Dreamforce2025"
+    },
+    "starbucks_pepsi26": {
+      "url": "https://about.starbucks.com/stories/2026/starbucks-continues-to-go-all-in-on-protein-with-new-bottled-coffee-protein-beverages/",
+      "published_date": "2026-02-26",
+      "locator": "Official release/filing body, displayed date; scopes distinguish announcements from operations",
+      "summary": "North American Coffee Partnership reaffirmed for new ready-to-drink Coffee and Protein beverages"
+    },
+    "dti25": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1884516/000119312526095973/dti-20251231.htm",
+      "published_date": "2026-03-06",
+      "locator": "Official release/filing body, displayed date; scopes distinguish announcements from operations",
+      "summary": "Named FY2025 customer; OSC/E&P category revenue shares are not assigned to individual counterparties",
+      "date_evidence_url": "https://www.sec.gov/Archives/edgar/data/1884516/000119312526095973/0001193125-26-095973-index.htm"
+    },
+    "eqix_nvda26": {
+      "url": "https://investor.equinix.com/news-events/press-releases/detail/1122/equinix-accelerates-ai-inference-for-enterprises-with",
+      "published_date": "2026-09-02",
+      "locator": "Official release/filing body, displayed date; scopes distinguish announcements from operations",
+      "summary": "Existing NVIDIA collaboration expanded; new Inference Exchange expected Q1 2027 is NOT treated as operating already"
+    },
+    "cme_google26": {
+      "url": "https://www.cmegroup.com/notices/electronic-trading/2026/06/20260622.html",
+      "published_date": "2026-06-22",
+      "locator": "Official release/filing body, displayed date; scopes distinguish announcements from operations",
+      "summary": "Google Cloud migration preparation notice confirms ongoing program; Livestock Q4 migration is prospective"
+    },
+    "tsmc_awards25": {
+      "url": "https://pr.tsmc.com/english/news/3274",
+      "published_date": "2025-11-28",
+      "locator": "Official release/filing main body and displayed publication date",
+      "summary": "Named 2025 TSMC supplier award recipient; publication uses displayed Nov28 issue date, not Nov25 event"
+    },
+    "kmb_arbex26": {
+      "url": "https://www.investor.kimberly-clark.com/news-releases/news-release-details/introducing-arbex-new-global-leader-tissue-and-hygiene",
+      "published_date": "2026-07-01",
+      "locator": "Official release/filing main body and displayed publication date",
+      "summary": "Arbex independent operations commenced July1; confirmation distinct from conditional June2025 announcement"
+    },
+    "stld_nps25": {
+      "url": "https://ir.steeldynamics.com/steel-dynamics-completes-acquisition-of-the-remaining-55-ownership-interest-in-new-process-steel/",
+      "published_date": "2025-12-01",
+      "locator": "Official release/filing main body and displayed publication date",
+      "summary": "Acquired remaining 55% after already owning 45%; resulting equity ownership is 100%, not 55%"
+    },
+    "rail_gateway25": {
+      "url": "https://www.up.com/announcements/intermodal/PR2025-73",
+      "published_date": "2025-09-15",
+      "locator": "Official release/filing main body and displayed publication date",
+      "summary": "Operational intermodal gateway service, distinct from still-proposed corporate merger"
+    },
+    "nike25": {
+      "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-25-000047/nke-20250531.htm",
+      "published_date": "2025-07-17",
+      "locator": "Official release/filing main body and displayed publication date",
+      "summary": "NIKE Brand FY2025 footwear production geography; three countries cover approximately96%, not a full partition",
+      "date_evidence_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/0000320187-25-000047-index.html"
+    }
+  },
+  "claims": [
+    {
+      "doc": "adi_tsmc24",
+      "subject": "tsmc",
+      "predicate": "supplier",
+      "object": "ADI",
+      "scope": "Long-term wafer capacity via majority-owned JASM, 40nm and finer; no fabricated contract end",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "strategy_aws25",
+      "subject": "MSTR",
+      "predicate": "partner",
+      "object": "AMZN",
+      "scope": "Strategy software business explicitly describes AWS strategic partnership; NOT bitcoin custody exposure",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "ross_credit25",
+      "subject": "BAC",
+      "predicate": "funding",
+      "object": "ROST",
+      "scope": "Bank named in 2025 revolving credit facility; availability is not drawn exposure",
+      "edge_family": "financial",
+      "economic_from": "2025-06-27"
+    },
+    {
+      "doc": "ross_credit25",
+      "subject": "WFC",
+      "predicate": "funding",
+      "object": "ROST",
+      "scope": "Bank named in 2025 revolving credit facility; availability is not drawn exposure",
+      "edge_family": "financial",
+      "economic_from": "2025-06-27"
+    },
+    {
+      "doc": "ross_credit25",
+      "subject": "JPM",
+      "predicate": "funding",
+      "object": "ROST",
+      "scope": "Bank named in 2025 revolving credit facility; availability is not drawn exposure",
+      "edge_family": "financial",
+      "economic_from": "2025-06-27"
+    },
+    {
+      "doc": "ross_credit25",
+      "subject": "USB",
+      "predicate": "funding",
+      "object": "ROST",
+      "scope": "Bank named in 2025 revolving credit facility; availability is not drawn exposure",
+      "edge_family": "financial",
+      "economic_from": "2025-06-27"
+    },
+    {
+      "doc": "usbank_fiserv25",
+      "subject": "USB",
+      "predicate": "partner",
+      "object": "fiserv",
+      "scope": "Elan Financial Services agent card issuance partnership; conversion forecast not treated as completed",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "kmb_suzano25",
+      "subject": "KMB",
+      "predicate": "joint_venture",
+      "object": "suzano",
+      "scope": "Announced international tissue/professional products strategic joint venture, subject to closing",
+      "edge_family": "ownership",
+      "state": "announced"
+    },
+    {
+      "doc": "starbucks_pepsi25",
+      "subject": "SBUX",
+      "predicate": "joint_venture",
+      "object": "PEP",
+      "scope": "North American Coffee Partnership, joint development of US ready-to-drink beverages",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "moodys_msft26",
+      "subject": "MCO",
+      "predicate": "partner",
+      "object": "MSFT",
+      "scope": "Credit intelligence integration and distribution through Microsoft AI workflows",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "pnc_coinbase25",
+      "subject": "PNC",
+      "predicate": "partner",
+      "object": "coinbase",
+      "scope": "Banking services and Crypto-as-a-Service partnership; no fabricated financial weight",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "nee_meta25",
+      "subject": "NEE",
+      "predicate": "supplier",
+      "object": "META",
+      "scope": "11 power purchase and two energy-storage agreements, approximately 2.5GW contracted; NOT all operating",
+      "edge_family": "supply",
+      "quantities": [
+        [
+          "contracted_capacity",
+          "approx",
+          2.5,
+          "GW",
+          "11 PPA and two ESA projects, not realized generation"
+        ]
+      ]
+    },
+    {
+      "doc": "aep_jv25",
+      "subject": "AEP",
+      "predicate": "joint_venture",
+      "object": "context:valley_link",
+      "scope": "Through Transource, Valley Link JV with Dominion and FirstEnergy, approved PJM transmission projects",
+      "edge_family": "ownership"
+    },
+    {
+      "doc": "aep_jv25",
+      "subject": "D",
+      "predicate": "joint_venture",
+      "object": "context:valley_link",
+      "scope": "Dominion is named as Valley Link transmission JV participant; no ownership fraction inferred",
+      "edge_family": "ownership"
+    },
+    {
+      "doc": "aep_jv25",
+      "subject": "firstenergy",
+      "predicate": "joint_venture",
+      "object": "context:valley_link",
+      "scope": "FirstEnergy Transmission named as Valley Link JV participant",
+      "edge_family": "ownership"
+    },
+    {
+      "doc": "sempra_kkr25",
+      "subject": "SRE",
+      "predicate": "acquisition",
+      "object": "context:sempra_infrastructure_sale",
+      "scope": "Agreement to sell 45% of SI Partners to KKR affiliates with CPP; closing not certified by this announcement",
+      "edge_family": "ownership",
+      "state": "announced",
+      "quantities": [
+        [
+          "stake_to_be_sold",
+          "eq",
+          0.45,
+          "fraction",
+          "Sempra Infrastructure Partners equity, announced"
+        ],
+        [
+          "prospective_proceeds",
+          "eq",
+          10000000000,
+          "USD",
+          "Total agreed proceeds before adjustments, staged payment schedule"
+        ]
+      ]
+    },
+    {
+      "doc": "nucor_nuclear25",
+      "subject": "NUE",
+      "predicate": "partner",
+      "object": "the_nuclear_company",
+      "scope": "Strategic agreement to evaluate nuclear-grade steel supply-chain development; not a firm steel order",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "cat_nvda26",
+      "subject": "CAT",
+      "predicate": "partner",
+      "object": "NVDA",
+      "scope": "Expanded physical-AI and robotics collaboration across machines and manufacturing",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "up_ns25",
+      "subject": "UNP",
+      "predicate": "acquisition",
+      "object": "NSC",
+      "scope": "Proposed transcontinental railroad merger, subject to STB review; NOT completed ownership",
+      "edge_family": "ownership",
+      "state": "announced"
+    },
+    {
+      "doc": "spgi_aws25",
+      "subject": "SPGI",
+      "predicate": "partner",
+      "object": "AMZN",
+      "scope": "S&P data and intelligence integrations in AWS AI workflows",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "cisco_nvda25",
+      "subject": "CSCO",
+      "predicate": "partner",
+      "object": "NVDA",
+      "scope": "Secure AI Factory and networking integration; refreshed deployed product collaboration",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "hp_platform26",
+      "subject": "HPQ",
+      "predicate": "product_exposure",
+      "object": "AMD",
+      "scope": "OmniBook processor options name this technology vendor; NOT proof of a direct HP procurement contract",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "hp_platform26",
+      "subject": "HPQ",
+      "predicate": "product_exposure",
+      "object": "INTC",
+      "scope": "OmniBook processor options name this technology vendor; NOT proof of a direct HP procurement contract",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "hp_platform26",
+      "subject": "HPQ",
+      "predicate": "product_exposure",
+      "object": "QCOM",
+      "scope": "OmniBook processor options name this technology vendor; NOT proof of a direct HP procurement contract",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "microchip_tsmc24",
+      "subject": "tsmc",
+      "predicate": "supplier",
+      "object": "MCHP",
+      "scope": "Expanded specialized 40nm foundry capacity via JASM; no recent confirmation or exact end supplied",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "mrvl_aws24",
+      "subject": "MRVL",
+      "predicate": "supplier",
+      "object": "AMZN",
+      "scope": "Five-year agreement includes custom AI and data center semiconductors; term retained, not converted to an invented economic end",
+      "edge_family": "supply",
+      "quantities": [
+        [
+          "announced_contract_duration",
+          "eq",
+          5,
+          "years",
+          "Multi-generational AWS collaboration; contractual start/end not recovered"
+        ]
+      ]
+    },
+    {
+      "doc": "mrvl_aws24",
+      "subject": "MRVL",
+      "predicate": "partner",
+      "object": "AMZN",
+      "scope": "Marvell additionally uses AWS for electronic design automation; distinct technology channel",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "bkng_etraveli25",
+      "subject": "BKNG",
+      "predicate": "partner",
+      "object": "etraveli",
+      "scope": "Eight-year extension of existing flight distribution partnership; not an acquisition",
+      "edge_family": "commercial",
+      "quantities": [
+        [
+          "extension_duration",
+          "eq",
+          8,
+          "years",
+          "Commercial partnership extension; exact contractual end unknown"
+        ]
+      ]
+    },
+    {
+      "doc": "ebay_klarna25",
+      "subject": "EBAY",
+      "predicate": "partner",
+      "object": "klarna",
+      "scope": "Flexible payment partnership expanded to the US marketplace",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "lowes_drone26",
+      "subject": "LOW",
+      "predicate": "partner",
+      "object": "alphabet",
+      "scope": "Wing drone fulfillment pilot; Google issuer proxy, not duplicate GOOG/GOOGL companies",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "lowes_drone26",
+      "subject": "LOW",
+      "predicate": "partner",
+      "object": "doordash",
+      "scope": "DoorDash app ordering for Lowe's drone fulfillment pilot",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "biogen_city25",
+      "subject": "BIIB",
+      "predicate": "partner",
+      "object": "city_therapeutics",
+      "scope": "RNAi research collaboration combining City engineering and Biogen delivery technology",
+      "edge_family": "research"
+    },
+    {
+      "doc": "cigna_headspace25",
+      "subject": "CI",
+      "predicate": "partner",
+      "object": "headspace",
+      "scope": "Cigna Healthcare mental health service collaboration with Headspace",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "cvs_google26",
+      "subject": "CVS",
+      "predicate": "partner",
+      "object": "alphabet",
+      "scope": "Health100 consumer engagement collaboration powered by Google Cloud; future platform availability not inferred",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "danaher_astra25",
+      "subject": "DHR",
+      "predicate": "partner",
+      "object": "astrazeneca",
+      "scope": "Diagnostic development and commercialization partnership for precision medicine",
+      "edge_family": "research"
+    },
+    {
+      "doc": "humana_care25",
+      "subject": "HUM",
+      "predicate": "partner",
+      "object": "vori_health",
+      "scope": "Named value-based musculoskeletal care partner; individual rollout geography/dates not generalized nationwide",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "humana_care25",
+      "subject": "HUM",
+      "predicate": "partner",
+      "object": "hopco",
+      "scope": "Named value-based musculoskeletal care partner; individual rollout geography/dates not generalized nationwide",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "humana_care25",
+      "subject": "HUM",
+      "predicate": "partner",
+      "object": "tailorcare",
+      "scope": "Named value-based musculoskeletal care partner; individual rollout geography/dates not generalized nationwide",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "lilly_nvda26",
+      "subject": "LLY",
+      "predicate": "partner",
+      "object": "NVDA",
+      "scope": "AI co-innovation lab, joint prospective infrastructure/research investment",
+      "edge_family": "research",
+      "quantities": [
+        [
+          "potential_joint_investment",
+          "lte",
+          1000000000,
+          "USD",
+          "Combined Lilly/NVIDIA five-year plan, not individual contributions"
+        ]
+      ]
+    },
+    {
+      "doc": "medtronic_philips25",
+      "subject": "MDT",
+      "predicate": "partner",
+      "object": "philips",
+      "scope": "Renewed multi-year patient monitoring agreement; thirty-year relationship is not the new contract duration",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "thermo_nvda26",
+      "subject": "TMO",
+      "predicate": "partner",
+      "object": "NVDA",
+      "scope": "AI instrumentation and laboratory automation collaboration",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "unh_fairview25",
+      "subject": "UNH",
+      "predicate": "partner",
+      "object": "nonprofit:fairview_health",
+      "scope": "Nutrition and chronic-condition program with strategic investment and technical assistance; not a disclosed supply contract",
+      "edge_family": "social"
+    },
+    {
+      "doc": "colgate_who26",
+      "subject": "CL",
+      "predicate": "funding",
+      "object": "nonprofit:who_foundation",
+      "scope": "Four-year oral health funding commitment; public-health program, NOT commercial supply",
+      "edge_family": "social",
+      "quantities": [
+        [
+          "funding_commitment_duration",
+          "eq",
+          4,
+          "years",
+          "WHO Foundation oral health commitment"
+        ]
+      ]
+    },
+    {
+      "doc": "digital_oracle25",
+      "subject": "DLR",
+      "predicate": "partner",
+      "object": "ORCL",
+      "scope": "Oracle Solution Centers and Digital Realty hybrid IT/AI collaboration",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "duke_load26",
+      "subject": "DUK",
+      "predicate": "partner",
+      "object": "AMZN",
+      "scope": "Named participant in large-load customer protection agreement; not evidence of a quantified energy delivery contract",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "duke_load26",
+      "subject": "DUK",
+      "predicate": "partner",
+      "object": "alphabet",
+      "scope": "Named participant in large-load customer protection agreement; not evidence of a quantified energy delivery contract",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "duke_load26",
+      "subject": "DUK",
+      "predicate": "partner",
+      "object": "META",
+      "scope": "Named participant in large-load customer protection agreement; not evidence of a quantified energy delivery contract",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "duke_load26",
+      "subject": "DUK",
+      "predicate": "partner",
+      "object": "MSFT",
+      "scope": "Named participant in large-load customer protection agreement; not evidence of a quantified energy delivery contract",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "csx_cpkc25",
+      "subject": "CSX",
+      "predicate": "partner",
+      "object": "canadian_pacific_kansas_city",
+      "scope": "Southeast Mexico Express rail routing collaboration, an operational corridor not ownership",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "deere_spacex24",
+      "subject": "DE",
+      "predicate": "partner",
+      "object": "spacex",
+      "scope": "Rural SATCOM service agreement using Starlink; no current-state refresh assumed",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "newmont_cat24",
+      "subject": "NEM",
+      "predicate": "partner",
+      "object": "CAT",
+      "scope": "Strategic alliance confirmed by commissioning first battery-electric mining truck; no indefinite forward fill",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "morgan_openai24",
+      "subject": "MS",
+      "predicate": "partner",
+      "object": "openai",
+      "scope": "AskResearchGPT deployment through existing OpenAI relationship; no exclusive supply inference",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "tx_invest25",
+      "subject": "TXN",
+      "predicate": "partner",
+      "object": "AAPL",
+      "scope": "Named strategic semiconductor technology partner in TI capacity announcement; no undisclosed individual procurement share inferred",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "tx_invest25",
+      "subject": "TXN",
+      "predicate": "partner",
+      "object": "F",
+      "scope": "Named strategic semiconductor technology partner in TI capacity announcement; no undisclosed individual procurement share inferred",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "tx_invest25",
+      "subject": "TXN",
+      "predicate": "partner",
+      "object": "MDT",
+      "scope": "Named strategic semiconductor technology partner in TI capacity announcement; no undisclosed individual procurement share inferred",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "tx_invest25",
+      "subject": "TXN",
+      "predicate": "partner",
+      "object": "NVDA",
+      "scope": "Named strategic semiconductor technology partner in TI capacity announcement; no undisclosed individual procurement share inferred",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "tx_invest25",
+      "subject": "TXN",
+      "predicate": "partner",
+      "object": "spacex",
+      "scope": "Named strategic semiconductor technology partner in TI capacity announcement; no undisclosed individual procurement share inferred",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "bms_bolt25",
+      "subject": "BSX",
+      "predicate": "owns",
+      "object": "bolt_medical",
+      "scope": "Q1 release confirms completed Bolt Medical acquisition; completion day within quarter not invented",
+      "edge_family": "ownership"
+    },
+    {
+      "doc": "jnj_legend25",
+      "subject": "JNJ",
+      "predicate": "partner",
+      "object": "legend_biotech",
+      "scope": "CARVYKTI worldwide license/development/commercialization collaboration, confirmed in trial update",
+      "edge_family": "research"
+    },
+    {
+      "doc": "parker_filter26",
+      "subject": "PH",
+      "predicate": "owns",
+      "object": "filtration_group",
+      "scope": "Acquisition completion confirmed August 13, NOT August 6 as report 2 stated",
+      "edge_family": "ownership",
+      "economic_from": "2026-08-13"
+    },
+    {
+      "doc": "eaton_satair25",
+      "subject": "ETN",
+      "predicate": "distribution",
+      "object": "satair",
+      "scope": "Exclusive global distribution agreement extended for specified commercial fuel components",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "wmb_anchor24",
+      "subject": "WMB",
+      "predicate": "supplier",
+      "object": "CVX",
+      "scope": "Williams commissioned facilities receiving Chevron Anchor production in August 2024",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "mondelez_accel25",
+      "subject": "MDLZ",
+      "predicate": "partner",
+      "object": "ab_inbev",
+      "scope": "100+ Accelerator corporate co-sponsor; innovation partnership, NOT a supplier/customer contract",
+      "edge_family": "research"
+    },
+    {
+      "doc": "mondelez_accel25",
+      "subject": "MDLZ",
+      "predicate": "partner",
+      "object": "KO",
+      "scope": "100+ Accelerator corporate co-sponsor; innovation partnership, NOT a supplier/customer contract",
+      "edge_family": "research"
+    },
+    {
+      "doc": "mondelez_accel25",
+      "subject": "MDLZ",
+      "predicate": "partner",
+      "object": "CL",
+      "scope": "100+ Accelerator corporate co-sponsor; innovation partnership, NOT a supplier/customer contract",
+      "edge_family": "research"
+    },
+    {
+      "doc": "mondelez_accel25",
+      "subject": "MDLZ",
+      "predicate": "partner",
+      "object": "danone",
+      "scope": "100+ Accelerator corporate co-sponsor; innovation partnership, NOT a supplier/customer contract",
+      "edge_family": "research"
+    },
+    {
+      "doc": "mondelez_accel25",
+      "subject": "MDLZ",
+      "predicate": "partner",
+      "object": "unilever",
+      "scope": "100+ Accelerator corporate co-sponsor; innovation partnership, NOT a supplier/customer contract",
+      "edge_family": "research"
+    },
+    {
+      "doc": "yum_nvda25",
+      "subject": "YUM",
+      "predicate": "partner",
+      "object": "NVDA",
+      "scope": "AI restaurant technology collaboration; proprietary Yum technology stack",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "apd_taiwan26",
+      "subject": "APD",
+      "predicate": "concentration",
+      "object": "anonymous:APD_TAIWAN_2026",
+      "scope": "Long-term gas agreement for unnamed semiconductor maker, four air separation units; no guessed TSMC identity",
+      "edge_family": "exposure",
+      "topology": false,
+      "quantities": [
+        [
+          "air_separation_unit_count",
+          "eq",
+          4,
+          "units",
+          "Announced Taiwan semiconductor gas supply expansion"
+        ]
+      ]
+    },
+    {
+      "doc": "pg_partners26",
+      "subject": "PG",
+      "predicate": "concentration",
+      "object": "group:PG_EXTERNAL_PARTNERS_2026",
+      "scope": "Over 50000 external business partners, not 50000 known individual graph neighbors",
+      "edge_family": "exposure",
+      "topology": false,
+      "quantities": [
+        [
+          "external_partner_count",
+          "gt",
+          50000,
+          "count",
+          "External business partners across materials and services"
+        ]
+      ]
+    },
+    {
+      "doc": "gis_jvs25",
+      "subject": "GIS",
+      "predicate": "joint_venture",
+      "object": "group:GIS_CPW_HDJ_FY2025",
+      "scope": "Combined JV result from CPW and Haagen-Dazs Japan, NOT Nestle alone",
+      "edge_family": "exposure",
+      "topology": false,
+      "period": "FY2025",
+      "observed": "2025-05-25",
+      "quantities": [
+        [
+          "joint_venture_after_tax_earnings",
+          "eq",
+          58000000,
+          "USD",
+          "Combined FY2025 CPW and Haagen-Dazs Japan joint ventures"
+        ]
+      ]
+    },
+    {
+      "doc": "xom_stabroek25",
+      "subject": "XOM",
+      "predicate": "joint_venture",
+      "object": "context:stabroek_block",
+      "scope": "ExxonMobil Guyana operator holds 45% interest in Stabroek block",
+      "edge_family": "ownership",
+      "quantities": [
+        [
+          "block_interest",
+          "eq",
+          0.45,
+          "fraction",
+          "Stabroek block interest"
+        ]
+      ]
+    },
+    {
+      "doc": "xom_stabroek25",
+      "subject": "hess_guyana",
+      "predicate": "joint_venture",
+      "object": "context:stabroek_block",
+      "scope": "Hess Guyana Exploration holds 30% block interest; not automatically its listed-parent ownership",
+      "edge_family": "ownership",
+      "quantities": [
+        [
+          "block_interest",
+          "eq",
+          0.3,
+          "fraction",
+          "Stabroek block interest"
+        ]
+      ]
+    },
+    {
+      "doc": "xom_stabroek25",
+      "subject": "cnooc_guyana",
+      "predicate": "joint_venture",
+      "object": "context:stabroek_block",
+      "scope": "CNOOC Petroleum Guyana holds 25% block interest",
+      "edge_family": "ownership",
+      "quantities": [
+        [
+          "block_interest",
+          "eq",
+          0.25,
+          "fraction",
+          "Stabroek block interest"
+        ]
+      ]
+    },
+    {
+      "doc": "elv_nachc25",
+      "subject": "ELV",
+      "predicate": "partner",
+      "object": "nonprofit:nachc",
+      "scope": "Food-as-medicine primary care collaboration with NACHC; distinct healthcare/public-health channel",
+      "edge_family": "research"
+    },
+    {
+      "doc": "honeywell_dow26",
+      "subject": "HON",
+      "predicate": "supplier",
+      "object": "government:us_defense",
+      "scope": "Aerospace supplier framework; attribution to former Honeywell perimeter before known spin-off",
+      "edge_family": "supply",
+      "series_id": "HON:aerospace:us_defense",
+      "quantities": [
+        [
+          "planned_capacity_investment",
+          "eq",
+          500000000,
+          "USD",
+          "Honeywell Aerospace multi-year production capacity commitment"
+        ]
+      ]
+    },
+    {
+      "doc": "honeywell_spin26",
+      "subject": "HON",
+      "predicate": "supplier",
+      "object": "government:us_defense",
+      "scope": "Parent attribution censored after Aerospace separation; NOT assertion that the supply contract ended",
+      "edge_family": "supply",
+      "series_id": "HON:aerospace:us_defense",
+      "state": "terminated",
+      "relation_status": "perimeter_changed"
+    },
+    {
+      "doc": "honeywell_spin26",
+      "subject": "HON",
+      "predicate": "spin_off",
+      "object": "honeywell_aerospace",
+      "scope": "Aerospace spun off as independently traded HONA; current HON continues as automation company",
+      "edge_family": "ownership",
+      "state": "completed",
+      "economic_from": "2026-06-29"
+    },
+    {
+      "doc": "northrop_framework26",
+      "subject": "NOC",
+      "predicate": "supplier",
+      "object": "LMT",
+      "scope": "Missile interceptor multi-year framework agreement; combined award not assigned individually",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "northrop_framework26",
+      "subject": "NOC",
+      "predicate": "supplier",
+      "object": "government:us_defense",
+      "scope": "Defense multi-year framework agreement; combined award not assigned individually",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "northrop_framework26",
+      "subject": "NOC",
+      "predicate": "concentration",
+      "object": "group:NOC_TWO_FRAMEWORKS_2026",
+      "scope": "Two framework agreements combined exceed USD3bn; not value for each counterparty",
+      "edge_family": "exposure",
+      "topology": false,
+      "quantities": [
+        [
+          "combined_framework_value",
+          "gt",
+          3000000000,
+          "USD",
+          "Two multi-year frameworks combined"
+        ]
+      ]
+    },
+    {
+      "doc": "mmm_msft26",
+      "subject": "MMM",
+      "predicate": "partner",
+      "object": "MSFT",
+      "scope": "3M optical interconnect and Microsoft AI/enterprise transformation strategic partnership",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "amex25",
+      "subject": "AXP",
+      "predicate": "partner",
+      "object": "delta_air_lines",
+      "scope": "Named cobrand card arrangement in FY2025 annual report",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "amex25",
+      "subject": "AXP",
+      "predicate": "partner",
+      "object": "MAR",
+      "scope": "Named cobrand card arrangement in FY2025 annual report",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "amex25",
+      "subject": "AXP",
+      "predicate": "partner",
+      "object": "british_airways",
+      "scope": "Named cobrand card arrangement in FY2025 annual report",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "amex25",
+      "subject": "AXP",
+      "predicate": "partner",
+      "object": "hilton",
+      "scope": "Named cobrand card arrangement in FY2025 annual report",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "schwab_wealth25",
+      "subject": "SCHW",
+      "predicate": "owns",
+      "object": "wealth_com",
+      "scope": "Strategic investment in estate planning technology company; size and ownership share undisclosed",
+      "edge_family": "ownership"
+    },
+    {
+      "doc": "amgn_generate22",
+      "subject": "AMGN",
+      "predicate": "partner",
+      "object": "generate_biomedicines",
+      "scope": "Historical research collaboration, upfront payment and conditional aggregate milestone potential",
+      "edge_family": "research",
+      "quantities": [
+        [
+          "upfront_payment",
+          "eq",
+          50000000,
+          "USD",
+          "Initial collaboration payment"
+        ],
+        [
+          "potential_program_value",
+          "lte",
+          1900000000,
+          "USD",
+          "Five initial programs, conditional potential value"
+        ]
+      ]
+    },
+    {
+      "doc": "abbott25",
+      "subject": "ABT",
+      "predicate": "product_exposure",
+      "object": "context:ABT_FY2025",
+      "scope": "FY2025 consolidated sales; publication Jan22 NOT Jan23; T3 device figures not relabeled T4",
+      "edge_family": "exposure",
+      "topology": false,
+      "period": "FY2025",
+      "observed": "2025-12-31",
+      "quantities": [
+        [
+          "consolidated_revenue",
+          "approx",
+          44300000000,
+          "USD",
+          "Abbott FY2025 sales, rounded to USD0.1bn"
+        ]
+      ]
+    },
+    {
+      "doc": "blackrock_kia25",
+      "subject": "BLK",
+      "predicate": "partner",
+      "object": "MSFT",
+      "scope": "AI Infrastructure Partnership participants confirmed when KIA joined; GIP is part of BlackRock, not a second independent issuer",
+      "edge_family": "financial"
+    },
+    {
+      "doc": "statestreet_apex25",
+      "subject": "STT",
+      "predicate": "partner",
+      "object": "apex_fintech",
+      "scope": "Digital custody and clearing strategic partnership",
+      "edge_family": "financial"
+    },
+    {
+      "doc": "statestreet_apex25",
+      "subject": "STT",
+      "predicate": "owns",
+      "object": "apex_fintech",
+      "scope": "Disclosed minority investment; size and percentage unknown",
+      "edge_family": "ownership"
+    },
+    {
+      "doc": "capital_discover25",
+      "subject": "COF",
+      "predicate": "acquisition",
+      "object": "discover_financial",
+      "scope": "Completed acquisition and merger; preserve historical Discover identity, not an autonomous ongoing partnership",
+      "edge_family": "ownership",
+      "state": "completed",
+      "economic_from": "2025-05-18",
+      "topology": false
+    },
+    {
+      "doc": "goldman_apple26",
+      "subject": "GS",
+      "predicate": "partner",
+      "object": "AAPL",
+      "scope": "Goldman continues operating Apple Card until transition completes; approximate 24-month forecast is not a closing date",
+      "edge_family": "commercial",
+      "relation_status": "terminating",
+      "quantities": [
+        [
+          "expected_transition_duration",
+          "approx",
+          24,
+          "months",
+          "Expected Apple Card transition, not completed duration"
+        ]
+      ]
+    },
+    {
+      "doc": "chase_apple26",
+      "subject": "JPM",
+      "predicate": "partner",
+      "object": "AAPL",
+      "scope": "Announced future Apple Card issuer; roughly 24-month migration, not current ownership of every account",
+      "edge_family": "commercial",
+      "state": "announced"
+    },
+    {
+      "doc": "tgt_ulta25",
+      "subject": "TGT",
+      "predicate": "partner",
+      "object": "ulta_beauty",
+      "scope": "Existing shop-in-shop partnership until an unspecified day in August 2026; conservatively censored during that month",
+      "edge_family": "commercial",
+      "economic_to": "2026-09-01",
+      "end_uncertain_from": "2026-08-01"
+    },
+    {
+      "doc": "emerson_aspen25",
+      "subject": "EMR",
+      "predicate": "owns",
+      "object": "aspen_technology",
+      "scope": "All previously unowned shares acquired March12; subsequent delisting does not create a separate tradable issuer",
+      "edge_family": "ownership",
+      "economic_from": "2025-03-12",
+      "quantities": [
+        [
+          "equity_ownership_share",
+          "eq",
+          1,
+          "fraction",
+          "Aspen Technology outstanding common shares after merger"
+        ]
+      ]
+    },
+    {
+      "doc": "deere_spacex25",
+      "subject": "DE",
+      "predicate": "partner",
+      "object": "spacex",
+      "scope": "JDLink Boost uses SpaceX Starlink; Australian operating update refreshes the documented relationship, not worldwide uptake",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "psa_nsa26",
+      "subject": "PSA",
+      "predicate": "acquisition",
+      "object": "national_storage_affiliates",
+      "scope": "Acquisition completed; transaction event, not an indefinitely independent operating counterparty",
+      "edge_family": "ownership",
+      "state": "completed",
+      "economic_from": "2026-07-22",
+      "topology": false
+    },
+    {
+      "doc": "stld_nee23",
+      "subject": "NEE",
+      "predicate": "supplier",
+      "object": "STLD",
+      "scope": "Subsidiary renewable product purchase agreement, 308MW new wind project; no silent refresh to 2026",
+      "edge_family": "supply",
+      "quantities": [
+        [
+          "contracted_wind_capacity",
+          "eq",
+          308,
+          "MW",
+          "Renewable product purchase agreement, not metered energy"
+        ]
+      ]
+    },
+    {
+      "doc": "gilead_paho26",
+      "subject": "GILD",
+      "predicate": "partner",
+      "object": "nonprofit:paho",
+      "scope": "Lenacapavir access agreement for Latin America/Caribbean; publication not yet independently recovered, no historical backfill",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "cop_qatar_current",
+      "subject": "COP",
+      "predicate": "joint_venture",
+      "object": "qatarenergy",
+      "scope": "Three named QatarEnergy LNG joint ventures confirmed by current company page; publication unknown",
+      "edge_family": "ownership"
+    },
+    {
+      "doc": "hershey_palm_current",
+      "subject": "aak",
+      "predicate": "supplier",
+      "object": "HSY",
+      "scope": "Named direct palm-oil supplier; current page, publication unverified",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "hershey_palm_current",
+      "subject": "alianza_team_foods",
+      "predicate": "supplier",
+      "object": "HSY",
+      "scope": "Named direct palm-oil supplier; current page, publication unverified",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "hershey_palm_current",
+      "subject": "bunge",
+      "predicate": "supplier",
+      "object": "HSY",
+      "scope": "Named direct palm-oil supplier; current page, publication unverified",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "hershey_palm_current",
+      "subject": "cargill",
+      "predicate": "supplier",
+      "object": "HSY",
+      "scope": "Named direct palm-oil supplier; current page, publication unverified",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "hershey_palm_current",
+      "subject": "fuji_oil",
+      "predicate": "supplier",
+      "object": "HSY",
+      "scope": "Named direct palm-oil supplier; current page, publication unverified",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "hershey_palm_current",
+      "subject": "intercontinental_specialty_fats",
+      "predicate": "supplier",
+      "object": "HSY",
+      "scope": "Named direct palm-oil supplier; current page, publication unverified",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "hershey_palm_current",
+      "subject": "manorama",
+      "predicate": "supplier",
+      "object": "HSY",
+      "scope": "Named direct palm-oil supplier; current page, publication unverified",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "hershey_palm_current",
+      "subject": "wilmar",
+      "predicate": "supplier",
+      "object": "HSY",
+      "scope": "Named direct palm-oil supplier; current page, publication unverified",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "tjx_cards_current",
+      "subject": "TJX",
+      "predicate": "partner",
+      "object": "synchrony",
+      "scope": "TJX Rewards credit card issuer identified on current page; no historical publication assumed",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "tjx_cards_current",
+      "subject": "TJX",
+      "predicate": "partner",
+      "object": "mastercard",
+      "scope": "TJX Platinum card payment network; not proof of exclusive company-wide dependence",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "costco_cards_current",
+      "subject": "COST",
+      "predicate": "partner",
+      "object": "C",
+      "scope": "Costco Anywhere co-branded card issued by Citi; current page, publication not certified",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "costco_cards_current",
+      "subject": "COST",
+      "predicate": "partner",
+      "object": "visa",
+      "scope": "Costco Anywhere Visa network; independent of Citi issuer role",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "shw_boeing20",
+      "subject": "SHW",
+      "predicate": "supplier",
+      "object": "BA",
+      "scope": "Aerospace coatings supplier admitted to Boeing Premier Bidder Program; no claim of current 2026 membership",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "gd_lmt24",
+      "subject": "GD",
+      "predicate": "partner",
+      "object": "LMT",
+      "scope": "Solid rocket motor teaming agreement, initial GMLRS production intended from 2025; rollout not certified",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "abbott_q325",
+      "subject": "ABT",
+      "predicate": "product_exposure",
+      "object": "context:ABT_Q3_2025",
+      "scope": "Medical Devices sales and Diabetes Care growth belong to Q3, NOT Q4 as report2 labeled",
+      "edge_family": "exposure",
+      "topology": false,
+      "period": "Q3_2025",
+      "observed": "2025-09-30",
+      "quantities": [
+        [
+          "medical_devices_revenue",
+          "approx",
+          5400000000,
+          "USD",
+          "Abbott Medical Devices Q3 2025 sales, rounded"
+        ],
+        [
+          "diabetes_organic_growth",
+          "eq",
+          0.162,
+          "fraction",
+          "Diabetes Care Q3 2025 organic sales growth"
+        ]
+      ]
+    },
+    {
+      "doc": "stryker_cmr26",
+      "subject": "SYK",
+      "predicate": "partner",
+      "object": "cmr_surgical",
+      "scope": "Preferred equity investment, option and US commercial agency announced; investment subject to closing conditions",
+      "edge_family": "commercial",
+      "state": "announced",
+      "quantities": [
+        [
+          "prospective_preferred_investment",
+          "approx",
+          400000000,
+          "USD",
+          "Announced investment subject to customary closing conditions, not completed purchase"
+        ]
+      ]
+    },
+    {
+      "doc": "intuitive_marketing26",
+      "subject": "ISRG",
+      "predicate": "partner",
+      "object": "person:deion_sanders",
+      "scope": "Patient awareness collaboration, marketing only; excluded from default business message network",
+      "edge_family": "marketing"
+    },
+    {
+      "subject": "gulsan",
+      "predicate": "supplier",
+      "object": "PG",
+      "scope": "Named 2025 supplier excellence award recipient; no individual spend assigned",
+      "edge_family": "supply",
+      "doc": "pg_partners26"
+    },
+    {
+      "subject": "henkel_adhesives",
+      "predicate": "supplier",
+      "object": "PG",
+      "scope": "Named 2025 supplier excellence award recipient; no individual spend assigned",
+      "edge_family": "supply",
+      "doc": "pg_partners26"
+    },
+    {
+      "subject": "nippon_shokubai",
+      "predicate": "supplier",
+      "object": "PG",
+      "scope": "Named 2025 supplier excellence award recipient; no individual spend assigned",
+      "edge_family": "supply",
+      "doc": "pg_partners26"
+    },
+    {
+      "subject": "alpla",
+      "predicate": "supplier",
+      "object": "PG",
+      "scope": "Named 2025 supplier excellence award recipient; no individual spend assigned",
+      "edge_family": "supply",
+      "doc": "pg_partners26"
+    },
+    {
+      "subject": "optima_packaging",
+      "predicate": "supplier",
+      "object": "PG",
+      "scope": "Named 2025 supplier excellence award recipient; no individual spend assigned",
+      "edge_family": "supply",
+      "doc": "pg_partners26"
+    },
+    {
+      "subject": "crowdstrike",
+      "predicate": "supplier",
+      "object": "PG",
+      "scope": "Named 2025 supplier excellence award recipient; no individual spend assigned",
+      "edge_family": "supply",
+      "doc": "pg_partners26"
+    },
+    {
+      "doc": "homedepot_google26",
+      "subject": "HD",
+      "predicate": "partner",
+      "object": "alphabet",
+      "scope": "Expanded agentic AI retail technology partnership, not a disclosed inventory supply contract",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "altria_jt_current",
+      "subject": "MO",
+      "predicate": "joint_venture",
+      "object": "japan_tobacco",
+      "scope": "Majority-owned Horizon Innovations JV for US heated tobacco; August2025 event is not this page's publication date",
+      "edge_family": "ownership"
+    },
+    {
+      "doc": "merck_moderna25",
+      "subject": "MRK",
+      "predicate": "partner",
+      "object": "moderna",
+      "scope": "Joint intismeran/V940 development and commercialization, collaboration confirmed in Q3 filing",
+      "edge_family": "research"
+    },
+    {
+      "doc": "gamestop_coinbase25",
+      "subject": "GME",
+      "predicate": "partner",
+      "object": "coinbase",
+      "scope": "Coinbase Credit collateral/OTC derivative counterparty, agreement January16; not guessed bitcoin custody from wallet transfers",
+      "edge_family": "financial",
+      "economic_from": "2026-01-16",
+      "period": "FY2025",
+      "observed": "2026-01-31"
+    },
+    {
+      "doc": "prologis_q225",
+      "subject": "PLD",
+      "predicate": "supplier",
+      "object": "AMZN",
+      "scope": "Named logistics-property customer; owned-and-managed net effective rent share, not customer consolidated revenue",
+      "edge_family": "commercial",
+      "period": "Q2_2025",
+      "observed": "2025-06-30",
+      "quantities": [
+        [
+          "customer_net_effective_rent_share",
+          "eq",
+          0.05,
+          "fraction",
+          "Prologis owned-and-managed portfolio net effective rent at June30 2025"
+        ]
+      ]
+    },
+    {
+      "doc": "prologis_q225",
+      "subject": "PLD",
+      "predicate": "supplier",
+      "object": "HD",
+      "scope": "Named logistics-property customer; owned-and-managed net effective rent share, not customer consolidated revenue",
+      "edge_family": "commercial",
+      "period": "Q2_2025",
+      "observed": "2025-06-30",
+      "quantities": [
+        [
+          "customer_net_effective_rent_share",
+          "eq",
+          0.019,
+          "fraction",
+          "Prologis owned-and-managed portfolio net effective rent at June30 2025"
+        ]
+      ]
+    },
+    {
+      "doc": "prologis_q225",
+      "subject": "PLD",
+      "predicate": "supplier",
+      "object": "FDX",
+      "scope": "Named logistics-property customer; owned-and-managed net effective rent share, not customer consolidated revenue",
+      "edge_family": "commercial",
+      "period": "Q2_2025",
+      "observed": "2025-06-30",
+      "quantities": [
+        [
+          "customer_net_effective_rent_share",
+          "eq",
+          0.013,
+          "fraction",
+          "Prologis owned-and-managed portfolio net effective rent at June30 2025"
+        ]
+      ]
+    },
+    {
+      "doc": "prologis_q225",
+      "subject": "PLD",
+      "predicate": "supplier",
+      "object": "UPS",
+      "scope": "Named logistics-property customer; owned-and-managed net effective rent share, not customer consolidated revenue",
+      "edge_family": "commercial",
+      "period": "Q2_2025",
+      "observed": "2025-06-30",
+      "quantities": [
+        [
+          "customer_net_effective_rent_share",
+          "eq",
+          0.009,
+          "fraction",
+          "Prologis owned-and-managed portfolio net effective rent at June30 2025"
+        ]
+      ]
+    },
+    {
+      "doc": "prologis_q225",
+      "subject": "PLD",
+      "predicate": "supplier",
+      "object": "WMT",
+      "scope": "Named logistics-property customer; owned-and-managed net effective rent share, not customer consolidated revenue",
+      "edge_family": "commercial",
+      "period": "Q2_2025",
+      "observed": "2025-06-30",
+      "quantities": [
+        [
+          "customer_net_effective_rent_share",
+          "eq",
+          0.006,
+          "fraction",
+          "Prologis owned-and-managed portfolio net effective rent at June30 2025"
+        ]
+      ]
+    },
+    {
+      "doc": "prologis_q225",
+      "subject": "PLD",
+      "predicate": "supplier",
+      "object": "PEP",
+      "scope": "Named logistics-property customer; owned-and-managed net effective rent share, not customer consolidated revenue",
+      "edge_family": "commercial",
+      "period": "Q2_2025",
+      "observed": "2025-06-30",
+      "quantities": [
+        [
+          "customer_net_effective_rent_share",
+          "eq",
+          0.005,
+          "fraction",
+          "Prologis owned-and-managed portfolio net effective rent at June30 2025"
+        ]
+      ]
+    },
+    {
+      "doc": "prologis_q226",
+      "subject": "PLD",
+      "predicate": "supplier",
+      "object": "AMZN",
+      "scope": "Named logistics-property customer; Q2 2026 owned-and-managed net effective rent share",
+      "edge_family": "commercial",
+      "period": "Q2_2026",
+      "observed": "2026-06-30",
+      "quantities": [
+        [
+          "customer_net_effective_rent_share",
+          "eq",
+          0.055,
+          "fraction",
+          "Prologis owned-and-managed portfolio net effective rent at June30 2026"
+        ]
+      ]
+    },
+    {
+      "doc": "prologis_q226",
+      "subject": "PLD",
+      "predicate": "supplier",
+      "object": "HD",
+      "scope": "Named logistics-property customer; Q2 2026 owned-and-managed net effective rent share",
+      "edge_family": "commercial",
+      "period": "Q2_2026",
+      "observed": "2026-06-30",
+      "quantities": [
+        [
+          "customer_net_effective_rent_share",
+          "eq",
+          0.018,
+          "fraction",
+          "Prologis owned-and-managed portfolio net effective rent at June30 2026"
+        ]
+      ]
+    },
+    {
+      "doc": "prologis_q226",
+      "subject": "PLD",
+      "predicate": "supplier",
+      "object": "FDX",
+      "scope": "Named logistics-property customer; Q2 2026 owned-and-managed net effective rent share",
+      "edge_family": "commercial",
+      "period": "Q2_2026",
+      "observed": "2026-06-30",
+      "quantities": [
+        [
+          "customer_net_effective_rent_share",
+          "eq",
+          0.014,
+          "fraction",
+          "Prologis owned-and-managed portfolio net effective rent at June30 2026"
+        ]
+      ]
+    },
+    {
+      "doc": "prologis_q226",
+      "subject": "PLD",
+      "predicate": "supplier",
+      "object": "UPS",
+      "scope": "Named logistics-property customer; Q2 2026 owned-and-managed net effective rent share",
+      "edge_family": "commercial",
+      "period": "Q2_2026",
+      "observed": "2026-06-30",
+      "quantities": [
+        [
+          "customer_net_effective_rent_share",
+          "eq",
+          0.008,
+          "fraction",
+          "Prologis owned-and-managed portfolio net effective rent at June30 2026"
+        ]
+      ]
+    },
+    {
+      "doc": "prologis_q226",
+      "subject": "PLD",
+      "predicate": "supplier",
+      "object": "WMT",
+      "scope": "Named logistics-property customer; Q2 2026 owned-and-managed net effective rent share",
+      "edge_family": "commercial",
+      "period": "Q2_2026",
+      "observed": "2026-06-30",
+      "quantities": [
+        [
+          "customer_net_effective_rent_share",
+          "eq",
+          0.007,
+          "fraction",
+          "Prologis owned-and-managed portfolio net effective rent at June30 2026"
+        ]
+      ]
+    },
+    {
+      "doc": "prologis_q226",
+      "subject": "PLD",
+      "predicate": "supplier",
+      "object": "PEP",
+      "scope": "Named logistics-property customer; Q2 2026 owned-and-managed net effective rent share",
+      "edge_family": "commercial",
+      "period": "Q2_2026",
+      "observed": "2026-06-30",
+      "quantities": [
+        [
+          "customer_net_effective_rent_share",
+          "eq",
+          0.005,
+          "fraction",
+          "Prologis owned-and-managed portfolio net effective rent at June30 2026"
+        ]
+      ]
+    },
+    {
+      "doc": "prologis_q226",
+      "subject": "PLD",
+      "predicate": "supplier",
+      "object": "TSLA",
+      "scope": "Named logistics-property customer; Q2 2026 owned-and-managed net effective rent share",
+      "edge_family": "commercial",
+      "period": "Q2_2026",
+      "observed": "2026-06-30",
+      "quantities": [
+        [
+          "customer_net_effective_rent_share",
+          "eq",
+          0.004,
+          "fraction",
+          "Prologis owned-and-managed portfolio net effective rent at June30 2026"
+        ]
+      ]
+    },
+    {
+      "doc": "realty_tenants25",
+      "subject": "O",
+      "predicate": "supplier",
+      "object": "seven_eleven",
+      "scope": "Named leased-property client; percentage of annualized base rent, excluding stated financing income",
+      "edge_family": "commercial",
+      "period": "FY2025",
+      "observed": "2025-12-31",
+      "quantities": [
+        [
+          "client_annualized_base_rent_share",
+          "eq",
+          0.033,
+          "fraction",
+          "Realty Income portfolio annualized base rent at December31 2025"
+        ]
+      ]
+    },
+    {
+      "doc": "realty_tenants25",
+      "subject": "O",
+      "predicate": "supplier",
+      "object": "dollar_general",
+      "scope": "Named leased-property client; percentage of annualized base rent, excluding stated financing income",
+      "edge_family": "commercial",
+      "period": "FY2025",
+      "observed": "2025-12-31",
+      "quantities": [
+        [
+          "client_annualized_base_rent_share",
+          "eq",
+          0.032,
+          "fraction",
+          "Realty Income portfolio annualized base rent at December31 2025"
+        ]
+      ]
+    },
+    {
+      "doc": "realty_tenants25",
+      "subject": "O",
+      "predicate": "supplier",
+      "object": "walgreens",
+      "scope": "Named leased-property client; percentage of annualized base rent, excluding stated financing income",
+      "edge_family": "commercial",
+      "period": "FY2025",
+      "observed": "2025-12-31",
+      "quantities": [
+        [
+          "client_annualized_base_rent_share",
+          "eq",
+          0.031,
+          "fraction",
+          "Realty Income portfolio annualized base rent at December31 2025"
+        ]
+      ]
+    },
+    {
+      "doc": "realty_tenants25",
+      "subject": "O",
+      "predicate": "supplier",
+      "object": "FDX",
+      "scope": "Named leased-property client; percentage of annualized base rent, excluding stated financing income",
+      "edge_family": "commercial",
+      "period": "FY2025",
+      "observed": "2025-12-31",
+      "quantities": [
+        [
+          "client_annualized_base_rent_share",
+          "eq",
+          0.018,
+          "fraction",
+          "Realty Income portfolio annualized base rent at December31 2025"
+        ]
+      ]
+    },
+    {
+      "doc": "american_tower25",
+      "subject": "AMT",
+      "predicate": "supplier",
+      "object": "tmobile",
+      "scope": "Named tower tenant; share of AMT total FY2025 revenue, not individual telecom's costs",
+      "edge_family": "commercial",
+      "period": "FY2025",
+      "observed": "2025-12-31",
+      "quantities": [
+        [
+          "customer_revenue_share",
+          "eq",
+          0.18,
+          "fraction",
+          "American Tower total FY2025 revenue"
+        ]
+      ]
+    },
+    {
+      "doc": "american_tower25",
+      "subject": "AMT",
+      "predicate": "supplier",
+      "object": "T",
+      "scope": "Named tower tenant; share of AMT total FY2025 revenue, not individual telecom's costs",
+      "edge_family": "commercial",
+      "period": "FY2025",
+      "observed": "2025-12-31",
+      "quantities": [
+        [
+          "customer_revenue_share",
+          "eq",
+          0.17,
+          "fraction",
+          "American Tower total FY2025 revenue"
+        ]
+      ]
+    },
+    {
+      "doc": "american_tower25",
+      "subject": "AMT",
+      "predicate": "supplier",
+      "object": "VZ",
+      "scope": "Named tower tenant; share of AMT total FY2025 revenue, not individual telecom's costs",
+      "edge_family": "commercial",
+      "period": "FY2025",
+      "observed": "2025-12-31",
+      "quantities": [
+        [
+          "customer_revenue_share",
+          "eq",
+          0.14,
+          "fraction",
+          "American Tower total FY2025 revenue"
+        ]
+      ]
+    },
+    {
+      "doc": "american_tower25",
+      "subject": "AMT",
+      "predicate": "supplier",
+      "object": "telefonica",
+      "scope": "Named tower tenant; share of AMT total FY2025 revenue, not individual telecom's costs",
+      "edge_family": "commercial",
+      "period": "FY2025",
+      "observed": "2025-12-31",
+      "quantities": [
+        [
+          "customer_revenue_share",
+          "eq",
+          0.1,
+          "fraction",
+          "American Tower total FY2025 revenue"
+        ]
+      ]
+    },
+    {
+      "doc": "ups_amazon25",
+      "subject": "UPS",
+      "predicate": "supplier",
+      "object": "AMZN",
+      "scope": "Amazon customer revenue concentration in FY2025; reduction plans do not imply termination",
+      "edge_family": "supply",
+      "period": "FY2025",
+      "observed": "2025-12-31",
+      "quantities": [
+        [
+          "customer_revenue_share",
+          "eq",
+          0.106,
+          "fraction",
+          "UPS total FY2025 consolidated revenue"
+        ]
+      ]
+    },
+    {
+      "doc": "wm_stericycle24",
+      "subject": "WM",
+      "predicate": "owns",
+      "object": "stericycle",
+      "scope": "Completed acquisition; historical former-listed company, not retained as a current tradable peer",
+      "edge_family": "ownership",
+      "economic_from": "2024-11-04"
+    },
+    {
+      "doc": "wm_health25",
+      "subject": "WM",
+      "predicate": "owns",
+      "object": "stericycle",
+      "scope": "Healthcare Solutions operating contribution and acquisition integration confirm acquired business in reporting perimeter",
+      "edge_family": "ownership"
+    },
+    {
+      "doc": "fcx_ptfi_current",
+      "subject": "FCX",
+      "predicate": "owns",
+      "object": "pt_freeport_indonesia",
+      "scope": "Current ownership 48.76%, remainder held collectively by Indonesian state/regional entities; historical dates not recovered",
+      "edge_family": "ownership",
+      "quantities": [
+        [
+          "equity_ownership_share",
+          "eq",
+          0.4876,
+          "fraction",
+          "PT Freeport Indonesia current equity interest"
+        ]
+      ]
+    },
+    {
+      "doc": "simon_q126",
+      "subject": "SPG",
+      "predicate": "product_exposure",
+      "object": "context:SPG_US_MALLS_Q1_2026",
+      "scope": "US malls/Premium Outlets operating metrics, not named-tenant arcs",
+      "edge_family": "exposure",
+      "topology": false,
+      "period": "Q1_2026",
+      "observed": "2026-03-31",
+      "quantities": [
+        [
+          "occupancy",
+          "eq",
+          0.96,
+          "fraction",
+          "US malls and Premium Outlets occupancy"
+        ],
+        [
+          "base_minimum_rent",
+          "eq",
+          61.99,
+          "USD_per_sq_ft",
+          "Same portfolio base minimum rent"
+        ],
+        [
+          "retailer_sales_ttm",
+          "eq",
+          819,
+          "USD_per_sq_ft",
+          "Same portfolio trailing twelve-month retailer sales"
+        ]
+      ]
+    },
+    {
+      "doc": "exelon25",
+      "subject": "EXC",
+      "predicate": "owns",
+      "object": "peco",
+      "scope": "Regulated utility subsidiary; ownership share confirmed at FY2025 end",
+      "edge_family": "ownership",
+      "period": "FY2025",
+      "observed": "2025-12-31",
+      "quantities": [
+        [
+          "equity_ownership_share",
+          "eq",
+          1,
+          "fraction",
+          "Named utility subsidiary common equity"
+        ]
+      ]
+    },
+    {
+      "doc": "exelon25",
+      "subject": "EXC",
+      "predicate": "owns",
+      "object": "bge",
+      "scope": "Regulated utility subsidiary; ownership share confirmed at FY2025 end",
+      "edge_family": "ownership",
+      "period": "FY2025",
+      "observed": "2025-12-31",
+      "quantities": [
+        [
+          "equity_ownership_share",
+          "eq",
+          1,
+          "fraction",
+          "Named utility subsidiary common equity"
+        ]
+      ]
+    },
+    {
+      "doc": "exelon25",
+      "subject": "EXC",
+      "predicate": "owns",
+      "object": "phi",
+      "scope": "Regulated utility subsidiary; ownership share confirmed at FY2025 end",
+      "edge_family": "ownership",
+      "period": "FY2025",
+      "observed": "2025-12-31",
+      "quantities": [
+        [
+          "equity_ownership_share",
+          "eq",
+          1,
+          "fraction",
+          "Named utility subsidiary common equity"
+        ]
+      ]
+    },
+    {
+      "doc": "exelon25",
+      "subject": "EXC",
+      "predicate": "owns",
+      "object": "comed",
+      "scope": "Regulated utility subsidiary; ownership share confirmed at FY2025 end",
+      "edge_family": "ownership",
+      "period": "FY2025",
+      "observed": "2025-12-31",
+      "quantities": [
+        [
+          "equity_ownership_share",
+          "gt",
+          0.99,
+          "fraction",
+          "Named utility subsidiary common equity"
+        ]
+      ]
+    },
+    {
+      "doc": "southern_fiber25",
+      "subject": "SO",
+      "predicate": "owns",
+      "object": "southern_telecom",
+      "scope": "Release explicitly identifies Southern Telecom as wholly owned; named hyperscale client remains anonymous",
+      "edge_family": "ownership",
+      "quantities": [
+        [
+          "equity_ownership_share",
+          "eq",
+          1,
+          "fraction",
+          "Southern Telecom subsidiary"
+        ]
+      ]
+    },
+    {
+      "doc": "adobe_ecosystem26",
+      "subject": "ADBE",
+      "predicate": "partner",
+      "object": "AMZN",
+      "scope": "Named agentic-workflow ecosystem collaborator; no common procurement weight inferred",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "adobe_ecosystem26",
+      "subject": "ADBE",
+      "predicate": "partner",
+      "object": "alphabet",
+      "scope": "Named agentic-workflow ecosystem collaborator; no common procurement weight inferred",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "adobe_ecosystem26",
+      "subject": "ADBE",
+      "predicate": "partner",
+      "object": "IBM",
+      "scope": "Named agentic-workflow ecosystem collaborator; no common procurement weight inferred",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "adobe_ecosystem26",
+      "subject": "ADBE",
+      "predicate": "partner",
+      "object": "MSFT",
+      "scope": "Named agentic-workflow ecosystem collaborator; no common procurement weight inferred",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "adobe_ecosystem26",
+      "subject": "ADBE",
+      "predicate": "partner",
+      "object": "NVDA",
+      "scope": "Named agentic-workflow ecosystem collaborator; no common procurement weight inferred",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "adobe_ecosystem26",
+      "subject": "ADBE",
+      "predicate": "partner",
+      "object": "anthropic",
+      "scope": "Named agentic-workflow ecosystem collaborator; no common procurement weight inferred",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "adobe_ecosystem26",
+      "subject": "ADBE",
+      "predicate": "partner",
+      "object": "openai",
+      "scope": "Named agentic-workflow ecosystem collaborator; no common procurement weight inferred",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "ibm_salesforce25",
+      "subject": "IBM",
+      "predicate": "partner",
+      "object": "CRM",
+      "scope": "Data and agentic enterprise integration collaboration at Dreamforce2025",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "starbucks_pepsi26",
+      "subject": "SBUX",
+      "predicate": "joint_venture",
+      "object": "PEP",
+      "scope": "North American Coffee Partnership reaffirmed for new ready-to-drink Coffee and Protein beverages",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "dti25",
+      "subject": "drilling_tools_international",
+      "predicate": "supplier",
+      "object": "HAL",
+      "scope": "Named FY2025 customer; OSC/E&P category revenue shares are not assigned to individual counterparties",
+      "edge_family": "supply",
+      "period": "FY2025",
+      "observed": "2025-12-31"
+    },
+    {
+      "doc": "dti25",
+      "subject": "drilling_tools_international",
+      "predicate": "supplier",
+      "object": "SLB",
+      "scope": "Named FY2025 customer; OSC/E&P category revenue shares are not assigned to individual counterparties",
+      "edge_family": "supply",
+      "period": "FY2025",
+      "observed": "2025-12-31"
+    },
+    {
+      "doc": "dti25",
+      "subject": "drilling_tools_international",
+      "predicate": "supplier",
+      "object": "CVX",
+      "scope": "Named FY2025 customer; OSC/E&P category revenue shares are not assigned to individual counterparties",
+      "edge_family": "supply",
+      "period": "FY2025",
+      "observed": "2025-12-31"
+    },
+    {
+      "doc": "dti25",
+      "subject": "drilling_tools_international",
+      "predicate": "supplier",
+      "object": "EOG",
+      "scope": "Named FY2025 customer; OSC/E&P category revenue shares are not assigned to individual counterparties",
+      "edge_family": "supply",
+      "period": "FY2025",
+      "observed": "2025-12-31"
+    },
+    {
+      "doc": "dti25",
+      "subject": "drilling_tools_international",
+      "predicate": "supplier",
+      "object": "OXY",
+      "scope": "Named FY2025 customer; OSC/E&P category revenue shares are not assigned to individual counterparties",
+      "edge_family": "supply",
+      "period": "FY2025",
+      "observed": "2025-12-31"
+    },
+    {
+      "doc": "eqix_nvda26",
+      "subject": "EQIX",
+      "predicate": "partner",
+      "object": "NVDA",
+      "scope": "Existing NVIDIA collaboration expanded; new Inference Exchange expected Q1 2027 is NOT treated as operating already",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "cme_google26",
+      "subject": "CME",
+      "predicate": "partner",
+      "object": "alphabet",
+      "scope": "Google Cloud migration preparation notice confirms ongoing program; Livestock Q4 migration is prospective",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "tsmc_awards25",
+      "subject": "AMAT",
+      "predicate": "supplier",
+      "object": "tsmc",
+      "scope": "Named 2025 TSMC supplier award recipient; publication uses displayed Nov28 issue date, not Nov25 event",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "tsmc_awards25",
+      "subject": "KLAC",
+      "predicate": "supplier",
+      "object": "tsmc",
+      "scope": "Named 2025 TSMC supplier award recipient; publication uses displayed Nov28 issue date, not Nov25 event",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "tsmc_awards25",
+      "subject": "LRCX",
+      "predicate": "supplier",
+      "object": "tsmc",
+      "scope": "Named 2025 TSMC supplier award recipient; publication uses displayed Nov28 issue date, not Nov25 event",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "kmb_arbex26",
+      "subject": "KMB",
+      "predicate": "joint_venture",
+      "object": "suzano",
+      "scope": "Arbex independent operations commenced July1; confirmation distinct from conditional June2025 announcement",
+      "edge_family": "ownership",
+      "economic_from": "2026-07-01"
+    },
+    {
+      "doc": "stld_nps25",
+      "subject": "STLD",
+      "predicate": "owns",
+      "object": "new_process_steel",
+      "scope": "Acquired remaining 55% after already owning 45%; resulting equity ownership is 100%, not 55%",
+      "edge_family": "ownership",
+      "economic_from": "2025-12-01",
+      "quantities": [
+        [
+          "equity_ownership_share",
+          "eq",
+          1,
+          "fraction",
+          "New Process Steel equity after completion"
+        ]
+      ]
+    },
+    {
+      "doc": "rail_gateway25",
+      "subject": "UNP",
+      "predicate": "partner",
+      "object": "NSC",
+      "scope": "Operational intermodal gateway service, distinct from still-proposed corporate merger",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "nike25",
+      "subject": "NKE",
+      "predicate": "geographic_exposure",
+      "object": "country:VN",
+      "scope": "NIKE Brand FY2025 footwear production geography; three countries cover approximately96%, not a full partition",
+      "edge_family": "exposure",
+      "period": "FY2025",
+      "observed": "2025-05-31",
+      "topology": false,
+      "quantities": [
+        [
+          "production_country_share",
+          "approx",
+          0.51,
+          "fraction",
+          "NIKE Brand FY2025 footwear production"
+        ]
+      ]
+    },
+    {
+      "doc": "nike25",
+      "subject": "NKE",
+      "predicate": "geographic_exposure",
+      "object": "country:ID",
+      "scope": "NIKE Brand FY2025 footwear production geography; three countries cover approximately96%, not a full partition",
+      "edge_family": "exposure",
+      "period": "FY2025",
+      "observed": "2025-05-31",
+      "topology": false,
+      "quantities": [
+        [
+          "production_country_share",
+          "approx",
+          0.28,
+          "fraction",
+          "NIKE Brand FY2025 footwear production"
+        ]
+      ]
+    },
+    {
+      "doc": "nike25",
+      "subject": "NKE",
+      "predicate": "geographic_exposure",
+      "object": "country:CN",
+      "scope": "NIKE Brand FY2025 footwear production geography; three countries cover approximately96%, not a full partition",
+      "edge_family": "exposure",
+      "period": "FY2025",
+      "observed": "2025-05-31",
+      "topology": false,
+      "quantities": [
+        [
+          "production_country_share",
+          "approx",
+          0.17,
+          "fraction",
+          "NIKE Brand FY2025 footwear production"
+        ]
+      ]
+    }
+  ],
+  "aliases": {
+    "META": "meta_platforms",
+    "TSLA": "tesla"
+  },
+  "notes": [
+    "Parker acquisition completion corrected to August13 2026, not August6.",
+    "Honeywell Aerospace separated June29 2026; former HON aerospace supplier attribution is censored upon publication of separation.",
+    "Abbott Q3 metrics not relabeled Q4; FY2025 release Jan22 2026.",
+    "Credit agreement event date June27 differs from SEC filing June30.",
+    "Undated current sources never acquire a fabricated publication date."
+  ]
+}

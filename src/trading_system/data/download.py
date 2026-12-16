@@ -12,6 +12,7 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 from trading_system.paths import processed_data_dir
+from trading_system.classification import SECTOR_BUCKETS, normalize_sector_bucket
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 DEFAULT_OUTPUT_BASE = processed_data_dir() / "cac40_daily"
@@ -107,22 +108,6 @@ CREDIT_SPREAD_COLUMN = "credit_spread"
 RATE_MACRO_COLUMNS = list(TREASURY_YIELD_COLUMNS.values()) + list(OECD_FINMARK_SERIES.values())
 OPTIONAL_MACRO_COLUMNS = [CREDIT_SPREAD_COLUMN]
 
-SECTOR_BUCKETS = [
-    "energy",
-    "banks",
-    "insurance",
-    "materials",
-    "industrials",
-    "consumer_defensive",
-    "consumer_cyclical",
-    "healthcare",
-    "technology",
-    "telecom",
-    "utilities",
-    "real_estate",
-    "financial_services",
-    "unknown",
-]
 
 
 class FredDownloadError(RuntimeError):
@@ -964,40 +949,6 @@ def _safe_float(value: Any) -> float:
         return float(value)
     except (TypeError, ValueError):
         return float("nan")
-
-
-def normalize_sector_bucket(sector: Any, industry: Any) -> str:
-    sector_text = str(sector or "").strip().lower()
-    industry_text = str(industry or "").strip().lower()
-    both = f"{sector_text} {industry_text}".strip()
-
-    if any(token in both for token in ("bank", "banque")):
-        return "banks"
-    if "insurance" in both or "assurance" in both:
-        return "insurance"
-    if "energy" in both or "oil" in both or "gas" in both:
-        return "energy"
-    if "material" in both or "metals" in both or "steel" in both:
-        return "materials"
-    if "health" in both or "pharma" in both or "biotech" in both:
-        return "healthcare"
-    if "technology" in both or "software" in both or "semiconductor" in both:
-        return "technology"
-    if "telecom" in both or "communication" in both:
-        return "telecom"
-    if "utility" in both:
-        return "utilities"
-    if "real estate" in both or "reit" in both:
-        return "real_estate"
-    if "consumer defensive" in both or "household" in both:
-        return "consumer_defensive"
-    if "consumer cyclical" in both or "luxury" in both or "retail" in both:
-        return "consumer_cyclical"
-    if "industrial" in both or "aerospace" in both or "transport" in both:
-        return "industrials"
-    if "financial services" in both or "asset management" in both:
-        return "financial_services"
-    return "unknown"
 
 
 def download_yahoo_snapshot_metadata(

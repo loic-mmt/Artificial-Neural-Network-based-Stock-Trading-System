@@ -1,0 +1,15 @@
+{
+  "schema_version": 5,
+  "parent_snapshot": "data/derived/pfe-news/20251014-20261014-research-v1/snapshots/1e5d2de06b006458",
+  "database": "data/derived/pfe-news/20251014-20261014-research-v1",
+  "root": "data/derived/pfe-news/20251014-20261014-research-v5",
+  "registry": "data/derived/pfe-news/20251014-20261014-research-v2/registry",
+  "inventory_from": "data/derived/pfe-news/20251014-20261014-research-v3/inventory",
+  "orchestrator_sha256": "2b1d3bc1425c9027d836c9dcd4e89cc6ba9df50d9f4428129d4d10007df36ce4",
+  "captures": [
+    "data/external/pfe-news/research-20251014-20261014-v1",
+    "data/external/pfe-news/research-20251014-20261014-v2"
+  ],
+  "policy": "Another explicit archived-source review, emphasizing product launches, regulatory milestones and acquisition announcement versus completion. Preserve source identities and real knowledge clocks. Hold changed headlines that would backdate later developments. Reuse the sealed inventory; no new download, GPU inference or automatic promotion of AI claims.",
+  "max_selected_documents": 120
+}

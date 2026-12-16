@@ -85,20 +85,29 @@ def compute_expanded_features(frame, *, group_col="ticker", date_col="date"):
         "earnings_yield": _ratio(values["eps_ttm"], price),
         "turnover_ratio": _ratio(pd.to_numeric(work["volume"], errors="coerce"), shares),
     }
-    sector = work[[date_col, "sector_bucket", "sector_ret_1", "sector_breadth_up"]].drop_duplicates([date_col, "sector_bucket"]).sort_values(["sector_bucket", date_col])
+    # Leave-one-out peers differ by stock, even within a primary sector.
+    sector_key = group_col if group_col in work else None
+    keep = [date_col, "sector_ret_1", "sector_breadth_up"] + ([sector_key] if sector_key else [])
+    sector = work[keep].copy()
+    if sector_key is None:
+        sector["_sector_single"] = 0
+        sector_key = "_sector_single"
+        work[sector_key] = 0
+    sector = sector.sort_values([sector_key, date_col])
     sector_parts = []
-    for _, group in sector.groupby("sector_bucket", sort=False):
+    for _, group in sector.groupby(sector_key, sort=False):
         group = group.copy()
         returns = group.sector_ret_1
-        index = (1 + returns.fillna(0)).cumprod()
-        group["sector_momentum_60"] = index.pct_change(60, fill_method=None)
+        group["sector_momentum_60"] = np.expm1(np.log1p(returns.where(returns > -1)).rolling(60).sum())
         prior = returns.shift(1).rolling(20)
         group["sector_surge_z_20"] = _ratio(returns - prior.mean(), prior.std(ddof=0))
         group["sector_surge_breadth"] = ((group.sector_surge_z_20 > 2) & (group.sector_breadth_up >= 0.7)).astype(float).where(group.sector_surge_z_20.notna())
-        sector_parts.append(group[[date_col, "sector_bucket", *SECTOR_EXTRA_FEATURES]])
+        sector_parts.append(group[[date_col, sector_key, *SECTOR_EXTRA_FEATURES]])
     work = work.drop(columns=list(extra), errors="ignore")
     work = pd.concat([work, pd.DataFrame(extra, index=work.index)], axis=1)
-    work = work.merge(pd.concat(sector_parts), on=[date_col, "sector_bucket"], how="left", validate="many_to_one")
+    work = work.merge(pd.concat(sector_parts), on=[date_col, sector_key], how="left", validate="one_to_one")
+    if sector_key == "_sector_single":
+        work = work.drop(columns=sector_key)
     missing_sentiment = [column for column in SENTIMENT_FEATURES if column not in work]
     work = pd.concat([work, pd.DataFrame(np.nan, index=work.index, columns=missing_sentiment)], axis=1).copy()
     columns = feature_columns()

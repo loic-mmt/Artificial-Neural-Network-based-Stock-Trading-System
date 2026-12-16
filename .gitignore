@@ -11,6 +11,8 @@ data/external/
 /artifacts/
 notebooks/.ipynb_checkpoints/
 archive/
+!/configs/data/archive/
+!/configs/data/archive/*.json
 tmp/
 .agents/
 .agents/

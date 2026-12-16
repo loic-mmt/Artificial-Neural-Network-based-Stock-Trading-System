@@ -1,0 +1,9 @@
+scripts/news_sentiment/run_us_news_sentiment_benchmark.sh text eol=lf
+scripts/gnn/run_us_gnn_market_benchmark.sh text eol=lf
+scripts/pfe/**/*.py text eol=lf
+scripts/pfe/*.py text eol=lf
+scripts/pfe/_archive/v1/*.py.txt text eol=lf
+configs/data/*.json text eol=lf
+configs/data/**/*.json text eol=lf
+configs/data/**/*.txt text eol=lf
+requirements/pfe/*.txt text eol=lf

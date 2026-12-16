@@ -2,25 +2,11 @@ from __future__ import annotations
 
 import numpy as np
 import pandas as pd
+from trading_system.classification import CANONICAL_SECTORS, SECTOR_BUCKETS, canonicalize_frame, normalize_sector_bucket
 
 
-SECTOR_BUCKETS = [
-    "energy",
-    "banks",
-    "insurance",
-    "materials",
-    "industrials",
-    "consumer_defensive",
-    "consumer_cyclical",
-    "healthcare",
-    "technology",
-    "telecom",
-    "utilities",
-    "real_estate",
-    "financial_services",
-    "unknown",
-]
 SECTOR_ONE_HOT_FEATURES = [f"sector_{bucket}" for bucket in SECTOR_BUCKETS]
+SECTOR_ONE_HOT_FEATURES += [f"sector_primary_{sector}" for sector in CANONICAL_SECTORS]
 
 # Feature list for model import.
 MARKET_FEATURE_COLUMNS = [
@@ -87,6 +73,8 @@ MARKET_FEATURE_COLUMNS = [
     "beta_sector_60",
     "corr_sector_60",
     "sector_breadth_up",
+    "sector_peer_count",
+    "sector_mask",
     # Rates / credit
     "ust2y",
     "ust10y",
@@ -153,29 +141,8 @@ def _require_columns(frame: pd.DataFrame, cols: list[str], context: str) -> None
 
 
 def _normalize_sector_bucket(sector: pd.Series, industry: pd.Series | None = None) -> pd.Series:
-    sector_text = sector.fillna("unknown").astype(str).str.strip().str.lower()
-    if industry is not None:
-        industry_text = industry.fillna("unknown").astype(str).str.strip().str.lower()
-    else:
-        industry_text = pd.Series("unknown", index=sector.index, dtype="object")
-    both = (sector_text + " " + industry_text).str.strip()
-
-    out = pd.Series("unknown", index=sector.index, dtype="object")
-    out.loc[both.str.contains("bank|banque", regex=True)] = "banks"
-    out.loc[both.str.contains("insurance|assurance", regex=True)] = "insurance"
-    out.loc[both.str.contains("energy|oil|gas", regex=True)] = "energy"
-    out.loc[both.str.contains("material|metals|steel", regex=True)] = "materials"
-    out.loc[both.str.contains("health|pharma|biotech", regex=True)] = "healthcare"
-    out.loc[both.str.contains("technology|software|semiconductor", regex=True)] = "technology"
-    out.loc[both.str.contains("telecom|communication", regex=True)] = "telecom"
-    out.loc[both.str.contains("utility", regex=True)] = "utilities"
-    out.loc[both.str.contains("real estate|reit", regex=True)] = "real_estate"
-    out.loc[both.str.contains("consumer defensive|household", regex=True)] = "consumer_defensive"
-    out.loc[both.str.contains("consumer cyclical|luxury|retail", regex=True)] = "consumer_cyclical"
-    out.loc[both.str.contains("industrial|aerospace|transport", regex=True)] = "industrials"
-    out.loc[both.str.contains("financial services|asset management", regex=True)] = "financial_services"
-    out.loc[~out.isin(SECTOR_BUCKETS)] = "unknown"
-    return out
+    details = industry if industry is not None else pd.Series(None, index=sector.index)
+    return pd.Series([normalize_sector_bucket(s, i) for s, i in zip(sector, details)], index=sector.index)
 
 
 def _compute_rsi(price: pd.Series, window: int = 14) -> pd.Series:
@@ -383,53 +350,31 @@ def _add_market_level_features(out: pd.DataFrame, date_col: str) -> pd.DataFrame
     return out.merge(daily, on=date_col, how="left")
 
 
-def _add_sector_features(out: pd.DataFrame, date_col: str) -> pd.DataFrame:
-    sector_daily = (
-        out[[date_col, "sector_bucket", "_ret_1"]]
-        .groupby([date_col, "sector_bucket"], as_index=False)["_ret_1"]
-        .mean()
-        .rename(columns={"_ret_1": "sector_ret_1"})
-        .sort_values(["sector_bucket", date_col])
-    )
-    sector_daily["sector_ret_1"] = sector_daily["sector_ret_1"].astype(float)
-    sector_daily["sector_index"] = (
-        1.0 + sector_daily["sector_ret_1"].fillna(0.0)
-    ).groupby(sector_daily["sector_bucket"]).cumprod()
-    sector_daily["sector_ret_5"] = sector_daily.groupby("sector_bucket")["sector_index"].pct_change(5)
-    sector_daily["sector_ret_20"] = sector_daily.groupby("sector_bucket")["sector_index"].pct_change(20)
-    sector_log_ret = np.log1p(sector_daily["sector_ret_1"].clip(lower=-0.999999))
-    sector_daily["sector_vol_20"] = (
-        sector_log_ret.groupby(sector_daily["sector_bucket"]).rolling(20).std(ddof=0).reset_index(level=0, drop=True)
-    )
-    sector_daily["sector_drawdown_20"] = (
-        _safe_div(
-            sector_daily["sector_index"],
-            sector_daily.groupby("sector_bucket")["sector_index"].rolling(20).max().reset_index(level=0, drop=True),
-        )
-        - 1.0
-    )
-
-    up = np.where(out["_ret_1"].isna(), np.nan, (out["_ret_1"] > 0).astype(float))
-    breadth_df = out[[date_col, "sector_bucket"]].copy()
-    breadth_df["up_flag"] = up
-    sector_breadth = (
-        breadth_df.groupby([date_col, "sector_bucket"], as_index=False)["up_flag"]
-        .mean()
-        .rename(columns={"up_flag": "sector_breadth_up"})
-    )
-    sector_daily = sector_daily.merge(sector_breadth, on=[date_col, "sector_bucket"], how="left")
-
-    keep_cols = [
-        date_col,
-        "sector_bucket",
-        "sector_ret_1",
-        "sector_ret_5",
-        "sector_ret_20",
-        "sector_vol_20",
-        "sector_drawdown_20",
-        "sector_breadth_up",
-    ]
-    return out.merge(sector_daily[keep_cols], on=[date_col, "sector_bucket"], how="left")
+def _add_sector_features(out: pd.DataFrame, date_col: str, group_col: str) -> pd.DataFrame:
+    """Primary-sector peers exclude self; unresolved sectors are not one cohort."""
+    known = out.sector_canonical.ne("unknown")
+    returns = out["_ret_1"].where(known & np.isfinite(out["_ret_1"]))
+    keys = [out[date_col], out.sector_canonical]
+    groups = returns.groupby(keys)
+    count = groups.transform("count") - returns.notna().astype(int)
+    total = groups.transform("sum") - returns.fillna(0)
+    ready = known & count.ge(1)
+    out["sector_peer_count"] = count.where(known, 0).astype(float)
+    out["sector_mask"] = ready.astype(float)
+    out["sector_ret_1"] = (total / count.where(count > 0)).where(ready)
+    up = returns.gt(0).astype(float).where(returns.notna())
+    out["sector_breadth_up"] = ((up.groupby(keys).transform("sum") - up.fillna(0)) / count.where(count > 0)).where(ready)
+    parts = []
+    for _, group in out.groupby(group_col, sort=False):
+        group = group.sort_values(date_col).copy()
+        logs = np.log1p(group.sector_ret_1.where(group.sector_ret_1 > -1))
+        for horizon in (5, 20):
+            group[f"sector_ret_{horizon}"] = np.expm1(logs.rolling(horizon).sum())
+        group["sector_vol_20"] = logs.rolling(20).std(ddof=0)
+        index = np.exp(logs.cumsum())
+        group["sector_drawdown_20"] = (index / index.rolling(20).max() - 1).where(logs.rolling(20).count().eq(20))
+        parts.append(group)
+    return pd.concat(parts, ignore_index=True)
 
 
 def _add_beta_corr_features(out: pd.DataFrame, group_col: str, date_col: str) -> pd.DataFrame:
@@ -442,7 +387,7 @@ def _add_beta_corr_features(out: pd.DataFrame, group_col: str, date_col: str) ->
         g["corr_market_60"] = g["_ret_1"].rolling(60).corr(g["market_ret_1"])
 
         g["beta_sector_60"] = _safe_div(
-            g["_ret_1"].rolling(60).cov(g["sector_ret_1"]),
+            g["_ret_1"].rolling(60).cov(g["sector_ret_1"], ddof=0),
             g["sector_ret_1"].rolling(60).var(ddof=0),
         )
         g["corr_sector_60"] = g["_ret_1"].rolling(60).corr(g["sector_ret_1"])
@@ -498,11 +443,13 @@ def _add_firm_micro_features(
 
 
 def _add_relative_ranks(out: pd.DataFrame, date_col: str) -> pd.DataFrame:
-    rank_group = [date_col, "sector_bucket"]
+    rank_group = [date_col, "sector_canonical"]
     out["ret_20_rank_sector"] = out.groupby(rank_group)["ret_20"].rank(pct=True)
     out["vol_20_rank_sector"] = out.groupby(rank_group)["vol_20"].rank(pct=True)
     out["rsi_rank_sector"] = out.groupby(rank_group)["_rsi_14"].rank(pct=True)
     out["drawdown_rank_sector"] = out.groupby(rank_group)["drawdown_20"].rank(pct=True)
+    for column in ("ret_20_rank_sector", "vol_20_rank_sector", "rsi_rank_sector", "drawdown_rank_sector"):
+        out.loc[out.sector_canonical.eq("unknown"), column] = np.nan
     return out
 
 
@@ -515,6 +462,8 @@ def _add_situational_features(out: pd.DataFrame, date_col: str) -> pd.DataFrame:
     for bucket in SECTOR_BUCKETS:
         feature_name = f"sector_{bucket}"
         out[feature_name] = (out["sector_bucket"] == bucket).astype(float)
+    for sector in CANONICAL_SECTORS:
+        out[f"sector_primary_{sector}"] = out.sector_canonical.eq(sector).astype(float)
     return out
 
 
@@ -551,18 +500,8 @@ def compute_market_features(
     if "short_ratio" not in work.columns:
         work["short_ratio"] = np.nan
 
-    if "sector_bucket" not in work.columns:
-        industry = work["industry"] if "industry" in work.columns else None
-        work["sector_bucket"] = _normalize_sector_bucket(work["sector"], industry)
-    else:
-        work["sector_bucket"] = (
-            work["sector_bucket"]
-            .fillna("unknown")
-            .astype(str)
-            .str.strip()
-            .str.lower()
-        )
-        work.loc[~work["sector_bucket"].isin(SECTOR_BUCKETS), "sector_bucket"] = "unknown"
+    # Existing Parquets contain stale buckets: a code-only fix must not trust them.
+    work = canonicalize_frame(work)
 
     created_group_col = False
     if group_col not in work.columns:
@@ -590,7 +529,7 @@ def compute_market_features(
     out = pd.concat(parts, ignore_index=True)
 
     out = _add_market_level_features(out, date_col=date_col)
-    out = _add_sector_features(out, date_col=date_col)
+    out = _add_sector_features(out, date_col=date_col, group_col=group_col)
 
     up = np.where(out["_ret_1"].isna(), np.nan, (out["_ret_1"] > 0).astype(float))
     out["market_breadth"] = out[[date_col]].assign(up_flag=up).groupby(date_col)["up_flag"].transform("mean")

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "scope": "Delta over frozen economic-gnn-v6; current identities, not a historical security master. No parent price copied into a subsidiary.",
+  "price_entity_overrides": {
+    "external:ase": "external:ase_holding"
+  },
+  "nonquoted_reviews": {
+    "external:cargill": {"status":"private_confirmed_current","url":"https://www.cargill.com/about/financial/credit-financial-information","note":"Issuer explicitly says privately held; no historical receipt claimed."},
+    "external:henkel_adhesives": {"status":"business_unit_not_security","url":"https://www.henkel.com/our-businesses","note":"Adhesive Technologies is a Henkel business unit, not a separate listed instrument. Parent HEN/HEN3 not substituted."},
+    "external:ficc": {"status":"subsidiary_no_verified_security","url":"https://www.dtcc.com/legal/businesses-and-subsidiaries","note":"Fixed Income Clearing Corporation is a DTCC subsidiary, not ticker FICC and not OCC."},
+    "external:alpla": {"status":"family_owned_no_verified_security","url":"https://www.alpla.com/en/company","note":"Family company confirmed. Family ownership alone is not asserted to prove worldwide non-listing."}
+  },
+  "representation_updates": {
+    "external:legend_biotech": {"ordinary_per_receipt": 2, "url": "https://www.sec.gov/Archives/edgar/data/1801198/000180119825000012/exhibit2_41.htm"},
+    "external:unilever": {"ordinary_per_receipt": 1, "url": "https://www.unilever.com/files/esef-nl-2025.html", "note": "2025 ice-cream demerger and 8-for-9 consolidation: provider adjustment unknown; not total returns"},
+    "external:totalenergies": {"ordinary_per_receipt": 1, "conversion_at": "2025-12-08T14:30:00Z", "before": "depositary", "after": "ordinary_usd", "url": "https://totalenergies.com/investors/shares-and-dividends/totalenergies-shares/totalenergies-shares-listed-on-the-nyse"},
+    "external:philips": {"representation": "ny_registry_share", "note": "Issuer verifies PHG/NYSE and common ISIN. No ADR ratio inferred from provider flag.", "url": "https://www.philips.com/a-w/about/investor-relations/stock.html"}
+  },
+  "sources": {
+    "cp_seven25": {
+      "url": "https://www.7andi.com/library/dbps_data/_material_/localhost/en/release_pdf/2025_0306_ir01en.pdf",
+      "published_date": "2025-03-06",
+      "locator": "Page 2: Initiating an IPO of SEI in North America",
+      "summary": "Seven & i identifies SEI as its North American convenience business and plans an IPO while retaining majority ownership. An IPO plan is not a listed security. Exact current percentage not asserted."
+    },
+    "cp_ase_current": {
+      "url": "https://www.aseglobal.com/about/",
+      "published_date": null,
+      "locator": "About and 2018 milestones; page has no verified publication day",
+      "summary": "ASE Technology Holding combines ASE, SPIL and USI; 3711 and ASX belong to the holding. Current ownership confirmation is receipt-time only, not backdated to the milestone year."
+    },
+    "cp_ase_legal_current": {
+      "url": "https://ase.aseglobal.com/about-ase/corporate-governance/",
+      "published_date": null,
+      "locator": "Corporate Governance opening paragraph",
+      "summary": "Advanced Semiconductor Engineering is a separate legal entity wholly owned by ASE Technology Holding. Operating company and listed holding are not aliases."
+    },
+    "cp_satair_current": {
+      "url": "https://www.satair.com/about-satair/about-satair/company/",
+      "published_date": null,
+      "locator": "History: Airbus purchase of all Satair shares; no verified publication day",
+      "summary": "Satair reports full Airbus ownership. AIR.PA remains the parent's security and is never inserted as Satair OHLCV. Current page is not a dated historical observation."
+    },
+    "cp_dgd25": {
+      "url": "https://investors.darlingii.com/news/news-details/2025/Darling-Ingredients-Announces-Agreement-to-Sell-Approximately-125-Million-in-Production-Tax-Credits/default.aspx",
+      "published_date": "2025-09-29",
+      "locator": "About Diamond Green Diesel; release date",
+      "summary": "Darling confirms Diamond Green Diesel is an equally owned venture with Valero. Equity fraction is not fuel procurement share or revenue exposure."
+    },
+    "cp_ngm25": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472725000011/q42024exhibit963.htm",
+      "published_date": "2025-02-21",
+      "date_evidence_url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472725000011/0001164727-25-000011-index.htm",
+      "locator": "Section 1.4 Ownership; SEC index filing day February21 (acceptance February20 20:20:57)",
+      "summary": "Barrick owns 61.5 percent of Nevada Gold Mines and Newmont 38.5 percent. Conservative filing date is taken from the official index, not guessed from the technical-report month."
+    },
+    "cp_cpw25": {
+      "url": "https://www.nestle-cereals.com/global/cookies-policy",
+      "published_date": "2025-08-12",
+      "locator": "CPW legal identity and last-updated date; inherited reviewed date from gis_cpw_legal25",
+      "summary": "CPW legal notice identifies the Nestle and General Mills joint venture. Last-update date is a research publication proxy, not certified historical receipt. No new exact stake asserted."
+    },
+    "cp_cpw26": {
+      "url":"https://www.generalmills.com/news-and-stories/press-releases/general-mills-names-dana-mcnabb-chief-operating-officer",
+      "published_date":"2026-05-06",
+      "locator":"Official publication heading and McNabb biography, CPW board membership",
+      "summary":"General Mills confirms its CPW venture with Nestle in a dated company announcement. The June1 executive appointment is not used as publication date."
+    }
+  },
+  "claims": [
+    {"subject":"seven_i_holdings","predicate":"owns","object":"seven_eleven","doc":"cp_seven25","edge_family":"ownership","scope":"Indirect controlling parent of North American SEI; planned IPO is not completion"},
+    {"subject":"ase_holding","predicate":"owns","object":"ase","doc":"cp_ase_legal_current","edge_family":"ownership","scope":"Listed holding owns operating ASE; distinct legal nodes; current confirmation only"},
+    {"subject":"ase_holding","predicate":"owns","object":"siliconware","doc":"cp_ase_current","edge_family":"ownership","scope":"SPIL within ASE Technology Holding; current confirmation only; no invented ownership percentage"},
+    {"subject":"airbus","predicate":"owns","object":"satair","doc":"cp_satair_current","edge_family":"ownership","scope":"Wholly owned Satair; current confirmation; parent price not subsidiary price"},
+    {"subject":"darling_ingredients","predicate":"owns","object":"diamond_green_diesel","doc":"cp_dgd25","edge_family":"ownership","scope":"Darling equity in DGD, not revenue share","quantities":[["equity_ownership","eq",50,"percent","Diamond Green Diesel equity"]]},
+    {"subject":"VLO","predicate":"owns","object":"diamond_green_diesel","doc":"cp_dgd25","edge_family":"ownership","scope":"Valero equity in DGD, not revenue share","quantities":[["equity_ownership","eq",50,"percent","Diamond Green Diesel equity"]]},
+    {"subject":"barrick_mining","predicate":"owns","object":"nevada_gold_mines","doc":"cp_ngm25","edge_family":"ownership","scope":"Barrick JV equity in the December2024 technical-report perimeter","quantities":[["equity_ownership","eq",61.5,"percent","Nevada Gold Mines equity"]]},
+    {"subject":"NEM","predicate":"owns","object":"nevada_gold_mines","doc":"cp_ngm25","edge_family":"ownership","scope":"Newmont JV equity in the December2024 technical-report perimeter","quantities":[["equity_ownership","eq",38.5,"percent","Nevada Gold Mines equity"]]},
+    {"subject":"nestle","predicate":"joint_venture","object":"cereal_partners_worldwide","doc":"cp_cpw25","edge_family":"partnership","scope":"Nestle counterpart in CPW; no price assigned to the unlisted venture"},
+    {"subject":"nestle","predicate":"joint_venture","object":"cereal_partners_worldwide","doc":"cp_cpw26","edge_family":"partnership","scope":"Nestle counterpart in CPW confirmed May2026; no inferred exact ownership share"}
+  ]
+}

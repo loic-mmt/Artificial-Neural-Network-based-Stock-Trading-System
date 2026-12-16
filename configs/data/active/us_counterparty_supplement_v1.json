@@ -1,0 +1,14 @@
+{
+  "schema_version":1,
+  "reason":"Later primary-source qualification; original 86-series captures remain immutable.",
+  "listings":[{
+    "entity_id":"external:spacex","label":"Space Exploration Technologies Corp.",
+    "provider_symbol":"SPCX","market":"US","currency":"USD","timezone":"America/New_York",
+    "calendar":"XNYS","sec_exchange":"Nasdaq","representation":"class_a_ipo",
+    "cik":"0001181412","listing_from":"2026-06-12T13:30:00Z","listing_until":null,
+    "listing_status":"listed_verified","historical_identity_certified":false,
+    "proof_url":"https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Pricing-of-Initial-Public-Offering/default.aspx",
+    "confirmation_url":"https://ir.spacex.com/faqs-and-contact/",
+    "note":"June11 pricing announcement, June12 first trading; corroborated by current official SEC CIK/ticker and observed post-listing bars. Never private throughout pilot."
+  }]
+}

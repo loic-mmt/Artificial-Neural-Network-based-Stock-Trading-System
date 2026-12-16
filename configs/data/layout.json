@@ -1,0 +1,392 @@
+{
+  "version": 2,
+  "policy": "Only the retained current profile is active; historical reconstruction stays archived; dependencies are separate; all bytes and defaults are preserved.",
+  "current_profile": {
+    "graph": {
+      "securities": "configs/data/us_counterparty_securities_v1.json",
+      "counterparty_relations": "configs/data/us_counterparty_relations_v1.json",
+      "counterparty_supplement": "configs/data/us_counterparty_supplement_v1.json",
+      "economic_facts": "configs/data/us_economic_facts_v1.json",
+      "sector_relations": "configs/data/us_economic_relations_v1.json",
+      "economic_delta": "configs/data/us_economic_gnn_v4.json"
+    },
+    "preparation": {
+      "completion": "configs/data/us_pfe_completion_v2.json",
+      "intrabar": "configs/data/us_minute_pfe_v1.json"
+    },
+    "news": {
+      "batch": "configs/data/us_news_research_review_v8_qualified.json",
+      "reviews": "configs/data/us_news_research_reviews_v8_qualified.json"
+    }
+  },
+  "files": {
+    "configs/data/us_counterparty_relations_v1.json": {
+      "path": "configs/data/active/us_counterparty_relations_v1.json",
+      "status": "active",
+      "reason": "retained current profile role: graph/counterparty_relations; selection remains explicit, not a default upgrade",
+      "sha256": "e082d32a35330234c148a9b495aa25f3a499c8391f01943089d15db0e9988e2e",
+      "used_by": [
+        "scripts/pfe/graph/audit_us_counterparty_features.py",
+        "scripts/pfe/graph/build_us_counterparty_graph.py"
+      ]
+    },
+    "configs/data/us_counterparty_securities_v1.json": {
+      "path": "configs/data/active/us_counterparty_securities_v1.json",
+      "status": "active",
+      "reason": "retained current profile role: graph/securities; selection remains explicit, not a default upgrade",
+      "sha256": "2c2df0023afd2aff4d9a52f983e7f3f514cf01da6d46d38ab1467d5611138f49",
+      "used_by": [
+        "scripts/pfe/graph/us_counterparty_common.py"
+      ]
+    },
+    "configs/data/us_counterparty_supplement_v1.json": {
+      "path": "configs/data/active/us_counterparty_supplement_v1.json",
+      "status": "active",
+      "reason": "retained current profile role: graph/counterparty_supplement; selection remains explicit, not a default upgrade",
+      "sha256": "536d1fccea55d56d79b1a493bcd0fcaac4e0a47980b751d9326304050e7be423",
+      "used_by": [
+        "scripts/pfe/graph/build_us_counterparty_graph.py",
+        "scripts/pfe/graph/build_us_counterparty_supplement.py"
+      ]
+    },
+    "configs/data/us_economic_facts_v1.json": {
+      "path": "configs/data/active/us_economic_facts_v1.json",
+      "status": "active",
+      "reason": "retained current profile role: graph/economic_facts; selection remains explicit, not a default upgrade",
+      "sha256": "7ad2a5d866810f1bad3c7bde5c6836fef32d7b92d3897d58f0b7117d2b8e8c49",
+      "used_by": [
+        "scripts/pfe/graph/build_us_economic_facts.py"
+      ]
+    },
+    "configs/data/us_economic_gnn_v2.json": {
+      "path": "configs/data/archive/us_economic_gnn_v2.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "b0f91f8712a2b2fa19bb56a9811d36b5012b113b1ac4264ec8a5ac87ea63ee48",
+      "used_by": []
+    },
+    "configs/data/us_economic_gnn_v3.json": {
+      "path": "configs/data/archive/us_economic_gnn_v3.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "bc2e25c9b9ce1ae121f4795c80131fc94ede2bad55bb22246e9ac8a7af97f739",
+      "used_by": [
+        "scripts/pfe/graph/build_us_economic_gnn.py"
+      ],
+      "previous_paths": [
+        "configs/data/active/us_economic_gnn_v3.json"
+      ]
+    },
+    "configs/data/us_economic_gnn_v4.json": {
+      "path": "configs/data/active/us_economic_gnn_v4.json",
+      "status": "active",
+      "reason": "retained current profile role: graph/economic_delta; selection remains explicit, not a default upgrade",
+      "sha256": "9ca403b64d2f118205eee35bed80fbe07594ab6b1ed852051cab2afb4d313a56",
+      "used_by": []
+    },
+    "configs/data/us_economic_relations_v1.json": {
+      "path": "configs/data/active/us_economic_relations_v1.json",
+      "status": "active",
+      "reason": "retained current profile role: graph/sector_relations; selection remains explicit, not a default upgrade",
+      "sha256": "bb2dbf680823fa7eb8491433391f45956db087a5a56eb69f29aad78d36a1971d",
+      "used_by": [
+        "scripts/pfe/graph/build_us_sector_gnn_features.py"
+      ]
+    },
+    "configs/data/us_hourly_pfe_native_requirements.txt": {
+      "path": "requirements/pfe/us_hourly_pfe_native_requirements.txt",
+      "status": "requirements",
+      "reason": "isolated PFE environment dependencies; not a data configuration",
+      "sha256": "fc6b8034851f25240aa1cb4a2ae9a1fe521e986b1374dd8e02bf7dd72314c0ba",
+      "used_by": [],
+      "previous_paths": [
+        "configs/data/active/us_hourly_pfe_native_requirements.txt"
+      ]
+    },
+    "configs/data/us_hourly_pfe_requirements.txt": {
+      "path": "requirements/pfe/us_hourly_pfe_requirements.txt",
+      "status": "requirements",
+      "reason": "isolated PFE environment dependencies; not a data configuration",
+      "sha256": "c2645b8b4462508333fab7290d6c9c04804168c3c92c83e2c814c74e84c790a6",
+      "used_by": [],
+      "previous_paths": [
+        "configs/data/active/us_hourly_pfe_requirements.txt"
+      ]
+    },
+    "configs/data/us_minute_pfe_v1.json": {
+      "path": "configs/data/active/us_minute_pfe_v1.json",
+      "status": "active",
+      "reason": "retained current profile role: preparation/intrabar; selection remains explicit, not a default upgrade",
+      "sha256": "a777d14e8b1223469d858d1090057c8ee735e6e7f16b47dc752c4a39604a19c0",
+      "used_by": [
+        "scripts/pfe/ohlcv/run_us_minute_pfe.py"
+      ]
+    },
+    "configs/data/us_news_research_extension_publications_v2.json": {
+      "path": "configs/data/archive/us_news_research_extension_publications_v2.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "c24e89b4fdc23514ecc8d781b0194ea18a3c59831448ae78ea33a342f4fffea7",
+      "used_by": [],
+      "previous_paths": [
+        "configs/data/active/us_news_research_extension_publications_v2.json"
+      ]
+    },
+    "configs/data/us_news_research_extension_reviews_v2.json": {
+      "path": "configs/data/archive/us_news_research_extension_reviews_v2.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "6efdcf4775eeae4aa350bf3a205fea363af04e964d906338e0b5edfcd0696f3e",
+      "used_by": [],
+      "previous_paths": [
+        "configs/data/active/us_news_research_extension_reviews_v2.json"
+      ]
+    },
+    "configs/data/us_news_research_extension_v2.json": {
+      "path": "configs/data/archive/us_news_research_extension_v2.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "b530bdd0e1b3dd9bf27c599333fe99be93e27984ff9aa423c9bfdedee9fb709e",
+      "used_by": [
+        "scripts/pfe/news/extend_us_news_research.py"
+      ],
+      "previous_paths": [
+        "configs/data/active/us_news_research_extension_v2.json"
+      ]
+    },
+    "configs/data/us_news_research_ingestion_v1.json": {
+      "path": "configs/data/archive/us_news_research_ingestion_v1.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "94ce6ab2fb177598ec33c55f82cb07910f0021a169750b2989e150123477524c",
+      "used_by": [
+        "scripts/pfe/news/build_us_news_research_database.py",
+        "scripts/pfe/news/prepare_us_news_research.py",
+        "scripts/pfe/news/register_us_news_research.py"
+      ],
+      "previous_paths": [
+        "configs/data/active/us_news_research_ingestion_v1.json"
+      ]
+    },
+    "configs/data/us_news_research_publications_v1.json": {
+      "path": "configs/data/archive/us_news_research_publications_v1.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "9dc17f57ae5b4390bd9299e34ab201103236f0024d6755bca83c3c8661079759",
+      "used_by": [
+        "scripts/pfe/news/prepare_us_news_research.py"
+      ],
+      "previous_paths": [
+        "configs/data/active/us_news_research_publications_v1.json"
+      ]
+    },
+    "configs/data/us_news_research_review_v3.json": {
+      "path": "configs/data/archive/us_news_research_review_v3.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "92ef55c07f5f4fe9a8b8842875f8a39e1c87954311cc6584166db2cbd0186a34",
+      "used_by": [
+        "scripts/pfe/news/review_us_news_remaining.py"
+      ],
+      "previous_paths": [
+        "configs/data/active/us_news_research_review_v3.json"
+      ]
+    },
+    "configs/data/us_news_research_review_v4.json": {
+      "path": "configs/data/archive/us_news_research_review_v4.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "be79d2a712b6cfe1cbbdff9b3ad662691a8aa5646cf8a951f729463b830314a5",
+      "used_by": []
+    },
+    "configs/data/us_news_research_review_v5.json": {
+      "path": "configs/data/archive/us_news_research_review_v5.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "69b9dcd31e49d3aba711348a60fe6f61dce419a895c8bc8fb651110eaba8787e",
+      "used_by": []
+    },
+    "configs/data/us_news_research_review_v6.json": {
+      "path": "configs/data/archive/us_news_research_review_v6.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "0e31266673a79bf66caf426b2c1d2dc55d351ded7756c5570d7823ef2b828929",
+      "used_by": []
+    },
+    "configs/data/us_news_research_review_v6_corrected.json": {
+      "path": "configs/data/archive/us_news_research_review_v6_corrected.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "cb9e8263aa1fb1c9103840d8f8f912f4f7d11269ca129ac97e528d8a33ca4277",
+      "used_by": []
+    },
+    "configs/data/us_news_research_review_v7.json": {
+      "path": "configs/data/archive/us_news_research_review_v7.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "888e7e73b1510aaa2ee0dec637e63b41d3ea386369b3ae8d0cd6b957a9281c0b",
+      "used_by": []
+    },
+    "configs/data/us_news_research_review_v7_qualified.json": {
+      "path": "configs/data/archive/us_news_research_review_v7_qualified.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "59deee5414d9e8ec7ebc569a4ce0eece938553643880c5a4029b1cf4282710bc",
+      "used_by": []
+    },
+    "configs/data/us_news_research_review_v8.json": {
+      "path": "configs/data/archive/us_news_research_review_v8.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "157c870ce9b2ea08ccf8441c49309baa37d6d7f2efdc95c35ae072f9e2680490",
+      "used_by": []
+    },
+    "configs/data/us_news_research_review_v8_qualified.json": {
+      "path": "configs/data/active/us_news_research_review_v8_qualified.json",
+      "status": "active",
+      "reason": "retained current profile role: news/batch; selection remains explicit, not a default upgrade",
+      "sha256": "01fcf621ff8ae5110b1d5797923202253b78ed7094cbfbd48a6ff78fd9835b34",
+      "used_by": []
+    },
+    "configs/data/us_news_research_reviews_v1.json": {
+      "path": "configs/data/archive/us_news_research_reviews_v1.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "8fe360d3d9701d738d9e6b7ceb5c34344490a911e540eb10a6a050d1382b9d81",
+      "used_by": [
+        "scripts/pfe/news/build_us_news_research_database.py"
+      ],
+      "previous_paths": [
+        "configs/data/active/us_news_research_reviews_v1.json"
+      ]
+    },
+    "configs/data/us_news_research_reviews_v3.json": {
+      "path": "configs/data/archive/us_news_research_reviews_v3.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "4d5661c011536fadba2c89bbfba78605535df021ae583207670ceb2fa9b5b8ee",
+      "used_by": [],
+      "previous_paths": [
+        "configs/data/active/us_news_research_reviews_v3.json"
+      ]
+    },
+    "configs/data/us_news_research_reviews_v4.json": {
+      "path": "configs/data/archive/us_news_research_reviews_v4.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "fb8ce30801d42e28a12e064d0c0aaa3a50d8f8a1e8d8f3bc17425c7cb32b4f82",
+      "used_by": []
+    },
+    "configs/data/us_news_research_reviews_v5.json": {
+      "path": "configs/data/archive/us_news_research_reviews_v5.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "54f064908b9a0225161080cb9db6b6cb84bbe57ad2652bf2c8bb01d739cc7899",
+      "used_by": []
+    },
+    "configs/data/us_news_research_reviews_v6.json": {
+      "path": "configs/data/archive/us_news_research_reviews_v6.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "2b9bc7a114bb31966924eb1963e4348a3a71d3570eb3e3a72860cb5d2a074bdc",
+      "used_by": []
+    },
+    "configs/data/us_news_research_reviews_v6_corrected.json": {
+      "path": "configs/data/archive/us_news_research_reviews_v6_corrected.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "62e856802dcf9e53288ba02c673badfe2c644c37901294ca41a9e970da665f43",
+      "used_by": []
+    },
+    "configs/data/us_news_research_reviews_v7.json": {
+      "path": "configs/data/archive/us_news_research_reviews_v7.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "9bc7a34929059d661df052d9066d6485ec748c03995c996058d1539d04080325",
+      "used_by": []
+    },
+    "configs/data/us_news_research_reviews_v7_qualified.json": {
+      "path": "configs/data/archive/us_news_research_reviews_v7_qualified.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "7032133013bf52b9fa5ce0cd199c4359ed448882eaa453bdda4d46ff4c683252",
+      "used_by": []
+    },
+    "configs/data/us_news_research_reviews_v8.json": {
+      "path": "configs/data/archive/us_news_research_reviews_v8.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "0e066f9a1185151098b700adcb025f0a3d2c77d6e3b843ef9b5733905943365b",
+      "used_by": []
+    },
+    "configs/data/us_news_research_reviews_v8_qualified.json": {
+      "path": "configs/data/active/us_news_research_reviews_v8_qualified.json",
+      "status": "active",
+      "reason": "retained current profile role: news/reviews; selection remains explicit, not a default upgrade",
+      "sha256": "db9bcb60127dd835c95620358f0ee92fe6ffe6f630a3fc78f34f7a0b589a4afb",
+      "used_by": []
+    },
+    "configs/data/us_pfe_completion_v1.json": {
+      "path": "configs/data/archive/us_pfe_completion_v1.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "49096b290ae44ce317b2145e4d5abe61b8b2fdaf58fad6bdfb2748a2d115f48a",
+      "used_by": []
+    },
+    "configs/data/us_pfe_completion_v2.json": {
+      "path": "configs/data/active/us_pfe_completion_v2.json",
+      "status": "active",
+      "reason": "retained current profile role: preparation/completion; selection remains explicit, not a default upgrade",
+      "sha256": "436ecb1a051a76c30b36a67fbcfa1fd533d1c5598a4c5c01997da7b1eea898ca",
+      "used_by": [
+        "scripts/pfe/us_pfe_completion_common.py"
+      ]
+    },
+    "configs/data/us_pfe_context_requirements.txt": {
+      "path": "requirements/pfe/us_pfe_context_requirements.txt",
+      "status": "requirements",
+      "reason": "isolated PFE environment dependencies; not a data configuration",
+      "sha256": "12d5cc2b6d96b7d5a0e152b36174f80e9addacb45e5d74d963c9cf4057849c16",
+      "used_by": [],
+      "previous_paths": [
+        "configs/data/active/us_pfe_context_requirements.txt"
+      ]
+    },
+    "configs/data/us_pfe_news_extractions_v1.json": {
+      "path": "configs/data/archive/us_pfe_news_extractions_v1.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "70360d7f0f7d3119e80c03e3d27979a592a72e294d144c1e85987d2b4a766c57",
+      "used_by": [
+        "scripts/pfe/news/build_us_pfe_news_extractions.py"
+      ],
+      "previous_paths": [
+        "configs/data/active/us_pfe_news_extractions_v1.json"
+      ]
+    },
+    "configs/data/us_pfe_news_sources_v1.json": {
+      "path": "configs/data/archive/us_pfe_news_sources_v1.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "3403667722e1bfb2f0b23cb6e627e69d931adfa2ee6d07c0b06ec53283a2ec15",
+      "used_by": [
+        "scripts/pfe/news/collect_us_pfe_news.py"
+      ],
+      "previous_paths": [
+        "configs/data/active/us_pfe_news_sources_v1.json"
+      ]
+    },
+    "configs/data/us_pfe_news_web_excerpts_v1.json": {
+      "path": "configs/data/archive/us_pfe_news_web_excerpts_v1.json",
+      "status": "archive",
+      "reason": "historical reconstruction/replay input; an old script default does not make it current",
+      "sha256": "d6d4e4f79428f25ea73254117e3138cae27e7d4c5f4eb579f1ea67750892febb",
+      "used_by": [
+        "scripts/pfe/news/import_us_pfe_news_excerpts.py"
+      ],
+      "previous_paths": [
+        "configs/data/active/us_pfe_news_web_excerpts_v1.json"
+      ]
+    }
+  }
+}

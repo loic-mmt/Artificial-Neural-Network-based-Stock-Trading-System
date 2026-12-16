@@ -1,0 +1,2260 @@
+{
+  "schema_version": 8,
+  "reviewer": "assistant-original-archive-review-20261017-v8; NOT independent human validation",
+  "review_notes": "Explicit review of archived original-source announcements, dates and same-issuer/same-day duplicates. Short literal evidence only. Contracts awarded are distinguished from performed deliveries, intended acquisitions from closings, clinical study endpoints from regulatory approvals, preliminary injunctions from final judgments, and manufacturing plans from existing capacity. No product-compatibility-to-customer inference, no retrospective entity substitution, revenue conversion of issuance/dividends, fabricated fiscal dates, historical backdating or automatic AI candidate promotion.",
+  "document_reviews": [
+    {
+      "prefixes": [
+        "4232329b3b",
+        "9bcdff1628",
+        "cd619e3d45"
+      ],
+      "alias": "Google",
+      "entity_id": "issuer:alphabet",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "813bcb8aab",
+        "aea7537532",
+        "b4cdbe4fa2",
+        "f644fb18e2",
+        "f524e9886f",
+        "b43fc89aef",
+        "2333f99a05",
+        "25c41221dd"
+      ],
+      "alias": "Microsoft",
+      "entity_id": "issuer:MSFT",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "42f6cc12b6",
+        "9f981866c9",
+        "15fbf084df",
+        "5b32cdc139",
+        "d8b80f7b6d",
+        "707b25cf57",
+        "b16744dff0"
+      ],
+      "alias": "Apple",
+      "entity_id": "issuer:AAPL",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "265dd903ec",
+        "eddf605ff0"
+      ],
+      "alias": "Apple",
+      "entity_id": "issuer:AAPL",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "68a0ac33ab"
+      ],
+      "alias": "Apple",
+      "entity_id": "issuer:AAPL",
+      "event_type": "other",
+      "quote": "Apple will not be able to ship Siri AI in the European Union with the release of iOS 27 and iPadOS 27.",
+      "fields": {
+        "affected_products": [
+          "Siri AI"
+        ],
+        "affected_countries": [
+          "European Union"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "971c5ed93b"
+      ],
+      "alias": "Apple",
+      "entity_id": "issuer:AAPL",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "81ed3d17a5"
+      ],
+      "alias": "Apple",
+      "entity_id": "issuer:AAPL",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "d91182aa61"
+      ],
+      "alias": "Google",
+      "entity_id": "issuer:alphabet",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "ccf0f8c1fc"
+      ],
+      "alias": "Google",
+      "entity_id": "issuer:alphabet",
+      "event_type": "acquisition",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "c71496c874",
+        "e431a2e4ad"
+      ],
+      "alias": "Amazon",
+      "entity_id": "issuer:AMZN",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "95226067e8"
+      ],
+      "alias": "Amazon",
+      "entity_id": "issuer:AMZN",
+      "event_type": "acquisition",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "997d54e12a"
+      ],
+      "alias": "Amazon",
+      "entity_id": "issuer:AMZN",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "cfaf8989f0",
+        "29167af245",
+        "4acc9d3238"
+      ],
+      "alias": "CVS Health",
+      "entity_id": "issuer:CVS",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "dd1bd41bad"
+      ],
+      "alias": "CVS Health",
+      "entity_id": "issuer:CVS",
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "aliases": {
+        "Salesforce": "issuer:CRM"
+      }
+    },
+    {
+      "prefixes": [
+        "7b0780cbcc"
+      ],
+      "alias": "CVS",
+      "entity_id": "issuer:CVS",
+      "event_type": "litigation"
+    },
+    {
+      "prefixes": [
+        "07d922ba6f",
+        "64bbe51a7c",
+        "6cc0be6ecd",
+        "135f9211f4"
+      ],
+      "alias": "UnitedHealth Group",
+      "entity_id": "issuer:UNH",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "a333a7d006"
+      ],
+      "alias": "UnitedHealth Group",
+      "entity_id": "issuer:UNH",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "be87255aa0",
+        "64718a1b45"
+      ],
+      "alias": "AEP",
+      "entity_id": "issuer:AEP",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "261f647783",
+        "2ef02ed469",
+        "82d999f588"
+      ],
+      "alias": "The Walt Disney Company",
+      "entity_id": "issuer:DIS",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "a8a76d4e41"
+      ],
+      "alias": "Disney",
+      "entity_id": "issuer:DIS",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "beddbc217a",
+        "64c63b7e54",
+        "b513931729",
+        "58b7d01401",
+        "4fc2d718e9",
+        "5b43647dbd",
+        "cefdcb04db"
+      ],
+      "alias": "Moody’s",
+      "entity_id": "issuer:MCO",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "ebadd645e1"
+      ],
+      "alias": "Lockheed Martin",
+      "entity_id": "issuer:LMT",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "fields": {
+        "affected_products": [
+          "PAC-3 ACE™"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "41b35a51c0",
+        "a01c2670b1"
+      ],
+      "alias": "Lockheed Martin",
+      "entity_id": "issuer:LMT",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "42e919cb1e",
+        "2a83a0f50e",
+        "2e95193bd2",
+        "d88a6d9a8e"
+      ],
+      "alias": "TI",
+      "entity_id": "issuer:TXN",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "54ca3fc76f"
+      ],
+      "alias": "Texas Instruments",
+      "entity_id": "issuer:TXN",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "97151b6792",
+        "ecd1ad6aed"
+      ],
+      "alias": "Texas Instruments",
+      "entity_id": "issuer:TXN",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "62d2a360a8",
+        "ff13f75088"
+      ],
+      "alias": "Texas Instruments",
+      "entity_id": "issuer:TXN",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "09ef00e471"
+      ],
+      "alias": "TI",
+      "entity_id": "issuer:TXN",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "1c87dc6c64",
+        "2e5961bb8c",
+        "5be31de593",
+        "ec3d4f0ee7",
+        "7e80aa85d9"
+      ],
+      "alias": "IBM",
+      "entity_id": "issuer:IBM",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "53fc5072f3"
+      ],
+      "alias": "IBM",
+      "entity_id": "issuer:IBM",
+      "event_type": "acquisition"
+    },
+    {
+      "prefixes": [
+        "7f020958cc",
+        "2633537fd1",
+        "55e01f537a",
+        "2289826d15",
+        "13858acc4f"
+      ],
+      "alias": "IBM",
+      "entity_id": "issuer:IBM",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "aebc850b8e"
+      ],
+      "alias": "IBM",
+      "entity_id": "issuer:IBM",
+      "event_type": "management_change",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "34926b7771"
+      ],
+      "alias": "eBay",
+      "entity_id": "issuer:EBAY",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "cf1ff4bcaf"
+      ],
+      "alias": "Air Products",
+      "entity_id": "issuer:APD",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "47ce12962b"
+      ],
+      "alias": "Air Products",
+      "entity_id": "issuer:APD",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "e5403fb583",
+        "b07c18685b"
+      ],
+      "alias": "Cisco",
+      "entity_id": "issuer:CSCO",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "b56747a86b"
+      ],
+      "alias": "Cisco",
+      "entity_id": "issuer:CSCO",
+      "event_type": "management_change",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "944c6a7577",
+        "0c3f5aaf32"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "litigation"
+    },
+    {
+      "prefixes": [
+        "920534a008"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "acquisition",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "56b2a44694",
+        "f3824ed7a8"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "0435e3ede6",
+        "814729d144"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "4b91796c91"
+      ],
+      "alias": "Steel Dynamics",
+      "entity_id": "issuer:STLD",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "45c83d6e2c"
+      ],
+      "alias": "AT&T",
+      "entity_id": "issuer:T",
+      "event_type": "management_change"
+    },
+    {
+      "prefixes": [
+        "45dca762d3",
+        "11999d1bdb"
+      ],
+      "alias": "AT&T",
+      "entity_id": "issuer:T",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "71848f2c43"
+      ],
+      "alias": "AT&T",
+      "entity_id": "issuer:T",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "f52c3a4687"
+      ],
+      "alias": "Home Depot",
+      "entity_id": "issuer:HD",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "dec3f25ece",
+        "323d53811e"
+      ],
+      "alias": "Home Depot",
+      "entity_id": "issuer:HD",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "d99ab74f69",
+        "f1eb42025d"
+      ],
+      "alias": "S&P Global",
+      "entity_id": "issuer:SPGI",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "5d804ac056"
+      ],
+      "alias": "S&P Global",
+      "entity_id": "issuer:SPGI",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "1117d6d1e3",
+        "b98197c1e7"
+      ],
+      "alias": "S&P Global",
+      "entity_id": "issuer:SPGI",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "8b16bf2ebf"
+      ],
+      "alias": "S&P Global",
+      "entity_id": "issuer:SPGI",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "ee49405b0c",
+        "24492050c0"
+      ],
+      "alias": "McDonald's",
+      "entity_id": "issuer:MCD",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "a25782b112",
+        "e4fc72c01d",
+        "42bf20c9fa",
+        "05a9ed0240"
+      ],
+      "alias": "McDONALD'S",
+      "entity_id": "issuer:MCD",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "d1dd788116"
+      ],
+      "alias": "McDONALD'S",
+      "entity_id": "issuer:MCD",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "61294dccfc"
+      ],
+      "alias": "Marriott",
+      "entity_id": "issuer:MAR",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "9fece161aa"
+      ],
+      "alias": "Marriott",
+      "entity_id": "issuer:MAR",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "eddb1d9122"
+      ],
+      "alias": "Simon",
+      "entity_id": "issuer:SPG",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "39fb8b06be",
+        "310715225a"
+      ],
+      "alias": "Kimberly-Clark",
+      "entity_id": "issuer:KMB",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "a4765d1bbf"
+      ],
+      "alias": "Kimberly-Clark",
+      "entity_id": "issuer:KMB",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "5e670b0e3b"
+      ],
+      "alias": "Goldman Sachs",
+      "entity_id": "issuer:GS",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "af127e743b"
+      ],
+      "alias": "Goldman Sachs",
+      "entity_id": "issuer:GS",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "2c1644fa16"
+      ],
+      "alias": "Amgen",
+      "entity_id": "issuer:AMGN",
+      "event_type": "regulation"
+    },
+    {
+      "prefixes": [
+        "e1b8047885"
+      ],
+      "alias": "AMGEN",
+      "entity_id": "issuer:AMGN",
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "REPATHA®"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "d580540aaa"
+      ],
+      "alias": "Walmart",
+      "entity_id": "issuer:WMT",
+      "event_type": "litigation"
+    },
+    {
+      "prefixes": [
+        "3194e4fbfe",
+        "2ae9cc3ac9"
+      ],
+      "alias": "Nike",
+      "entity_id": "issuer:NKE",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "ea1e692e4e"
+      ],
+      "alias": "Nike",
+      "entity_id": "issuer:NKE",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "7da2b18a50"
+      ],
+      "alias": "NIKE",
+      "entity_id": "issuer:NKE",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "57a9cf13ee",
+        "79b49496f3",
+        "6e8df4318f",
+        "fc42d88f97",
+        "50359f2882",
+        "47c192d831",
+        "232c78e08d",
+        "a91f86e625",
+        "96e159e4f7"
+      ],
+      "alias": "Emerson",
+      "entity_id": "issuer:EMR",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "2dd774bf1f",
+        "02cff60d85",
+        "5a706ee16f",
+        "caa8d9234e"
+      ],
+      "alias": "Emerson",
+      "entity_id": "issuer:EMR",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "61e9856f0f"
+      ],
+      "alias": "SLB",
+      "entity_id": "issuer:SLB",
+      "event_type": "product_launch",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "0e74a0f41a",
+        "a9e304229f",
+        "9c7ff87649",
+        "8f314b2e7f",
+        "a3a033b3d6"
+      ],
+      "alias": "SLB",
+      "entity_id": "issuer:SLB",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "d74f73ea51"
+      ],
+      "alias": "SLB",
+      "entity_id": "issuer:SLB",
+      "event_type": "acquisition",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "9814b1270a"
+      ],
+      "alias": "Honeywell",
+      "entity_id": "issuer:HON",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "0e9729bce4",
+        "2444c69e87",
+        "2345861889",
+        "5875b3839c",
+        "431906fc02",
+        "dd8d1b3ce8",
+        "1f64bfff35",
+        "ed763b0eba",
+        "e258995a77",
+        "59ec7330f1",
+        "ee1c6d1350"
+      ],
+      "alias": "Honeywell",
+      "entity_id": "issuer:HON",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "f03d890438"
+      ],
+      "alias": "Honeywell",
+      "entity_id": "issuer:HON",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "471b39006d",
+        "90feb1a409"
+      ],
+      "alias": "Honeywell",
+      "entity_id": "issuer:HON",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "ac70c9538d",
+        "1c27e0c6f6",
+        "91034376b8",
+        "e9c01fc62c",
+        "6e6d148438",
+        "667defa9d1",
+        "4e2aefc8a2",
+        "ea8d8940b2"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "33457f7602",
+        "51b53d8ee5"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "63407712f1"
+      ],
+      "alias": "Boeing",
+      "entity_id": "issuer:BA",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "ded436b5b5"
+      ],
+      "alias": "Qualcomm",
+      "entity_id": "issuer:QCOM",
+      "event_type": "acquisition",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "4d661d5f4b",
+        "8979821de6",
+        "ad24f03a1e",
+        "af343d6372",
+        "8035318090",
+        "6ee9dc69e6",
+        "00991ae75b"
+      ],
+      "alias": "Qualcomm",
+      "entity_id": "issuer:QCOM",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "f10b434368"
+      ],
+      "alias": "Realty Income",
+      "entity_id": "issuer:O",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "b4856960ed",
+        "8cbbbadbee",
+        "05ec91c447",
+        "bc7e65feaf",
+        "8d8a9c68d8"
+      ],
+      "alias": "Realty Income",
+      "entity_id": "issuer:O",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "ce16fa567f"
+      ],
+      "alias": "Realty Income",
+      "entity_id": "issuer:O",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "1426e0ac49",
+        "87b6247e8f",
+        "bf183dff8c",
+        "a72da0e36c"
+      ],
+      "alias": "Target",
+      "entity_id": "issuer:TGT",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "5a088884e1",
+        "8564af818c",
+        "889392a34c"
+      ],
+      "alias": "Caterpillar",
+      "entity_id": "issuer:CAT",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "bbc0bb9e8c"
+      ],
+      "alias": "Deere",
+      "entity_id": "issuer:DE",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "555122887e"
+      ],
+      "alias": "Sempra",
+      "entity_id": "issuer:SRE",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "f274c87673"
+      ],
+      "alias": "Nucor",
+      "entity_id": "issuer:NUE",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "8c3b6dbb42"
+      ],
+      "alias": "PNC",
+      "entity_id": "issuer:PNC",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "facdccdfaa"
+      ],
+      "alias": "Medtronic",
+      "entity_id": "issuer:MDT",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "aa0b859032"
+      ],
+      "alias": "Oracle",
+      "entity_id": "issuer:ORCL",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "1035c57523"
+      ],
+      "alias": "Duke Energy",
+      "entity_id": "issuer:DUK",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "bb8dbf5260",
+        "9bca7303da"
+      ],
+      "alias": "Hershey",
+      "entity_id": "issuer:HSY",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "a253b8fad0"
+      ],
+      "alias": "Lilly",
+      "entity_id": "issuer:LLY",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "5c7c52f8d1"
+      ],
+      "alias": "CME Group",
+      "entity_id": "issuer:CME",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "f71a3380ca"
+      ],
+      "alias": "Moody’s",
+      "entity_id": "issuer:MCO",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "quote": "We have been building a new AI-powered application on Moody’s Intelligent Risk Platform™ (IRP) called ‘Risk Data Refinery,’",
+      "fields": {
+        "affected_products": [
+          "Risk Data Refinery"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "1c2d4f9210"
+      ],
+      "alias": "Lockheed Martin",
+      "entity_id": "issuer:LMT",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "480d791870"
+      ],
+      "alias": "Lockheed Martin",
+      "entity_id": "issuer:LMT",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "96c8af83be"
+      ],
+      "alias": "Lockheed Martin",
+      "entity_id": "issuer:LMT",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "c13811d467"
+      ],
+      "alias": "Lockheed Martin",
+      "entity_id": "issuer:LMT",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "3c9f9f1c53"
+      ],
+      "alias": "Lockheed Martin",
+      "entity_id": "issuer:LMT",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "fdf6f37dab"
+      ],
+      "alias": "SLB",
+      "entity_id": "issuer:SLB",
+      "event_type": "other",
+      "event_status": "confirmed",
+      "aliases": {
+        "Kuwait Oil Company": "external:kuwait_oil_company"
+      },
+      "quote": "Kuwait Oil Company awards SLB five-year contract for next stage of Mutriba field development"
+    },
+    {
+      "prefixes": [
+        "d36ec92a09"
+      ],
+      "alias": "SLB",
+      "entity_id": "issuer:SLB",
+      "event_type": "other",
+      "event_status": "confirmed",
+      "aliases": {
+        "Mubadala Energy": "external:mubadala_energy"
+      }
+    },
+    {
+      "prefixes": [
+        "11e1322261"
+      ],
+      "alias": "SLB",
+      "entity_id": "issuer:SLB",
+      "event_type": "other",
+      "event_status": "confirmed",
+      "aliases": {
+        "Kuwait Oil Company": "external:kuwait_oil_company"
+      }
+    },
+    {
+      "prefixes": [
+        "9629f49cff"
+      ],
+      "alias": "SLB",
+      "entity_id": "issuer:SLB",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "f820beefb9"
+      ],
+      "alias": "SLB",
+      "entity_id": "issuer:SLB",
+      "event_type": "other",
+      "event_status": "confirmed",
+      "aliases": {
+        "ADNOC": "external:adnoc"
+      }
+    },
+    {
+      "prefixes": [
+        "35e7bcd665"
+      ],
+      "alias": "SLB",
+      "entity_id": "issuer:SLB",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "b1065acd67"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "6a486856fb"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "20257a1c4e"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "fad2f4d8d2"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "89d956c9cd"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "5fa3ac49bc"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "ba8bd9d032"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "2b641558c2"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "def6e01d66"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "57d108da23"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "c9beb04df3"
+      ],
+      "alias": "IBM",
+      "entity_id": "issuer:IBM",
+      "event_type": "other",
+      "event_status": "confirmed"
+    },
+    {
+      "prefixes": [
+        "24137fafa6"
+      ],
+      "alias": "Emerson",
+      "entity_id": "issuer:EMR",
+      "event_type": "other",
+      "event_status": "confirmed",
+      "aliases": {
+        "Aramco": "external:aramco"
+      }
+    },
+    {
+      "prefixes": [
+        "af2c158b77"
+      ],
+      "alias": "IBM",
+      "entity_id": "issuer:IBM",
+      "event_type": "other",
+      "event_status": "confirmed",
+      "aliases": {
+        "NASA": "external:nasa"
+      }
+    },
+    {
+      "prefixes": [
+        "b234d9f640"
+      ],
+      "alias": "SLB",
+      "entity_id": "issuer:SLB",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "aliases": {
+        "NVIDIA": "issuer:NVDA"
+      }
+    },
+    {
+      "prefixes": [
+        "22cc4f94ef"
+      ],
+      "alias": "SLB",
+      "entity_id": "issuer:SLB",
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "aliases": {
+        "Azule Energy": "external:azule_energy"
+      }
+    },
+    {
+      "prefixes": [
+        "4172be6056"
+      ],
+      "alias": "Emerson",
+      "entity_id": "issuer:EMR",
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "aliases": {
+        "Oncor": "external:oncor"
+      }
+    },
+    {
+      "prefixes": [
+        "4797785929"
+      ],
+      "alias": "Emerson",
+      "entity_id": "issuer:EMR",
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "aliases": {
+        "Equinor": "external:equinor"
+      }
+    },
+    {
+      "prefixes": [
+        "8192a52765"
+      ],
+      "alias": "Emerson",
+      "entity_id": "issuer:EMR",
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "aliases": {
+        "Strategic Biofuels": "external:strategic_biofuels"
+      }
+    },
+    {
+      "prefixes": [
+        "9969e1b764"
+      ],
+      "alias": "Emerson",
+      "entity_id": "issuer:EMR",
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "aliases": {
+        "BP": "external:bp"
+      }
+    },
+    {
+      "prefixes": [
+        "30535f5491"
+      ],
+      "alias": "Caterpillar",
+      "entity_id": "issuer:CAT",
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "aliases": {
+        "FieldAI": "external:fieldai"
+      }
+    },
+    {
+      "prefixes": [
+        "07b38f2ea4"
+      ],
+      "alias": "Caterpillar",
+      "entity_id": "issuer:CAT",
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "aliases": {
+        "Luck Stone": "external:luck_stone"
+      }
+    },
+    {
+      "prefixes": [
+        "9772ac8530"
+      ],
+      "alias": "IBM",
+      "entity_id": "issuer:IBM",
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "aliases": {
+        "Lockheed Martin": "issuer:LMT"
+      }
+    },
+    {
+      "prefixes": [
+        "2b314b70d4"
+      ],
+      "alias": "IBM",
+      "entity_id": "issuer:IBM",
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "aliases": {
+        "SAP": "external:sap"
+      }
+    },
+    {
+      "prefixes": [
+        "3b990c8da9"
+      ],
+      "alias": "AT&T",
+      "entity_id": "issuer:T",
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "aliases": {
+        "Corning": "external:corning"
+      }
+    },
+    {
+      "prefixes": [
+        "d0f5f94569"
+      ],
+      "alias": "Apple",
+      "entity_id": "issuer:AAPL",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "quote": "Introducing Apple Home Collection, a new lineup of smart home accessories designed in collaboration with LG Electronics and Schneider Electric.",
+      "aliases": {
+        "LG Electronics": "external:lg_electronics",
+        "Schneider Electric": "external:schneider_electric"
+      }
+    },
+    {
+      "prefixes": [
+        "bd4cc708d9"
+      ],
+      "alias": "Qualcomm",
+      "entity_id": "issuer:QCOM",
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "aliases": {
+        "Hugging Face": "external:hugging_face"
+      }
+    },
+    {
+      "prefixes": [
+        "bcc34d4707"
+      ],
+      "alias": "Qualcomm",
+      "entity_id": "issuer:QCOM",
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "aliases": {
+        "BMW Group": "external:bmw_group"
+      }
+    },
+    {
+      "prefixes": [
+        "a192b37ef0"
+      ],
+      "alias": "Microsoft",
+      "entity_id": "issuer:MSFT",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "aliases": {
+        "AMD": "issuer:AMD"
+      }
+    },
+    {
+      "prefixes": [
+        "bfa1cca97e"
+      ],
+      "alias": "TI",
+      "entity_id": "issuer:TXN",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "aliases": {
+        "NVIDIA": "issuer:NVDA"
+      }
+    },
+    {
+      "prefixes": [
+        "855d2eef88"
+      ],
+      "alias": "Apple",
+      "entity_id": "issuer:AAPL",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "fields": {
+        "affected_products": [
+          "iPhone 17e"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "e97b95c916"
+      ],
+      "alias": "Apple",
+      "entity_id": "issuer:AAPL",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "fields": {
+        "affected_products": [
+          "iPad Air",
+          "M4"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "a553588f92"
+      ],
+      "alias": "Apple",
+      "entity_id": "issuer:AAPL",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "fields": {
+        "affected_products": [
+          "MacBook Pro",
+          "M5 Pro",
+          "M5 Max"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "2e2bb010d6"
+      ],
+      "alias": "Apple",
+      "entity_id": "issuer:AAPL",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "fields": {
+        "affected_products": [
+          "MacBook Air",
+          "M5"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "dd5d2c6c72"
+      ],
+      "alias": "Apple",
+      "entity_id": "issuer:AAPL",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "fields": {
+        "affected_products": [
+          "Apple Intelligence",
+          "Siri AI"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "b2bbed331a"
+      ],
+      "alias": "Apple",
+      "entity_id": "issuer:AAPL",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "fields": {
+        "affected_products": [
+          "HomePod mini"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "373921b96a"
+      ],
+      "alias": "Apple",
+      "entity_id": "issuer:AAPL",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "fields": {
+        "affected_products": [
+          "Apple TV 4K",
+          "Siri AI"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "e8f5bd2da6"
+      ],
+      "alias": "Apple",
+      "entity_id": "issuer:AAPL",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "fields": {
+        "affected_products": [
+          "Apple HomeView"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "c462584512"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "KEYTRUDA®",
+          "WELIREG®",
+          "LENVIMA®"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "062c1b09c0"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "KEYTRUDA®",
+          "WELIREG®"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "dfbb11c15f"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "Enlicitide Decanoate"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "a4ce28948e"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "Enlicitide Decanoate"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "38cb31a5d4"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "WINREVAIR™"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "f6f92ce453"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "Sacituzumab Tirumotecan"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "2c33c9df13"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "Tulisokibart"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "cd0d3acd51"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "Intismeran Autogene",
+          "KEYTRUDA®"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "875202c008"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "Remigromig"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "2d3ec82849"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "Tulisokibart"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "9ad1dd19ff"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "Remigromig"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "1ca93430a8"
+      ],
+      "alias": "IBM",
+      "entity_id": "issuer:IBM",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "fields": {
+        "affected_products": [
+          "FlashSystem"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "56cfd8a4a3"
+      ],
+      "alias": "Cisco",
+      "entity_id": "issuer:CSCO",
+      "event_type": "product_launch",
+      "event_status": "announced_plan",
+      "fields": {
+        "affected_products": [
+          "Silicon One G300"
+        ]
+      }
+    }
+  ],
+  "extra_facts": [
+    {
+      "prefix": "b234d9f640",
+      "task": "A",
+      "quote": "SLB (NYSE: SLB) today announced an expansion of its technology collaboration with NVIDIA",
+      "fields": {
+        "source_company": "SLB",
+        "related_entity": "NVIDIA",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "22cc4f94ef",
+      "task": "A",
+      "quote": "SLB (NYSE: SLB) today announced a three-year agreement with Azule Energy to continue and expand the use of its enterprise digital platform",
+      "fields": {
+        "source_company": "SLB",
+        "related_entity": "Azule Energy",
+        "relation_type": "supplier",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "fdf6f37dab",
+      "task": "A",
+      "quote": "Kuwait Oil Company awards SLB five-year contract for next stage of Mutriba field development",
+      "fields": {
+        "source_company": "SLB",
+        "related_entity": "Kuwait Oil Company",
+        "relation_type": "supplier",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "d36ec92a09",
+      "task": "A",
+      "quote": "SLB (NYSE: SLB) has been awarded multiple offshore drilling services contracts by Mubadala Energy",
+      "fields": {
+        "source_company": "SLB",
+        "related_entity": "Mubadala Energy",
+        "relation_type": "supplier",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "11e1322261",
+      "task": "A",
+      "quote": "SLB Awarded Seven-Year Contract Under Kuwait Oil Company's Ahmadi Innovation Valley Initiative",
+      "fields": {
+        "source_company": "SLB",
+        "related_entity": "Kuwait Oil Company",
+        "relation_type": "supplier",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "f820beefb9",
+      "task": "A",
+      "quote": "ADNOC Deploys SLB Technology Across its Rig Fleet Through AI-Enabled Operations Center",
+      "fields": {
+        "source_company": "SLB",
+        "related_entity": "ADNOC",
+        "relation_type": "supplier",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "24137fafa6",
+      "task": "A",
+      "quote": "Emerson has announced the successful deployment of an AI-driven optimization solution for Aramco",
+      "fields": {
+        "source_company": "Emerson",
+        "related_entity": "Aramco",
+        "relation_type": "supplier",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "4172be6056",
+      "task": "A",
+      "quote": "Emerson Selected by Oncor to Address Rapidly Growing Energy Needs in Texas",
+      "fields": {
+        "source_company": "Emerson",
+        "related_entity": "Oncor",
+        "relation_type": "supplier",
+        "certainty": "confirmed",
+        "effective_status": "planned"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "4797785929",
+      "task": "A",
+      "quote": "Emerson’s Advanced Measurement Instrumentation Selected by Equinor to Optimize Operations, Accelerate Development",
+      "fields": {
+        "source_company": "Emerson",
+        "related_entity": "Equinor",
+        "relation_type": "supplier",
+        "certainty": "confirmed",
+        "effective_status": "planned"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "8192a52765",
+      "task": "A",
+      "quote": "Emerson selected by Strategic Biofuels to automate one of the most advanced carbon capture projects in the United States",
+      "fields": {
+        "source_company": "Emerson",
+        "related_entity": "Strategic Biofuels",
+        "relation_type": "supplier",
+        "certainty": "confirmed",
+        "effective_status": "planned"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "9969e1b764",
+      "task": "A",
+      "quote": "BP has awarded global automation leader Emerson (NYSE: EMR) a multi-million-dollar contract to deliver automation technologies",
+      "fields": {
+        "source_company": "Emerson",
+        "related_entity": "BP",
+        "relation_type": "supplier",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "30535f5491",
+      "task": "A",
+      "quote": "Caterpillar Inc. (NYSE: CAT) is collaborating with FieldAI to advance physical AI, autonomy and robotics",
+      "fields": {
+        "source_company": "Caterpillar",
+        "related_entity": "FieldAI",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "07b38f2ea4",
+      "task": "A",
+      "quote": "Luck Stone and Caterpillar are expanding autonomous hauling to two additional quarries in Virginia",
+      "fields": {
+        "source_company": "Caterpillar",
+        "related_entity": "Luck Stone",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "dd1bd41bad",
+      "task": "A",
+      "quote": "CVS Health to Deliver Faster, More Personalized Call Center Care for Millions of Members with Salesforce's Agentforce Health",
+      "fields": {
+        "source_company": "CVS Health",
+        "related_entity": "Salesforce",
+        "relation_type": "customer",
+        "certainty": "confirmed",
+        "effective_status": "planned"
+      },
+      "note": "CVS Health is the intended user/customer of Salesforce software, not its supplier. Expanded collaboration exists, but this specific deployment is prospective."
+    },
+    {
+      "prefix": "af2c158b77",
+      "task": "A",
+      "quote": "IBM and NASA Release Open-Source AI Model to Support Lunar Exploration",
+      "fields": {
+        "source_company": "IBM",
+        "related_entity": "NASA",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "9772ac8530",
+      "task": "A",
+      "quote": "In an extension of ongoing collaboration, IBM and Lockheed Martin plan to initiate research projects with select Swiss academic institutions.",
+      "fields": {
+        "source_company": "IBM",
+        "related_entity": "Lockheed Martin",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "2b314b70d4",
+      "task": "A",
+      "quote": "IBM Teams Up with SAP to Help Businesses Modernize Operations and Advance AI-Readiness",
+      "fields": {
+        "source_company": "IBM",
+        "related_entity": "SAP",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "3b990c8da9",
+      "task": "A",
+      "quote": "AT&T and Corning entered into a multi-year agreement to supply the fiber and cable AT&T needs to bring fast, reliable internet",
+      "fields": {
+        "source_company": "AT&T",
+        "related_entity": "Corning",
+        "relation_type": "customer",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "d0f5f94569",
+      "task": "A",
+      "quote": "Introducing Apple Home Collection, a new lineup of smart home accessories designed in collaboration with LG Electronics and Schneider Electric.",
+      "fields": {
+        "source_company": "Apple",
+        "related_entity": "LG Electronics",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "d0f5f94569",
+      "task": "A",
+      "quote": "Introducing Apple Home Collection, a new lineup of smart home accessories designed in collaboration with LG Electronics and Schneider Electric.",
+      "fields": {
+        "source_company": "Apple",
+        "related_entity": "Schneider Electric",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "bd4cc708d9",
+      "task": "A",
+      "quote": "Qualcomm and Hugging Face Expand Relationship to Advance Open, Developer-Driven AI from Device to Cloud",
+      "fields": {
+        "source_company": "Qualcomm",
+        "related_entity": "Hugging Face",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "bcc34d4707",
+      "task": "A",
+      "quote": "Qualcomm Named BMW Group’s Lead Compute Silicon Provider for Digital Cockpit and Automated Driving Through the Next Decade",
+      "fields": {
+        "source_company": "Qualcomm",
+        "related_entity": "BMW Group",
+        "relation_type": "supplier",
+        "certainty": "confirmed",
+        "effective_status": "planned"
+      },
+      "note": "Source is a heading-only capture: supports prospective provider selection, not deliveries, value, contractual exclusivity or historical customer revenue."
+    },
+    {
+      "prefix": "a192b37ef0",
+      "task": "A",
+      "quote": "Microsoft continues to evolve Azure’s infrastructure, including expanding its AI fleet with AMD’s most advanced AI and high-performance computing (HPC) solutions.",
+      "fields": {
+        "source_company": "Microsoft",
+        "related_entity": "AMD",
+        "relation_type": "customer",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "bfa1cca97e",
+      "task": "A",
+      "quote": "TI and NVIDIA are collaborating to accelerate the path from simulation to the safe deployment of humanoid robots in the real world.",
+      "fields": {
+        "source_company": "TI",
+        "related_entity": "NVIDIA",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "existing"
+      },
+      "note": "Explicit source-backed commercial or technical relationship; delivery, dependency percentages and ownership not inferred."
+    },
+    {
+      "prefix": "dec3f25ece",
+      "task": "C",
+      "quote": "The Home Depot®, the world's largest home improvement retailer, today reported sales of $41.8 billion for the first quarter of fiscal 2026",
+      "fields": {
+        "company": "Home Depot",
+        "metric": "revenue",
+        "statement_type": "reported_actual",
+        "value": 41.8,
+        "currency": "$",
+        "unit_scale": "billion",
+        "fiscal_period_label": "first quarter of fiscal 2026"
+      },
+      "note": "Total corporate quarterly sales, not comparable-sales growth; fiscal end absent from short quote remains null."
+    },
+    {
+      "prefix": "323d53811e",
+      "task": "C",
+      "quote": "The Home Depot®, the world's largest home improvement retailer, today reported sales of $47.9 billion for the second quarter of fiscal 2026",
+      "fields": {
+        "company": "Home Depot",
+        "metric": "revenue",
+        "statement_type": "reported_actual",
+        "value": 47.9,
+        "currency": "$",
+        "unit_scale": "billion",
+        "fiscal_period_label": "second quarter of fiscal 2026"
+      },
+      "note": "Total corporate quarterly sales, not comparable-sales growth; fiscal end absent from short quote remains null."
+    },
+    {
+      "prefix": "81ed3d17a5",
+      "task": "C",
+      "quote": "Today Apple is proud to report our best March quarter ever, with revenue of $111.2 billion",
+      "fields": {
+        "company": "Apple",
+        "metric": "revenue",
+        "statement_type": "reported_actual",
+        "value": 111.2,
+        "currency": "$",
+        "unit_scale": "billion",
+        "fiscal_period_label": "March quarter"
+      },
+      "note": "Quarterly corporate revenue, not iPhone or Services segment revenue; fiscal year and fiscal end absent from quote stay null."
+    },
+    {
+      "prefix": "a4765d1bbf",
+      "task": "C",
+      "quote": "Diluted EPS attributable to Kimberly-Clark were $2.00; adjusted EPS attributable to Kimberly-Clark were $1.97, up 2.1 percent versus the prior year.",
+      "fields": {
+        "company": "Kimberly-Clark",
+        "metric": "EPS",
+        "statement_type": "reported_actual",
+        "value": 2,
+        "currency": "$"
+      },
+      "note": "Reported attributable diluted EPS, not adjusted 1.97, continuing-operations EPS 1.70 or prior-year 1.70; no absent period inferred."
+    }
+  ],
+  "publication_reviews": [],
+  "title_reviews": [],
+  "excluded_reviews": [
+    {
+      "prefix": "4103365d85",
+      "reason": "French translation of Apple Giannandrea retirement announcement; select original English release, no second event."
+    },
+    {
+      "prefix": "9eb2df2bde",
+      "reason": "CVS/FTC announcement mirror: original CVS source 5cf97fd21a requires actor attribution review before admission."
+    },
+    {
+      "prefix": "3b793788bc",
+      "reason": "Conditional animal-health approval: retain conditional status and precise subsidiary identity before promoting."
+    },
+    {
+      "prefix": "5ccb210263",
+      "reason": "Merck Animal Health is the explicit acquisition actor, not automatically substituted with parent Merck."
+    },
+    {
+      "prefix": "5cb5b8046a",
+      "reason": "Merck/Gilead June 8 alternate URL already covered by previously admitted original; no duplicate."
+    },
+    {
+      "prefix": "b17a09bff2",
+      "reason": "Same July 9 SLB OneSubsea/Eni release as a181b46b67; subsidiary actor and duplicate require separate treatment."
+    },
+    {
+      "prefix": "a181b46b67",
+      "reason": "Same July 9 OneSubsea release; held pending explicit subsidiary identity treatment, not attributed directly to SLB."
+    },
+    {
+      "prefix": "c32575c00c",
+      "reason": "IMDELLTRA/IMFINZI trial headline alone does not identify the legal actors; no regulatory approval inferred."
+    },
+    {
+      "prefix": "bc0f68d7ee",
+      "reason": "Inluriyo/Verzenio approval headline alone requires explicit Lilly identity in a short source passage."
+    },
+    {
+      "prefix": "bec33729b9",
+      "reason": "KFC brand headline not automatically mapped to YUM."
+    },
+    {
+      "prefix": "b4dba0d435",
+      "reason": "KFC brand headline not automatically mapped to YUM."
+    },
+    {
+      "prefix": "b8f944ac6e",
+      "reason": "KFC brand headline not automatically mapped to YUM."
+    },
+    {
+      "prefix": "2feb7538f1",
+      "reason": "KFC brand headline not automatically mapped to YUM."
+    },
+    {
+      "prefix": "5132eef70f",
+      "reason": "KFC brand headline not automatically mapped to YUM."
+    },
+    {
+      "prefix": "fe3ee5484d",
+      "reason": "KFC brand headline not automatically mapped to YUM."
+    },
+    {
+      "prefix": "729db17c15",
+      "reason": "Kotex brand headline not automatically mapped to Kimberly-Clark."
+    },
+    {
+      "prefix": "1ccef168ee",
+      "reason": "Pull-Ups brand headline not automatically mapped to Kimberly-Clark."
+    },
+    {
+      "prefix": "e901f6a3b8",
+      "reason": "Thinx brand headline not automatically mapped to Kimberly-Clark."
+    },
+    {
+      "prefix": "ada2aae926",
+      "reason": "Kleenex brand headline not automatically mapped to Kimberly-Clark."
+    },
+    {
+      "prefix": "b5743bd7bb",
+      "reason": "Generic Halloween research headline needs an explicit issuer and supported economic fact."
+    },
+    {
+      "prefix": "0fb83e905f",
+      "reason": "Dot's brand headline does not establish Hershey parent attribution."
+    },
+    {
+      "prefix": "5e8c400701",
+      "reason": "Reese's brand headline does not establish Hershey parent attribution."
+    },
+    {
+      "prefix": "7508400285",
+      "reason": "AWS is a separate operating actor; headline alone not substituted with Amazon."
+    },
+    {
+      "prefix": "7235b5b04e",
+      "reason": "AWS is a separate operating actor; headline alone not substituted with Amazon."
+    },
+    {
+      "prefix": "7a90acfc3e",
+      "reason": "Trainium product headline lacks a directly named legal actor."
+    },
+    {
+      "prefix": "4f4819495f",
+      "reason": "Honeywell June 29 spin-off completion release already admitted under its corporate canonical URL."
+    },
+    {
+      "prefix": "9c22b00538",
+      "reason": "SLB/PDVSA MoU held pending sanctions/legal-scope context; no authorization or realized operations inferred."
+    }
+  ],
+  "source_qualification_notes": [
+    {
+      "url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/angiographic-catheter-recall-boston-scientific-removes-imager-ii-angiographic-catheters",
+      "retained_article_day_role": "Inherited Class I update on 2026-09-25, not earliest alert on 2026-08-28",
+      "historical_content_backfill_permitted": false
+    },
+    {
+      "url": "https://www.nbcuniversal.com/article/nbcuniversals-peacock-be-first-streamer-integrate-dolbys-full-suite-premium-picture-and-sound",
+      "retained_article_day_role": "Previously held: metadata and visible heading disagree; not reintroduced",
+      "historical_content_backfill_permitted": false
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-arianespace-first-mission-satellites",
+      "retained_article_day_role": "Held: successful-launch headline reflects explicit 2026-02-12 update, not original 2026-02-10 publication",
+      "historical_content_backfill_permitted": false
+    },
+    {
+      "url": "https://blogs.cisco.com/news/cisco-announces-intent-to-acquire-widefield-security",
+      "retained_article_day_role": "Original acquisition-intent heading only; explicit 2026-07-31 completion update not attributed to 2026-06-18 announcement",
+      "historical_content_backfill_permitted": false
+    },
+    {
+      "url": "https://www.goldmansachs.com/pressroom/press-releases/2026/dinesh-keswani-joins-gs-as-co-head-of-core-engineering",
+      "retained_article_day_role": "Held: visible publication 2026-07-01 conflicts with body announcement dateline 2026-09-03",
+      "historical_content_backfill_permitted": false
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/pepsico-deepens-ai-capabilities-with-google-cloud-302750381.html",
+      "retained_article_day_role": "Original multi-year collaboration announcement; retain existing issuer:alphabet alias for Google Cloud without certifying historical subsidiary ownership.",
+      "historical_content_backfill_permitted": false
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/rtxs-raytheon-avio-sign-mou-to-establish-new-solid-rocket-motor-facility-in-the-us-302609316.html",
+      "retained_article_day_role": "Original non-binding facility MoU announcement; Raytheon operating actor distinct from parent RTX; no completed facility inferred.",
+      "historical_content_backfill_permitted": false
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/att-t-mobile-and-verizon-plan-to-launch-new-joint-venture-that-helps-end-dead-zones-302772269.html",
+      "retained_article_day_role": "Original agreement-in-principle announcement; venture remains planned, not backfilled from its later operational launch.",
+      "historical_content_backfill_permitted": false
+    },
+    {
+      "url": "https://www.slb.com/newsroom/updates/2025/2025-slb-rockwell-sensia-update",
+      "retained_article_day_role": "Original plan for Sensia JV dissolution. The companies explicitly intend to continue partnering; no blanket SLB/Rockwell termination edge.",
+      "historical_content_backfill_permitted": false
+    },
+    {
+      "url": "https://www.slb.com/newsroom/updates/2026/2026-0401-sensia-update",
+      "retained_article_day_role": "Separate confirmed completion of JV dissolution, not acquisition of Rockwell or termination of all business collaboration.",
+      "historical_content_backfill_permitted": false
+    },
+    {
+      "url": "https://www.apple.com/newsroom/2026/06/due-to-dma-siri-ai-delayed-in-eu-for-ios-27-and-ipados-27/",
+      "retained_article_day_role": "Publisher statement about planned EU availability delay. Causal attribution to DMA is Apple's statement, not an independently established legal conclusion.",
+      "historical_content_backfill_permitted": false
+    },
+    {
+      "url": "https://www.qualcomm.com/news/releases/2026/07/qualcomm-named-bmw-group-s-lead-compute-silicon-provider-for-dig",
+      "retained_article_day_role": "Heading-only archive; prospective supplier selection only. No inference about signed-contract terms, value, deliveries or exclusivity.",
+      "historical_content_backfill_permitted": false
+    }
+  ]
+}

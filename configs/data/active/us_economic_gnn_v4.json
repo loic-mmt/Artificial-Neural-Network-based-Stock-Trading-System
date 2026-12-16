@@ -1,0 +1,856 @@
+{
+  "schema_version": 4,
+  "review_method": "Third independent review: nine remaining named-network gaps and earlier pilot evidence; delta over immutable economic GNN v5",
+  "sources": {
+    "abt_insulet25": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1145197/000114519725000037/podd2025-06x30ex991.htm",
+      "published_date": "2025-08-07",
+      "locator": "Recent Strategic Highlights; release dateline",
+      "summary": "Insulet Q2 release confirms Omnipod5 integration with Abbott Libre2 Plus in Australia; not merely planned compatibility."
+    },
+    "abt_insulet26": {
+      "url": "https://investor.insulet.com/news/news-details/2026/Insulet-Accelerates-Global-Growth-with-Launch-of-Omnipod-5-and-Omnipod-Discover-in-Spain-Expanding-Access-to-Tubeless-Diabetes-Technology/default.aspx",
+      "published_date": "2026-07-06",
+      "locator": "Official body and date heading",
+      "summary": "Spain commercial launch confirms Omnipod5 compatibility with Abbott and Dexcom. No exclusivity or procurement amount stated."
+    },
+    "apd_nasa_fill25": {
+      "url": "https://investors.airproducts.com/news-releases/news-release-details/air-products-successfully-completes-first-liquid-hydrogen-fill",
+      "published_date": "2025-08-21",
+      "locator": "Official investor release title and timestamp; linked company body returned HTTP403",
+      "summary": "Official dated issuer release confirms completed initial NASA Kennedy hydrogen-sphere fill. Only title/date were accessible; no trailer quantities inferred."
+    },
+    "apd_nasa_award25": {
+      "url": "https://www.nasa.gov/news-release/nasa-awards-liquid-hydrogen-supply-contracts/",
+      "published_date": "2025-11-21",
+      "locator": "Contract release C25-024; APD-specific paragraph",
+      "summary": "NASA awards APD hydrogen supply starting December1 2025: two-year base plus three optional years; published APD ceiling approximately $144.4m and 36.5m pounds. Combined $147.2m includes Plug Power."
+    },
+    "cof_10k25": {
+      "url": "https://investor.capitalone.com/static-files/0f92d64a-245b-4497-bc95-5433235d84cc",
+      "published_date": "2026-02-19",
+      "locator": "Risk Factors: dependence on third-party infrastructure",
+      "summary": "Capital One's core technology is substantially migrated to external cloud, principally AWS, excluding ongoing Discover integration. No exclusive/cloud-spend percentage claimed.",
+      "date_evidence_url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000024/0000927628-26-000024-index.htm"
+    },
+    "cof_amazon_rewards26": {
+      "url": "https://www.capitalone.com/learn-grow/money-management/use-capital-one-rewards-at-amazon/",
+      "published_date": "2026-02-12",
+      "locator": "Official body and date heading",
+      "summary": "Eligible Capital One/Discover rewards can pay for Amazon purchases through Shop with Points. This is redemption integration, not an Amazon-branded card issued by Capital One."
+    },
+    "gis_cpw_legal25": {
+      "url": "https://www.nestle-cereals.com/global/cookies-policy",
+      "published_date": "2025-08-12",
+      "locator": "CPW Cookie Notice, last updated August12 2025 and entity definition",
+      "summary": "CPW legal notice explicitly identifies CPW SA as Nestle/General Mills JV; the disclosed last-update date is used only as non-PIT publication proxy."
+    },
+    "gis_cpw_coo26": {
+      "url": "https://www.generalmills.com/news-and-stories/press-releases/general-mills-names-dana-mcnabb-chief-operating-officer",
+      "published_date": "2026-05-06",
+      "locator": "Official body and date heading",
+      "summary": "Dated General Mills release confirms CPW remains its Nestle JV and board membership. COO effective June1 is not the publication date."
+    },
+    "gis_jvs26": {
+      "url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026046466/R15.htm",
+      "published_date": "2026-07-01",
+      "locator": "FY2026 10-K Note5 XBRL statement",
+      "summary": "Note5 separately discloses 50% interests in CPW and HDJ. JV sales FY2026: CPW $1678.5m, HDJ $341.7m, on 100% basis; results cover twelve months to March31, not May31.",
+      "date_evidence_url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026046466/0001628280-26-046466-index.html"
+    },
+    "isrg_fosun25": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526725000192/isrg-20250630.htm",
+      "published_date": "2025-07-23",
+      "locator": "Note2 Consolidation and Joint Ventures",
+      "summary": "Intuitive consolidates majority-owned Shanghai and Hong Kong JVs with Fosun Pharma. Controlling interest is confirmed, but no exact equity percentage appears in this passage.",
+      "date_evidence_url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526725000192/0001035267-25-000192-index.htm"
+    },
+    "nke_skims25": {
+      "url": "https://about.nike.com/en/newsroom/releases/nikeskims-first-collection-official-film-images",
+      "published_date": "2025-09-22",
+      "locator": "Official body and date heading",
+      "summary": "Nike and SKIMS co-create a product brand and first apparel collection, with launch scheduled September26. Product collaboration is not merely athlete sponsorship, nor proof of a 50/50 legal JV."
+    },
+    "nke_skims26": {
+      "url": "https://about.nike.com/en-GB/newsroom/releases/nikeskims-debuts-first-head-to-toe-system-of-dress-with-the-spring-26-collection",
+      "published_date": "2026-01-27",
+      "locator": "Official body and date heading",
+      "summary": "Spring26 co-branded footwear/apparel/accessories collection confirms continuing NikeSKIMS product collaboration. Market expansion and commercial scale remain forward-looking."
+    },
+    "psa_shurgard25": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1393311/000139331125000120/psa-20250630.htm",
+      "published_date": "2025-07-30",
+      "locator": "Note4 Investment in Unconsolidated Real Estate Entity",
+      "summary": "Public Storage holds approximately35% common equity in Shurgard and receives trademark-license fees. Ownership share is not rental revenue share.",
+      "date_evidence_url": "https://www.sec.gov/Archives/edgar/data/1393311/000139331125000120/0001393311-25-000120-index.htm"
+    },
+    "psa_well26": {
+      "url": "https://investors.publicstorage.com/news-events/press-releases/news-details/2026/Public-Storage-and-Welltower-Announce-Strategic-Data-Science-Partnership-to-Advance-Application-of-AI-in-Real-Estate-Investing/default.aspx",
+      "published_date": "2026-03-01",
+      "locator": "Official body and date heading",
+      "summary": "PSA/Welltower form data-science collaboration; model licensing and reciprocal capability deployment are prospective. No proof of completed rollout or realized returns."
+    },
+    "spg_netflix25": {
+      "url": "https://about.netflix.com/en/news/how-netflix-house-philadelphia-is-opening-the-doors-to-new-opportunities",
+      "published_date": "2025-11-13",
+      "locator": "Official body and date heading",
+      "summary": "Netflix confirms Philadelphia Netflix House now open at King of Prussia, a Simon mall. Proves operating host relationship, not disclosed rent or lease-specific terms."
+    },
+    "spg_holidays25": {
+      "url": "https://investors.simon.com/news-releases/news-release-details/holidays-start-themalltm",
+      "published_date": "2025-11-24",
+      "locator": "Official body and date heading",
+      "summary": "Simon independently confirms Netflix House opened at its King of Prussia mall. Same relationship receives supporting evidence, not a second economic adjacency."
+    },
+    "unh_frye25": {
+      "url": "https://www.fryemedctr.com/news/2025/06/02/frye-regional-medical-center-and-unitedhealthcare-reach-new-agreement",
+      "published_date": "2025-06-02",
+      "locator": "Official body and date heading",
+      "summary": "Frye confirms four-year UnitedHealthcare in-network agreement covering named plan types. Exact contractual start day not independently stated."
+    },
+    "unh_rutherford25": {
+      "url": "https://www.myrutherfordregional.com/news/2025/06/02/rutherford-regional-health-system-and-unitedhealthcare-reach-new-agreement",
+      "published_date": "2025-06-02",
+      "locator": "Official body and date heading",
+      "summary": "Rutherford confirms four-year UnitedHealthcare provider-network agreement. No ownership, exclusivity, patient-volume or reimbursement amount disclosed."
+    },
+    "unh_cigna26": {
+      "url": "https://newsroom.cigna.com/cigna-healthcare-international-health-global-health-benefits-announces-exclusive-agreement-with-unitedhealthcare-global",
+      "published_date": "2026-09-29",
+      "locator": "Official body and date heading",
+      "summary": "UHC Global agreement exclusively endorses Cigna GHB as preferred international insurer following IPMI withdrawal decision in specified regions. Client transfer is not automatic or already complete."
+    },
+    "duk_gev25": {
+      "url": "https://news.duke-energy.com/releases/duke-energy-and-ge-vernova-announce-significant-arangement-for-gas-turbines-and-associated-equipment",
+      "published_date": "2025-04-24",
+      "locator": "Official body and date heading",
+      "summary": "Duke/GE Vernova procurement arrangement advances projects for up to11 gas turbines. Framework exists; installation/delivery not proved. GEV is distinct from GE Aerospace."
+    },
+    "eqix_nv25": {
+      "url": "https://newsroom.equinix.com/2025-04-30-Equinix-Reports-First-Quarter-2025-Results",
+      "published_date": "2025-04-30",
+      "locator": "Official body and date heading",
+      "summary": "Q1 release confirms ongoing NVIDIA partnership. DGX GB300/B300 service rollout in45 markets is planned, not verified deployment."
+    },
+    "mchp_arrow25": {
+      "url": "https://ir.microchip.com/sec-filings/all-sec-filings/content/0000827054-25-000077/0000827054-25-000077.pdf",
+      "published_date": "2025-05-23",
+      "locator": "Distribution section, FY2025 10-K",
+      "summary": "FY2025 distributor Arrow represented10% of net sales (12% FY2024); all distributors45%. No other distributor/direct customer exceeded10%. These are Microchip sales shares, not Arrow purchasing share.",
+      "date_evidence_url": "https://www.sec.gov/Archives/edgar/data/827054/0000827054-25-000077-index.htm"
+    },
+    "noc_tacamo25": {
+      "url": "https://www.navy.mil/Press-Office/News-Stories/Article/4022876/navy-awards-35b-contract-to-northrop-grumman-to-develop-successor-to-e-6b-mercu/",
+      "published_date": "2025-01-07",
+      "locator": "Official body and date heading",
+      "summary": "Navy names NOC E130J prime and Collins Aerospace/Lockheed Martin directed subcontractors. Disclosed award around$3.5bn is not realized revenue or subcontractor allocation."
+    },
+    "ph_10k25": {
+      "url": "https://investors.parker.com/sec-filings/all-sec-filings/content/0000076334-25-000035/ph-20250630.htm",
+      "published_date": "2025-08-22",
+      "locator": "Competition; Energy Matters; non-US business risk",
+      "summary": "FY2025: named aerospace competitors; electricity primary energy input; about36% sales attributed to foreign selling locations, not customer residence.",
+      "date_evidence_url": "https://www.sec.gov/Archives/edgar/data/76334/0000076334-25-000035-index.html"
+    },
+    "cme_google25": {
+      "url": "https://www.cmegroup.com/media-room/press-releases/2025/3/25/cme_group_will_introducetokenizationtechnologytoenhancecapitalma.html",
+      "published_date": "2025-03-25",
+      "locator": "Official body and date heading",
+      "summary": "CME/Google confirm active Universal Ledger integration/testing partnership. Commercial payments/tokenization service rollout remains prospective."
+    },
+    "mco_msft25": {
+      "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/financial-services/2025/06/16/4-ways-microsoft-copilot-empowers-financial-services-employees/",
+      "published_date": "2025-06-16",
+      "locator": "Official body and date heading",
+      "summary": "Microsoft describes Moody's strategic co-creation partnership in research/risk assessment. Efficiency percentages for other companies are not attributed to Moody's."
+    },
+    "mmm_auto25": {
+      "url": "https://news.3m.com/3M-is-innovating-to-deliver-end-to-end-automotive-solutions",
+      "published_date": "2025-05-17",
+      "locator": "Official body and date heading",
+      "summary": "Dated 3M body describes Finesse-it robotic paint-repair offering. This source establishes product capability, not a named customer's contract."
+    },
+    "mmm_fanuc26": {
+      "url": "https://www.fanucamerica.com/case-studies/first-ever-robotic-paint-repair-solution-on-a-moving-automotive-line",
+      "published_date": "2026-05-15",
+      "locator": "Publication and Last Updated headings; engineering roles",
+      "summary": "Current case identifies 3M, FANUC, Inovision and GM paint-repair collaboration. Original publication January15 2025; current body updated May15 2026, used conservatively.",
+      "original_published_date": "2025-01-15",
+      "publication_policy": "Use latest disclosed content update; do not assume current passages existed in original version"
+    },
+    "gild_kymera25": {
+      "url": "https://investors.gilead.com/news/news-details/2025/Gilead-Sciences-Announces-Second-Quarter-2025-Financial-Results/default.aspx",
+      "published_date": "2025-08-07",
+      "locator": "Oncology / option-license agreement and acquired IPR&D discussion",
+      "summary": "Quarterly results confirm signed Kymera option/license agreement for CDK2 degraders. $61m total acquired IPR&D primarily relates to Kymera, not an exact Kymera upfront payment."
+    }
+  },
+  "claims": [
+    {
+      "doc": "abt_insulet25",
+      "subject": "ABT",
+      "predicate": "partner",
+      "object": "insulet",
+      "scope": "Commercially integrated Omnipod5/Libre2 Plus in Australia",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "abt_insulet26",
+      "subject": "ABT",
+      "predicate": "partner",
+      "object": "insulet",
+      "scope": "Spain commercial-launch sensor integration",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "apd_nasa_fill25",
+      "subject": "APD",
+      "predicate": "supplier",
+      "object": "government:nasa",
+      "scope": "Confirmed first hydrogen fill; continuity of deliveries not certified",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "apd_nasa_award25",
+      "subject": "APD",
+      "predicate": "supplier",
+      "object": "government:nasa",
+      "scope": "NASA hydrogen award; base only, optional extensions not assumed",
+      "edge_family": "supply",
+      "economic_from": "2025-12-01",
+      "economic_to": "2027-12-01",
+      "quantities": [
+        [
+          "published_contract_value_ceiling",
+          "approx",
+          144400000,
+          "USD",
+          "APD award maximum including conditional options, not realized sales"
+        ],
+        [
+          "published_hydrogen_quantity_ceiling",
+          "approx",
+          36500000,
+          "pounds",
+          "APD maximum supply quantity, not deliveries to date"
+        ],
+        [
+          "base_term",
+          "eq",
+          2,
+          "years",
+          "Firm base period from December1 2025"
+        ],
+        [
+          "optional_extension_count",
+          "eq",
+          3,
+          "count",
+          "Unexercised one-year options, not guaranteed extension"
+        ]
+      ]
+    },
+    {
+      "doc": "cof_10k25",
+      "subject": "AMZN",
+      "predicate": "supplier",
+      "object": "COF",
+      "scope": "AWS infrastructure dependency; Discover integration exception",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "cof_amazon_rewards26",
+      "subject": "COF",
+      "predicate": "partner",
+      "object": "AMZN",
+      "scope": "Shop with Points rewards redemption, not co-branded card issuance",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "gis_cpw_legal25",
+      "subject": "GIS",
+      "predicate": "joint_venture",
+      "object": "nestle",
+      "scope": "CPW named joint venture; legal notice supplies no equity percentage",
+      "edge_family": "ownership"
+    },
+    {
+      "doc": "gis_cpw_coo26",
+      "subject": "GIS",
+      "predicate": "joint_venture",
+      "object": "nestle",
+      "scope": "CPW current JV confirmation, not inferred from executive title alone",
+      "edge_family": "ownership"
+    },
+    {
+      "doc": "gis_jvs26",
+      "subject": "GIS",
+      "predicate": "owns",
+      "object": "cereal_partners_worldwide",
+      "scope": "Specific JV equity at May31 2026; not aggregated JV earnings",
+      "edge_family": "ownership",
+      "period": "GIS FY2026 equity snapshot",
+      "observed": "2026-05-31",
+      "quantities": [
+        [
+          "ownership_share",
+          "eq",
+          0.5,
+          "fraction",
+          "Specific JV equity held by GIS at FY2026 filing"
+        ]
+      ]
+    },
+    {
+      "doc": "gis_jvs26",
+      "subject": "GIS",
+      "predicate": "owns",
+      "object": "haagen_dazs_japan",
+      "scope": "Specific JV equity at May31 2026; not aggregated JV earnings",
+      "edge_family": "ownership",
+      "period": "GIS FY2026 equity snapshot",
+      "observed": "2026-05-31",
+      "quantities": [
+        [
+          "ownership_share",
+          "eq",
+          0.5,
+          "fraction",
+          "Specific JV equity held by GIS at FY2026 filing"
+        ]
+      ]
+    },
+    {
+      "doc": "isrg_fosun25",
+      "subject": "ISRG",
+      "predicate": "joint_venture",
+      "object": "fosun_pharma",
+      "scope": "Consolidated surgical-device JVs with Fosun Pharma",
+      "edge_family": "ownership"
+    },
+    {
+      "doc": "isrg_fosun25",
+      "subject": "ISRG",
+      "predicate": "owns",
+      "object": "intuitive_fosun_shanghai",
+      "scope": "Majority-owned consolidated JV; exact equity unknown",
+      "edge_family": "ownership",
+      "period": "2025Q2",
+      "observed": "2025-06-30",
+      "quantities": [
+        [
+          "ownership_description",
+          "qualitative",
+          "majority-owned; controlling financial interest",
+          "text",
+          "Specific consolidated Intuitive-Fosun JV"
+        ]
+      ]
+    },
+    {
+      "doc": "isrg_fosun25",
+      "subject": "ISRG",
+      "predicate": "owns",
+      "object": "intuitive_fosun_hong_kong",
+      "scope": "Majority-owned consolidated JV; exact equity unknown",
+      "edge_family": "ownership",
+      "period": "2025Q2",
+      "observed": "2025-06-30",
+      "quantities": [
+        [
+          "ownership_description",
+          "qualitative",
+          "majority-owned; controlling financial interest",
+          "text",
+          "Specific consolidated Intuitive-Fosun JV"
+        ]
+      ]
+    },
+    {
+      "doc": "nke_skims25",
+      "subject": "NKE",
+      "predicate": "partner",
+      "object": "skims",
+      "scope": "Co-developed NikeSKIMS collection; scheduled launch not treated as realized sales",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "nke_skims26",
+      "subject": "NKE",
+      "predicate": "partner",
+      "object": "skims",
+      "scope": "Continued NikeSKIMS product collaboration; no ownership split asserted",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "psa_shurgard25",
+      "subject": "PSA",
+      "predicate": "owns",
+      "object": "shurgard",
+      "scope": "Equity interest in separately listed European storage operator",
+      "edge_family": "ownership",
+      "period": "2025Q2",
+      "observed": "2025-06-30",
+      "quantities": [
+        [
+          "ownership_share",
+          "approx",
+          0.35,
+          "fraction",
+          "Shurgard common equity"
+        ]
+      ]
+    },
+    {
+      "doc": "psa_shurgard25",
+      "subject": "PSA",
+      "predicate": "license",
+      "object": "shurgard",
+      "scope": "Shurgard trademark license; fee not equity percentage",
+      "edge_family": "commercial",
+      "period": "2025H1",
+      "observed": "2025-06-30",
+      "quantities": [
+        [
+          "trademark_license_fees",
+          "eq",
+          2400000,
+          "USD",
+          "Six months received before intra-entity profit elimination"
+        ]
+      ]
+    },
+    {
+      "doc": "psa_well26",
+      "subject": "PSA",
+      "predicate": "partner",
+      "object": "WELL",
+      "scope": "Data-science collaboration; projected implementation/results not certified",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "spg_netflix25",
+      "subject": "SPG",
+      "predicate": "partner",
+      "object": "NFLX",
+      "scope": "Operating Netflix House hosted at King of Prussia; lease terms unknown",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "spg_holidays25",
+      "subject": "SPG",
+      "predicate": "partner",
+      "object": "NFLX",
+      "scope": "King of Prussia Netflix House opening confirmed by property host",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "unh_frye25",
+      "subject": "UNH",
+      "predicate": "partner",
+      "object": "frye_regional_medical_center",
+      "scope": "Four-year in-network provider agreement; plan-specific",
+      "edge_family": "commercial",
+      "quantities": [
+        [
+          "contract_term",
+          "eq",
+          4,
+          "years",
+          "Provider agreement; exact effective day unspecified"
+        ]
+      ]
+    },
+    {
+      "doc": "unh_rutherford25",
+      "subject": "UNH",
+      "predicate": "partner",
+      "object": "rutherford_regional_health_system",
+      "scope": "Four-year in-network provider agreement; no ownership claim",
+      "edge_family": "commercial",
+      "quantities": [
+        [
+          "contract_term",
+          "eq",
+          4,
+          "years",
+          "Provider agreement; exact effective day unspecified"
+        ]
+      ]
+    },
+    {
+      "doc": "unh_cigna26",
+      "subject": "UNH",
+      "predicate": "partner",
+      "object": "CI",
+      "scope": "International-insurer referral agreement; not wholesale transfer of insured clients",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "duk_gev25",
+      "subject": "DUK",
+      "predicate": "partner",
+      "object": "ge_vernova",
+      "scope": "Turbine procurement framework; future units not delivered inventory",
+      "edge_family": "commercial",
+      "quantities": [
+        [
+          "planned_turbine_limit",
+          "lte",
+          11,
+          "count",
+          "Potential turbines under arrangement, not installed fleet"
+        ]
+      ]
+    },
+    {
+      "doc": "eqix_nv25",
+      "subject": "EQIX",
+      "predicate": "partner",
+      "object": "NVDA",
+      "scope": "Existing AI infrastructure collaboration; planned service footprint excluded",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "mchp_arrow25",
+      "subject": "arrow_electronics",
+      "predicate": "distribution",
+      "object": "MCHP",
+      "scope": "Distributor channel for Microchip products",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "mchp_arrow25",
+      "subject": "MCHP",
+      "predicate": "concentration",
+      "object": "arrow_electronics",
+      "scope": "Arrow-specific Microchip FY2025 sales share",
+      "edge_family": "commercial",
+      "period": "FY2025",
+      "observed": "2025-03-31",
+      "quantities": [
+        [
+          "customer_revenue_share",
+          "eq",
+          0.1,
+          "fraction",
+          "Microchip FY2025 net sales"
+        ]
+      ]
+    },
+    {
+      "doc": "mchp_arrow25",
+      "subject": "MCHP",
+      "predicate": "concentration",
+      "object": "group:microchip_all_distributors_fy2025",
+      "scope": "All-distributor channel total, not Arrow-specific",
+      "edge_family": "exposure",
+      "period": "FY2025",
+      "observed": "2025-03-31",
+      "topology": false,
+      "quantities": [
+        [
+          "channel_revenue_share",
+          "eq",
+          0.45,
+          "fraction",
+          "Microchip FY2025 net sales through all distributors"
+        ]
+      ]
+    },
+    {
+      "doc": "noc_tacamo25",
+      "subject": "NOC",
+      "predicate": "supplier",
+      "object": "government:us_navy",
+      "scope": "TACAMO mission-system integration prime contract",
+      "edge_family": "supply",
+      "quantities": [
+        [
+          "awarded_contract_value",
+          "approx",
+          3500000000,
+          "USD",
+          "Prime development award, not recognized revenue"
+        ]
+      ]
+    },
+    {
+      "doc": "noc_tacamo25",
+      "subject": "RTX",
+      "predicate": "supplier",
+      "object": "NOC",
+      "scope": "Directed subcontractor for TACAMO integration and airworthiness",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "noc_tacamo25",
+      "subject": "LMT",
+      "predicate": "supplier",
+      "object": "NOC",
+      "scope": "Directed subcontractor for TACAMO integration and airworthiness",
+      "edge_family": "supply"
+    },
+    {
+      "doc": "ph_10k25",
+      "subject": "PH",
+      "predicate": "competitor",
+      "object": "crane_co",
+      "scope": "Aerospace competitor, not supplier/customer",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "ph_10k25",
+      "subject": "PH",
+      "predicate": "competitor",
+      "object": "ETN",
+      "scope": "Aerospace competitor, not supplier/customer",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "ph_10k25",
+      "subject": "PH",
+      "predicate": "competitor",
+      "object": "HON",
+      "scope": "Aerospace competitor, not supplier/customer",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "ph_10k25",
+      "subject": "PH",
+      "predicate": "competitor",
+      "object": "moog",
+      "scope": "Aerospace competitor, not supplier/customer",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "ph_10k25",
+      "subject": "PH",
+      "predicate": "competitor",
+      "object": "RTX",
+      "scope": "Aerospace competitor, not supplier/customer",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "ph_10k25",
+      "subject": "PH",
+      "predicate": "competitor",
+      "object": "safran",
+      "scope": "Aerospace competitor, not supplier/customer",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "ph_10k25",
+      "subject": "PH",
+      "predicate": "competitor",
+      "object": "senior",
+      "scope": "Aerospace competitor, not supplier/customer",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "ph_10k25",
+      "subject": "PH",
+      "predicate": "competitor",
+      "object": "triumph_group",
+      "scope": "Aerospace competitor, not supplier/customer",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "ph_10k25",
+      "subject": "PH",
+      "predicate": "competitor",
+      "object": "woodward",
+      "scope": "Aerospace competitor, not supplier/customer",
+      "edge_family": "commercial"
+    },
+    {
+      "doc": "ph_10k25",
+      "subject": "PH",
+      "predicate": "input_dependency",
+      "object": "material:electricity",
+      "scope": "Primary energy input for both operating segments",
+      "edge_family": "exposure",
+      "topology": false
+    },
+    {
+      "doc": "ph_10k25",
+      "subject": "PH",
+      "predicate": "geographic_exposure",
+      "object": "context:ph_non_us_selling_locations",
+      "scope": "Foreign selling-location sales, not end-customer geography",
+      "edge_family": "exposure",
+      "period": "FY2025",
+      "observed": "2025-06-30",
+      "topology": false,
+      "quantities": [
+        [
+          "foreign_selling_location_revenue_share",
+          "approx",
+          0.36,
+          "fraction",
+          "PH FY2025 net sales by selling-location attribution"
+        ]
+      ]
+    },
+    {
+      "doc": "cme_google25",
+      "subject": "CME",
+      "predicate": "partner",
+      "object": "alphabet",
+      "scope": "GCUL integration/testing completed; commercial rollout not assumed",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "mco_msft25",
+      "subject": "MCO",
+      "predicate": "partner",
+      "object": "MSFT",
+      "scope": "Research/risk AI co-creation; no external efficiency figures assigned",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "mmm_auto25",
+      "subject": "MMM",
+      "predicate": "product_exposure",
+      "object": "product:3m_finesse_it_robotic_paint_repair",
+      "scope": "Automotive robotic paint-repair product offering",
+      "edge_family": "exposure",
+      "topology": false
+    },
+    {
+      "doc": "mmm_fanuc26",
+      "subject": "MMM",
+      "predicate": "partner",
+      "object": "fanuc",
+      "scope": "Robotic paint-repair engineering collaboration; current-version evidence",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "mmm_fanuc26",
+      "subject": "MMM",
+      "predicate": "partner",
+      "object": "inovision",
+      "scope": "Robotic paint-repair engineering collaboration; current-version evidence",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "mmm_fanuc26",
+      "subject": "MMM",
+      "predicate": "partner",
+      "object": "general_motors",
+      "scope": "Robotic paint-repair engineering collaboration; current-version evidence",
+      "edge_family": "technology"
+    },
+    {
+      "doc": "gild_kymera25",
+      "subject": "GILD",
+      "predicate": "partner",
+      "object": "kymera_therapeutics",
+      "scope": "Signed oncology option/license research collaboration; no exact upfront inferred",
+      "edge_family": "research"
+    },
+    {
+      "doc": "gis_jvs26",
+      "subject": "cereal_partners_worldwide",
+      "predicate": "product_exposure",
+      "object": "context:cereal_partners_worldwide_FY2026_results",
+      "scope": "Investee 100%-basis net sales, twelve months ended March31 2026",
+      "edge_family": "exposure",
+      "period": "Twelve months ended 2026-03-31",
+      "observed": "2026-03-31",
+      "topology": false,
+      "quantities": [
+        [
+          "investee_revenue",
+          "eq",
+          1678500000,
+          "USD",
+          "Specific JV 100%-basis sales, twelve months to March31 2026"
+        ]
+      ]
+    },
+    {
+      "doc": "gis_jvs26",
+      "subject": "haagen_dazs_japan",
+      "predicate": "product_exposure",
+      "object": "context:haagen_dazs_japan_FY2026_results",
+      "scope": "Investee 100%-basis net sales, twelve months ended March31 2026",
+      "edge_family": "exposure",
+      "period": "Twelve months ended 2026-03-31",
+      "observed": "2026-03-31",
+      "topology": false,
+      "quantities": [
+        [
+          "investee_revenue",
+          "eq",
+          341700000,
+          "USD",
+          "Specific JV 100%-basis sales, twelve months to March31 2026"
+        ]
+      ]
+    }
+  ],
+  "aliases": {
+    "WELL": "welltower",
+    "META": "meta_platforms",
+    "TSLA": "tesla"
+  },
+  "notes": [
+    "Publication replay remains exploratory non-PIT. Source first receipts and all inherited v5 records are preserved.",
+    "Use original named entities and typed relations. Technical integration, competition, equity ownership and customer contracts are not interchangeable.",
+    "Conservative publication for the current FANUC case is its last update May15 2026, not original January15 2025.",
+    "No financial amount is silently converted to an adjacency weight."
+  ],
+  "withheld_candidates": [
+    {
+      "ticker": "ISRG",
+      "field": "exact JV equity percentage",
+      "reason": "Majority-owned/controlling interest does not specify an exact fraction; no invented 51% or 60%."
+    },
+    {
+      "ticker": "NKE",
+      "field": "SKIMS equity percentage / legal JV",
+      "reason": "Co-branded product development does not establish ownership or legal JV structure."
+    },
+    {
+      "ticker": "SPG",
+      "field": "Netflix rent / lease revenue share",
+      "reason": "Operating location proves hosting relationship, not contractual price or tenant concentration."
+    },
+    {
+      "ticker": "APD",
+      "field": "APD award = 147.2m USD",
+      "reason": "147.2m is combined vendor awards; APD-specific approximate ceiling is144.4m, not sales or guaranteed spend."
+    },
+    {
+      "ticker": "COF",
+      "field": "Capital One issues Amazon-branded Visa",
+      "reason": "Shop with Points redemption is not retail co-brand issuance."
+    },
+    {
+      "ticker": "DUK",
+      "field": "11 turbines installed / GE counterparty",
+      "reason": "At-most planned units; equipment counterparty is independent GE Vernova, not GE Aerospace."
+    },
+    {
+      "ticker": "MMM",
+      "field": "Backdate current FANUC case to January2025",
+      "reason": "Current body explicitly updated May2026. Detailed counterparties not replayed from original date."
+    },
+    {
+      "ticker": "GILD",
+      "field": "61m USD Kymera upfront",
+      "reason": "Quarterly total acquired IPR&D only primarily relates to Kymera; not exact counterparty payment."
+    },
+    {
+      "ticker": "GILD",
+      "field": "July17 transcript automatically public July17",
+      "reason": "Event date is not proof of release date of the currently hosted transcript; no replay from that PDF."
+    },
+    {
+      "ticker": "PH",
+      "field": "Boeing/Airbus supplier relationship from annual report",
+      "reason": "Annual report names rivals, not those customers. Only actual disclosed roles admitted."
+    }
+  ]
+}

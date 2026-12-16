@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "review_method": "assistant_primary_source_read",
+  "review_date": "2026-10-15",
+  "coverage": "bounded curated seed, NOT an exhaustive supply-chain database",
+  "identity_scope": "current security proxies; duplicate share classes are not independent economic contracts",
+  "sources": [
+    {
+      "id": "silfex-company",
+      "url": "https://www.silfex.com/company/",
+      "published_date": null,
+      "excerpts": ["A wholly owned subsidiary of Lam Research", "technically challenging materials such as silicon and silicon carbide"],
+      "facts": [
+        {"source": "LRCX", "target": "external:silfex", "target_label": "Silfex", "target_type": "company", "relation": "owns", "excerpt": 0, "weight": 1.0, "weight_basis": "ownership_fraction"},
+        {"source": "external:silfex", "target": "material:silicon", "target_label": "Silicon", "target_type": "commodity", "relation": "manufactures_material", "excerpt": 1},
+        {"source": "external:silfex", "target": "material:silicon_carbide", "target_label": "Silicon carbide", "target_type": "commodity", "relation": "processes_material", "excerpt": 1}
+      ]
+    },
+    {
+      "id": "kla-2026-annual",
+      "url": "https://ir.kla.com/sec-filings/annual-reports/content/0001193125-26-397978/0001193125-26-397978.pdf",
+      "published_date": null,
+      "locator": "Semiconductor Process Control; manufacturing/quality-control product descriptions",
+      "excerpts": ["chemical/materials quality control", "including silicon", "silicon carbide", "gallium nitride"],
+      "facts": [
+        {"source": "KLAC", "target": "industry:semiconductor_materials", "target_label": "Semiconductor materials", "target_type": "industry", "relation": "serves_industry", "excerpt": 0},
+        {"source": "KLAC", "target": "material:silicon", "target_label": "Silicon", "target_type": "commodity", "relation": "inspects_material", "excerpt": 1, "scope": "inspection equipment capability, NOT commodity production"},
+        {"source": "KLAC", "target": "material:silicon_carbide", "target_label": "Silicon carbide", "target_type": "commodity", "relation": "inspects_material", "excerpt": 2},
+        {"source": "KLAC", "target": "material:gallium_nitride", "target_label": "Gallium nitride", "target_type": "commodity", "relation": "inspects_material", "excerpt": 3}
+      ]
+    },
+    {
+      "id": "amat-2025-annual",
+      "url": "https://ir.appliedmaterials.com/static-files/115198bd-424c-4a9e-9e40-6f4ce2497e81",
+      "published_date": null,
+      "locator": "Item 1 Business; composite annual report, exact file publication unknown",
+      "excerpts": ["critical wafer fabrication tools our customers need to manufacture semiconductors"],
+      "facts": [
+        {"source": "AMAT", "target": "industry:semiconductor_manufacturing", "target_label": "Semiconductor manufacturing", "target_type": "industry", "relation": "serves_industry", "excerpt": 0}
+      ]
+    },
+    {
+      "id": "linde-samsung-20250429",
+      "url": "https://www.linde.com/news-and-media/2025/linde-to-expand-supply-of-industrial-gases-to-samsung-in-south-korea",
+      "published_date": "2025-04-29",
+      "excerpts": ["Linde is the main supplier of industrial gases to Samsung's complex at Pyeongtaek", "nitrogen, oxygen and argon", "hydrogen"],
+      "facts": [
+        {"source": "LIN", "target": "external:samsung_electronics", "target_label": "Samsung Electronics", "target_type": "company", "relation": "supplier", "excerpt": 0, "scope": "Pyeongtaek semiconductor complex, not all Samsung procurement"},
+        {"source": "LIN", "target": "industry:semiconductor_manufacturing", "target_label": "Semiconductor manufacturing", "target_type": "industry", "relation": "serves_industry", "excerpt": 0},
+        {"source": "LIN", "target": "material:nitrogen", "target_label": "Nitrogen", "target_type": "commodity", "relation": "supplies_material", "excerpt": 1, "state": "announced", "scope": "new ASU supply expected mid-2026; delivery not independently confirmed"},
+        {"source": "LIN", "target": "material:oxygen", "target_label": "Oxygen", "target_type": "commodity", "relation": "supplies_material", "excerpt": 1, "state": "announced"},
+        {"source": "LIN", "target": "material:argon", "target_label": "Argon", "target_type": "commodity", "relation": "supplies_material", "excerpt": 1, "state": "announced"},
+        {"source": "LIN", "target": "material:hydrogen", "target_label": "Hydrogen", "target_type": "commodity", "relation": "supplies_material", "excerpt": 2, "scope": "existing on-site hydrogen production facilities"}
+      ]
+    },
+    {
+      "id": "amat-epic-20261012",
+      "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-unveils-5-billion-epic-center-silicon-valley/",
+      "published_date": "2026-10-12",
+      "excerpts": ["Founding partners TSMC, Intel, SK hynix, Micron and Samsung Electronics", "innovation partners Broadcom, Advantest, SCREEN, KIOXIA, and Besi"],
+      "facts": [
+        {"source": "AMAT", "target": "external:tsmc", "target_label": "TSMC", "target_type": "company", "relation": "partner", "excerpt": 0, "scope": "EPIC founding partner"},
+        {"source": "AMAT", "target": "INTC", "relation": "partner", "excerpt": 0, "scope": "EPIC founding partner"},
+        {"source": "AMAT", "target": "external:sk_hynix", "target_label": "SK hynix", "target_type": "company", "relation": "partner", "excerpt": 0},
+        {"source": "AMAT", "target": "MU", "relation": "partner", "excerpt": 0},
+        {"source": "AMAT", "target": "external:samsung_electronics", "target_label": "Samsung Electronics", "target_type": "company", "relation": "partner", "excerpt": 0},
+        {"source": "AMAT", "target": "external:broadcom", "target_label": "Broadcom", "target_type": "company", "relation": "partner", "excerpt": 1},
+        {"source": "AMAT", "target": "external:advantest", "target_label": "Advantest", "target_type": "company", "relation": "partner", "excerpt": 1},
+        {"source": "AMAT", "target": "external:screen", "target_label": "SCREEN", "target_type": "company", "relation": "partner", "excerpt": 1},
+        {"source": "AMAT", "target": "external:kioxia", "target_label": "KIOXIA", "target_type": "company", "relation": "partner", "excerpt": 1},
+        {"source": "AMAT", "target": "external:besi", "target_label": "Besi", "target_type": "company", "relation": "partner", "excerpt": 1}
+      ]
+    },
+    {
+      "id": "microsoft-nvidia-20240318",
+      "url": "https://news.microsoft.com/source/2024/03/18/microsoft-and-nvidia-announce-major-integrations-to-accelerate-generative-ai-for-enterprises-everywhere-2/",
+      "published_date": "2024-03-18",
+      "excerpts": ["Microsoft Corp. and NVIDIA expanded their longstanding collaboration"],
+      "facts": [{"source": "MSFT", "target": "NVDA", "relation": "partner", "excerpt": 0}]
+    },
+    {
+      "id": "oracle-amd-20251014",
+      "url": "https://www.oracle.com/news/announcement/ai-world-oracle-and-amd-expand-partnership-to-help-customers-achieve-next-generation-ai-scale-2025-10-14/",
+      "published_date": "2025-10-14",
+      "excerpts": ["Oracle and AMD (NASDAQ: AMD) today announced a major expansion of their long-standing, multi-generation collaboration"],
+      "facts": [{"source": "ORCL", "target": "AMD", "relation": "partner", "excerpt": 0, "scope": "existing collaboration; future MI450 deployments are NOT marked delivered"}]
+    },
+    {
+      "id": "salesforce-google-20250224",
+      "url": "https://investor.salesforce.com/news/news-details/2025/Salesforce-and-Google-Bring-Gemini-to-Agentforce-Enable-More-Customer-Choice-in-Major-Partnership-Expansion/default.aspx",
+      "published_date": "2025-02-24",
+      "excerpts": ["Salesforce and Google today announced a major expansion of their strategic partnership"],
+      "facts": [
+        {"source": "CRM", "target": "GOOG", "relation": "partner", "excerpt": 0, "scope": "Google corporate exposure through class C security proxy"},
+        {"source": "CRM", "target": "GOOGL", "relation": "partner", "excerpt": 0, "scope": "same corporate fact through class A proxy; NOT a second contract"}
+      ]
+    },
+    {
+      "id": "adobe-microsoft-20250404",
+      "url": "https://business.adobe.com/blog/adobe-microsoft-partnership-at-adobe-summit-2025",
+      "published_date": "2025-04-04",
+      "excerpts": ["At Adobe Summit 2025, Adobe and Microsoft came together to showcase their technology partnership"],
+      "facts": [{"source": "ADBE", "target": "MSFT", "relation": "partner", "excerpt": 0}]
+    },
+    {
+      "id": "bms-pfizer-20250717",
+      "url": "https://news.bms.com/news/details/2025/Bristol-Myers-Squibb-and-Pfizer-Announce-Direct-to-Patient-Eliquis-apixaban-Option/default.aspx",
+      "published_date": "2025-07-17",
+      "excerpts": ["The Bristol Myers Squibb-Pfizer Alliance"],
+      "facts": [{"source": "BMY", "target": "PFE", "relation": "partner", "excerpt": 0, "scope": "Eliquis alliance, not all corporate activities"}]
+    },
+    {
+      "id": "equinix-microsoft-current",
+      "url": "https://www.equinix.com/partners/microsoft-azure",
+      "published_date": null,
+      "excerpts": ["Microsoft and Equinix bridge the gap"],
+      "facts": [{"source": "EQIX", "target": "MSFT", "relation": "partner", "excerpt": 0, "scope": "Azure connectivity/ExpressRoute"}]
+    },
+    {
+      "id": "ge-boeing-20250512",
+      "url": "https://www.geaerospace.com/news/articles/steeled-action-ultra-hardy-ge9x-has-begun-rolling-production-line",
+      "published_date": "2025-05-12",
+      "excerpts": ["And we’ll be aligning production with Boeing’s production of the 777X."],
+      "facts": [{"source": "GE", "target": "BA", "relation": "supplier", "excerpt": 0, "scope": "GE9X engine delivery to Boeing; no revenue weight inferred"}]
+    }
+  ],
+  "omissions": [
+    {"subject": "Other 143-universe issuer relationships", "reason": "not yet researched; missing evidence does NOT mean no economic relationship"},
+    {"subject": "KLA-Lam customer/supplier/competitor link", "reason": "not established by inspected primary evidence; no link inferred from common industry"},
+    {"subject": "Air Products semiconductor-gas claims on aerproducts.com", "reason": "look-alike/mirror domain rejected; not accepted as official airproducts.com evidence"},
+    {"subject": "Walmart-Microsoft 2018 five-year contract", "reason": "expired stated term; no automatic assertion of current contractual validity"},
+    {"subject": "Revenue/supply fractions", "reason": "unknown unless explicitly documented; no invented normalization or equal split"}
+  ]
+}

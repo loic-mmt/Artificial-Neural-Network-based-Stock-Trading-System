@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "parent_snapshot": "data/derived/pfe-news/20251014-20261014-research-v1/snapshots/0baa74c8a830cbe2",
+  "previous_registry": "data/derived/pfe-news/20251014-20261014-research-v1/registry",
+  "previous_raw": "data/external/pfe-news/research-20251014-20261014-v1",
+  "database": "data/derived/pfe-news/20251014-20261014-research-v1",
+  "root": "data/derived/pfe-news/20251014-20261014-research-v2",
+  "raw": "data/external/pfe-news/research-20251014-20261014-v2",
+  "limits": {
+    "max_sources": 5500,
+    "max_response_bytes": 2097152,
+    "max_total_reserved_bytes": 10737418240,
+    "timeout_seconds": 12,
+    "min_interval_seconds": 0.5,
+    "host_failure_limit": 2,
+    "checkpoint_new_captures": 220
+  },
+  "policy": "All previously unselected fetchable HTML URLs, coverage-balanced without returns. Preserve previous refusals and host circuit breakers. No redirects, retries, authentication bypass, LSE calls, or automatic promotion of AI claims. Checkpoints never modify prior snapshots."
+}

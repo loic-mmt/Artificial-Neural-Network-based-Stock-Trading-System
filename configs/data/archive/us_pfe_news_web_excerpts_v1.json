@@ -1,0 +1,14 @@
+{
+  "schema_version":1,
+  "capture_kind":"assistant_web_retrieved_source_headline_excerpt_NOT_full_article",
+  "historical_pit_certified":false,
+  "publication_date_proof_url":"https://www.fda.gov/medical-devices/medical-device-safety/medical-device-recalls-and-early-alerts",
+  "date_proof_scope":"FDA index states its Date column is the date FDA posts the notice. Not the manufacturer's letter, event initiation, or current article revision time.",
+  "direct_http_status":"Index GET returned 302; no automatic redirect/cookie/proxy/host workaround. These are excerpts inspected through the normal web research tool, not claimed raw HTML captures.",
+  "articles":[
+    {"source_id":"web_fda_mdt_harmony26","url":"https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/pulmonary-valve-catheter-delivery-system-recall-medtronic-removes-harmony-delivery-catheter-system","published_date":"2026-07-13","title":"Pulmonary Valve Catheter Delivery System Recall: Medtronic Removes Harmony Delivery Catheter System (DCS)","entities":{"Medtronic":"issuer:MDT"}},
+    {"source_id":"web_fda_bsx_infinion26","url":"https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spinal-cord-stimulator-recall-boston-scientific-removes-infinion-cx-lead","published_date":"2026-09-03","title":"Spinal Cord Stimulator Recall: Boston Scientific Removes Infinion CX Lead","entities":{"Boston Scientific":"issuer:BSX"}},
+    {"source_id":"web_fda_bsx_imager26","url":"https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/angiographic-catheter-recall-boston-scientific-removes-imager-ii-angiographic-catheters","published_date":"2026-09-25","title":"Angiographic Catheter Recall: Boston Scientific Removes Imager II Angiographic Catheters","entities":{"Boston Scientific":"issuer:BSX"}},
+    {"source_id":"web_fda_abt_libre26","url":"https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/glucose-monitor-sensor-recall-abbott-diabetes-care-removes-certain-freestyle-libre-3-and-freestyle","published_date":"2026-02-04","title":"Glucose Monitor Sensor Recall: Abbott Diabetes Care Removes Certain FreeStyle Libre 3 and FreeStyle Libre 3 Plus Sensors","entities":{"Abbott":"issuer:ABT"}}
+  ]
+}

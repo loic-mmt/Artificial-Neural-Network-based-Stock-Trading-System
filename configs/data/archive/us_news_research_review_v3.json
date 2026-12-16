@@ -1,0 +1,13 @@
+{
+  "schema_version": 3,
+  "parent_snapshot": "data/derived/pfe-news/20251014-20261014-research-v1/snapshots/e85b9a7ba01972df",
+  "database": "data/derived/pfe-news/20251014-20261014-research-v1",
+  "root": "data/derived/pfe-news/20251014-20261014-research-v3",
+  "registry": "data/derived/pfe-news/20251014-20261014-research-v2/registry",
+  "captures": [
+    "data/external/pfe-news/research-20251014-20261014-v1",
+    "data/external/pfe-news/research-20251014-20261014-v2"
+  ],
+  "policy": "Inspect all captured sources, then explicitly review bounded batches. No new requests needed for archived HTML; no AI-claim promotion, no historical backdating, no replacement of existing facts.",
+  "max_selected_documents": 300
+}

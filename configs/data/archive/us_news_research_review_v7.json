@@ -1,0 +1,15 @@
+{
+  "schema_version": 7,
+  "parent_snapshot": "data/derived/pfe-news/20251014-20261014-research-v1/snapshots/6c089169a35ca9d6",
+  "database": "data/derived/pfe-news/20251014-20261014-research-v1",
+  "root": "data/derived/pfe-news/20251014-20261014-research-v7",
+  "registry": "data/derived/pfe-news/20251014-20261014-research-v2/registry",
+  "inventory_from": "data/derived/pfe-news/20251014-20261014-research-v3/inventory",
+  "orchestrator_sha256": "2b1d3bc1425c9027d836c9dcd4e89cc6ba9df50d9f4428129d4d10007df36ce4",
+  "captures": [
+    "data/external/pfe-news/research-20251014-20261014-v1",
+    "data/external/pfe-news/research-20251014-20261014-v2"
+  ],
+  "policy": "Larger explicit archived-source review. Dates, aliases, literal short evidence and same-issuer/same-day duplicates are checked before publication. Routine dividends, debt issuance, buyback authorizations and marketing are not revenue or evidence of predictive value. Announced leadership changes, intended transactions, product announcements and commitments remain plans where realization is not proved. Subsidiaries are not collapsed to parent tickers from AI routing. No inferred fiscal ends, causal effects, compatibility-to-customer edges, historical backdating or automatic candidate promotion.",
+  "max_selected_documents": 300
+}

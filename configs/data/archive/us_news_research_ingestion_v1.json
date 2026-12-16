@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "input": "artifacts/research/news-research/f42d201c4a0c",
+  "base": "data/derived/pfe-news/20251014-20261014-reviewed-v2",
+  "registry": "data/derived/pfe-news/20251014-20261014-research-v1/registry",
+  "raw": "data/external/pfe-news/research-20251014-20261014-v1",
+  "selection": "Two dated, non-rumor source documents per issuer, balanced without performance selection. Other candidates remain pending; no complete-news-coverage claim.",
+  "documents_per_issuer": 2,
+  "limits": {
+    "max_sources": 320,
+    "max_response_bytes": 2097152,
+    "max_total_reserved_bytes": 805306368,
+    "timeout_seconds": 15,
+    "min_interval_seconds": 0.5,
+    "host_failure_limit": 2
+  },
+  "priority_urls": [
+    "https://blogs.microsoft.com/blog/2025/11/18/microsoft-nvidia-and-anthropic-announce-strategic-partnerships/",
+    "https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-inc-reports-results-first-quarter-fiscal-2026",
+    "https://news.duke-energy.com/releases/duke-energy-proposes-new-investments-in-north-carolina-to-boost-reliability-and-support-economic-growth-across-the-state",
+    "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
+    "https://blogs.nvidia.com/blog/tsmc-blackwell-manufacturing/",
+    "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/angiographic-catheter-recall-boston-scientific-removes-imager-ii-angiographic-catheters",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
+  ]
+}

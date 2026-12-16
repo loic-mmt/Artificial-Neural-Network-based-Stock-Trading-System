@@ -1,0 +1,26 @@
+{
+  "schema_version":1,
+  "start":"2025-10-14",
+  "end_exclusive":"2026-10-14",
+  "selection":"All qualifying dated HTML news references from frozen economic evidence plus explicit primary-source additions. Curated, incomplete, not a representative all-news feed.",
+  "limits":{"max_sources":160,"max_response_bytes":2097152,"max_total_response_bytes":134217728,"timeout_seconds":25,"min_interval_seconds":1},
+  "additions":[
+    {"source_id":"news_apple_q425","url":"https://www.apple.com/newsroom/2025/10/apple-reports-fourth-quarter-results/","published_date":"2025-10-30","entities":["issuer:AAPL"]},
+    {"source_id":"news_apple_q326","url":"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/","published_date":"2026-07-30","entities":["issuer:AAPL"]},
+    {"source_id":"news_msft_q126","url":"https://www.microsoft.com/en-us/Investor/earnings/FY-2026-Q1/press-release-webcast","published_date":"2025-10-29","entities":["issuer:MSFT"]},
+    {"source_id":"news_jpm_q425","url":"https://jpmorganchaseco.gcs-web.com/news-releases/news-release-details/jpmorganchase-reports-fourth-quarter-and-full-year-2025","published_date":"2026-01-13","entities":["issuer:JPM"]},
+    {"source_id":"news_jnj_q425","url":"https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-q4-and-full-year-2025-results","published_date":"2026-01-21","entities":["issuer:JNJ"]},
+    {"source_id":"news_wmt_q326","url":"https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-25-000177/earningsreleasefy26q3.htm","published_date":"2025-11-20","entities":["issuer:WMT"]},
+    {"source_id":"news_xom_q425","url":"https://investor.exxonmobil.com/sec-filings/all-sec-filings/content/0000034088-26-000033/livef8k4q25991.htm","published_date":"2026-01-30","entities":["issuer:XOM"]},
+    {"source_id":"news_ftc_amazon_ads26","url":"https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-states-sue-amazon-over-secret-ad-surcharge-scheme","published_date":"2026-08-31","entities":["issuer:AMZN"]},
+    {"source_id":"news_ftc_amazon_refunds26","url":"https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-announces-additional-payments-consumers-stemming-ftcs-amazon-prime-settlement","published_date":null,"entities":["issuer:AMZN"]},
+    {"source_id":"news_fomc251029","url":"https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm","published_date":"2025-10-29","entities":["factor:us_monetary_policy"]},
+    {"source_id":"news_fomc251210","url":"https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm","published_date":"2025-12-10","entities":["factor:us_monetary_policy"]},
+    {"source_id":"news_fomc260128","url":"https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm","published_date":"2026-01-28","entities":["factor:us_monetary_policy"]},
+    {"source_id":"news_fomc260318","url":"https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm","published_date":"2026-03-18","entities":["factor:us_monetary_policy"]},
+    {"source_id":"news_fomc260429","url":"https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm","published_date":"2026-04-29","entities":["factor:us_monetary_policy"]},
+    {"source_id":"news_fomc260617","url":"https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm","published_date":"2026-06-17","entities":["factor:us_monetary_policy"]},
+    {"source_id":"news_fomc260729","url":"https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm","published_date":"2026-07-29","entities":["factor:us_monetary_policy"]},
+    {"source_id":"news_fomc260916","url":"https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm","published_date":"2026-09-16","entities":["factor:us_monetary_policy"]}
+  ]
+}

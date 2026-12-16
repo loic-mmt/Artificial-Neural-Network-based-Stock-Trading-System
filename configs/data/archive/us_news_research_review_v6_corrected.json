@@ -1,0 +1,15 @@
+{
+  "schema_version": 6,
+  "parent_snapshot": "data/derived/pfe-news/20251014-20261014-research-v1/snapshots/1d4f0f95144f8f37",
+  "database": "data/derived/pfe-news/20251014-20261014-research-v1",
+  "root": "data/derived/pfe-news/20251014-20261014-research-v6-corrected",
+  "registry": "data/derived/pfe-news/20251014-20261014-research-v2/registry",
+  "inventory_from": "data/derived/pfe-news/20251014-20261014-research-v3/inventory",
+  "orchestrator_sha256": "2b1d3bc1425c9027d836c9dcd4e89cc6ba9df50d9f4428129d4d10007df36ce4",
+  "captures": [
+    "data/external/pfe-news/research-20251014-20261014-v1",
+    "data/external/pfe-news/research-20251014-20261014-v2"
+  ],
+  "policy": "Source-reviewed earnings and guidance with conservative short evidence, plus selected business announcements. No inferred fiscal ends, midpoint estimates, GAAP/adjusted conflation, predicted returns, parent-company shortcuts, duplicate release mirrors or historical backdating. Reuse sealed inventory and preserve previous facts. No new requests or model inference. Corrected immutable batch: remove an already-admitted alternative URL; the initial v6 snapshot is retained but withdrawn.",
+  "max_selected_documents": 100
+}

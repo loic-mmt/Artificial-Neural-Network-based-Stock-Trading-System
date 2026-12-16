@@ -1,0 +1,23 @@
+"""Resume the fixed, bounded news-ingestion batch; never expand it implicitly."""
+import argparse
+import json
+from us_pfe_completion_common import ROOT, initialize
+import register_us_news_research as registration
+import prepare_us_news_research as preparation
+import build_us_news_research_database as publication
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--stage", choices=("all", "register", "collect", "prepare", "publish"), default="all")
+    parser.add_argument("--resume", action="store_true")
+    args = parser.parse_args(argv); args.check = False
+    initialize(ROOT / ".cache/PFE")
+    for name, action in [("register", registration.register), ("collect", registration.collect),
+                         ("prepare", preparation.execute), ("publish", publication.execute)]:
+        if args.stage in ("all", name):
+            result = action(args)
+            print(json.dumps(dict(stage=name, **{k: v for k, v in result.items() if k != "records"}), indent=2))
+
+
+if __name__ == "__main__": main()

@@ -15,6 +15,7 @@ from .news_sentiment import (
     build_news_decision_points,
     load_news_sentiment_export,
 )
+from .pfe_news_reader import READER_VERSION as NEWS_DATABASE_READER_VERSION, load_news_database
 from .scaling import SequenceStandardizer, Standardizer, standardize_features
 from .splits import chronological_train_val_split, chronological_train_val_test_split
 from .windows import (
@@ -34,6 +35,7 @@ __all__ = [
     "GraphSnapshot",
     "MultimodalBatch",
     "MultimodalDataset",
+    "NEWS_DATABASE_READER_VERSION",
     "build_multimodal_dataset",
     "build_news_decision_points",
     "build_context_dataset",
@@ -48,6 +50,7 @@ __all__ = [
     "clean_ohlc_parquet",
     "read_parquet_dataset",
     "load_news_sentiment_export",
+    "load_news_database",
     "standardize_features",
     "validate_calendar_partitions",
 ]

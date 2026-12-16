@@ -1,0 +1,42 @@
+{
+  "schema_version": 2,
+  "start": "2025-10-14T00:00:00Z",
+  "end": "2026-10-14T00:00:00Z",
+  "fred_series": {
+    "DEXUSEU": {"kind": "fx", "quote": "USD per EUR"},
+    "DEXJPUS": {"kind": "fx", "quote": "JPY per USD"},
+    "DEXTAUS": {"kind": "fx", "quote": "TWD per USD"},
+    "DCOILWTICO": {"kind": "commodity", "quote": "USD per barrel WTI spot"},
+    "DHHNGSP": {"kind": "commodity", "quote": "USD per MMBtu Henry Hub spot"}
+  },
+  "cot": {
+    "report": "legacy_futures", "market_code": "13874A",
+    "entity_id": "factor:cot_es_noncommercial", "start": "2025-01-01", "end": "2026-10-13",
+    "columns": {"noncommercial_long": "noncomm_positions_long_all",
+      "noncommercial_short": "noncomm_positions_short_all", "open_interest": "open_interest_all"}
+  },
+  "tsmc_years": [2024, 2025, 2026],
+  "ucdp": [
+    {"version":"25.01.25.12","url":"https://ucdp.uu.se/downloads/candidateged/GEDEvent_v25_01_25_12.csv","coverage_end":"2025-12-31"},
+    {"version":"26.0.1","url":"https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_1.csv","coverage_end":"2026-01-31"},
+    {"version":"26.0.2","url":"https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_2.csv","coverage_end":"2026-02-28"},
+    {"version":"26.0.3","url":"https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_3.csv","coverage_end":"2026-03-31"},
+    {"version":"26.0.4","url":"https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_4.csv","coverage_end":"2026-04-30"},
+    {"version":"26.0.5","url":"https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_5.csv","coverage_end":"2026-05-31"},
+    {"version":"26.0.6","url":"https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_6.csv","coverage_end":"2026-06-30"},
+    {"version":"26.0.7","url":"https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_7.csv","coverage_end":"2026-07-31"},
+    {"version":"26.0.8","url":"https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_8.csv","coverage_end":"2026-08-31"}
+  ],
+  "political_sources": {
+    "house_government":"https://history.house.gov/Institution/Presidents-Coinciding/Party-Government/",
+    "house_parties":"https://history.house.gov/Institution/Party-Divisions/Party-Divisions/",
+    "senate_leaders":"https://www.senate.gov/about/parties-leadership/majority-minority-leaders.htm"
+  },
+  "limits": {
+    "http_timeout_seconds":30, "min_interval_seconds":0.5,
+    "max_ucdp_response_bytes":134217728, "max_ucdp_uncompressed_rows":250000,
+    "max_raw_file_bytes":268435456,
+    "fred_max_requests_per_series":20, "fred_max_bytes_per_series":4194304
+  },
+  "policy":"Preserve real receipts; historical replay explicitly discloses source timing. No guessed publication timestamps or exposure weights. Public Candidate releases only through August 2026; no invented September/October coverage. Invalid death bounds are unknown, not reordered."
+}

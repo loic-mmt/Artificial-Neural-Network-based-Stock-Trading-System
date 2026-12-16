@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "warmup_start": "2025-10-07T00:00:00Z",
+  "start": "2025-10-14T00:00:00Z",
+  "end": "2026-10-14T00:00:00Z",
+  "page_limit": 5000,
+  "window_days": 365,
+  "calls_per_minute": 90,
+  "max_requests": 15000,
+  "max_response_bytes": 8388608,
+  "max_total_response_bytes": 6442450944,
+  "quota_reserve_bytes": 536870912,
+  "minimum_free_disk_bytes": 17179869184,
+  "segments": 5,
+  "bins": 10,
+  "internal_scales": [1, 5, 10],
+  "backend": "cpp",
+  "hourly_rtol": 0.000001,
+  "hourly_atol": 0.00000001,
+  "policy": "REST minute reads, no exports, one process. Missing minutes not filled. Intrabar features masked when source hourly OHLCV does not match frozen native H1. Session metrics use exactly the last minute of each hour. Structural-close availability is unqualified historical PIT."
+}

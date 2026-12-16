@@ -1,0 +1,15 @@
+{
+  "schema_version": 8,
+  "parent_snapshot": "data/derived/pfe-news/20251014-20261014-research-v1/snapshots/f2c8738e4da94b08",
+  "database": "data/derived/pfe-news/20251014-20261014-research-v1",
+  "root": "data/derived/pfe-news/20251014-20261014-research-v8-qualified",
+  "registry": "data/derived/pfe-news/20251014-20261014-research-v2/registry",
+  "inventory_from": "data/derived/pfe-news/20251014-20261014-research-v3/inventory",
+  "orchestrator_sha256": "2b1d3bc1425c9027d836c9dcd4e89cc6ba9df50d9f4428129d4d10007df36ce4",
+  "captures": [
+    "data/external/pfe-news/research-20251014-20261014-v1",
+    "data/external/pfe-news/research-20251014-20261014-v2"
+  ],
+  "policy": "Explicit review of archived original-source announcements, dates and same-issuer/same-day duplicates. Short literal evidence only. Contracts awarded are distinguished from performed deliveries, intended acquisitions from closings, clinical study endpoints from regulatory approvals, preliminary injunctions from final judgments, and manufacturing plans from existing capacity. No product-compatibility-to-customer inference, no retrospective entity substitution, revenue conversion of issuance/dividends, fabricated fiscal dates, historical backdating or automatic AI candidate promotion.",
+  "max_selected_documents": 300
+}

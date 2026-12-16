@@ -1,0 +1,757 @@
+{
+  "schema_version": 6,
+  "reviewer": "assistant-original-archive-review-20261017-v6-corrected; NOT independent human validation",
+  "review_notes": "Assistant review of source headings and explicitly selected body passages. Financial extractions retain stated values, units and original fiscal labels; dates absent from the short exact evidence remain null. Management guidance is not actual earnings or analyst consensus; ranges retain both endpoints and no midpoint. EPS is not FFO or net income. A terminated collaboration does not become a new partnership because the headline says agreement. Source copies and conflicting dates are held. No AI candidate is automatically promoted and historical availability is not certified. Corrected selection excludes the already-admitted June 8 Merck/Gilead release found during the same-issuer/same-publication-day audit.",
+  "document_reviews": [
+    {
+      "prefixes": [
+        "4176a35625",
+        "305d6cbb2d"
+      ],
+      "alias": "Prologis",
+      "entity_id": "issuer:PLD",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "d90e334ae4"
+      ],
+      "alias": "AT&T",
+      "entity_id": "issuer:T",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "d6abdf08b3",
+        "dd925f7fe5"
+      ],
+      "alias": "SLB",
+      "entity_id": "issuer:SLB",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "e3fb6f76c1",
+        "39d80de653"
+      ],
+      "alias": "Realty Income",
+      "entity_id": "issuer:O",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "7224a585f5",
+        "c605199089",
+        "fa9685f3e1",
+        "26b2b84ea0"
+      ],
+      "alias": "Steel Dynamics",
+      "entity_id": "issuer:STLD",
+      "event_type": "guidance_revision",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "efd667d9bc",
+        "76da8bc736"
+      ],
+      "alias": "Air Products",
+      "entity_id": "issuer:APD",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "96f73ff08f",
+        "0087b0908d"
+      ],
+      "alias": "Lowe's",
+      "entity_id": "issuer:LOW",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "d7bb27c1da",
+        "f43ef82964"
+      ],
+      "alias": "Marriott International",
+      "entity_id": "issuer:MAR",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "a8f05c6346"
+      ],
+      "alias": "Ross Stores",
+      "entity_id": "issuer:ROST",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "1509211907"
+      ],
+      "alias": "UnitedHealth Group",
+      "entity_id": "issuer:UNH",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "e129e02a21",
+        "86e5ac4c76"
+      ],
+      "alias": "RTX",
+      "entity_id": "issuer:RTX",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "1642425d8d",
+        "42c303fdb9"
+      ],
+      "alias": "eBay",
+      "entity_id": "issuer:EBAY",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "d8bc1d1724",
+        "06c4bb81e1"
+      ],
+      "alias": "The Sherwin-Williams Company",
+      "entity_id": "issuer:SHW",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "8d09ca81b8",
+        "a8beb97024"
+      ],
+      "alias": "P&G",
+      "entity_id": "issuer:PG",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "4c15308db8",
+        "b3ce2e2b57"
+      ],
+      "alias": "Sempra",
+      "entity_id": "issuer:SRE",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "eeff64975f",
+        "8fadba48a2"
+      ],
+      "alias": "TI",
+      "entity_id": "issuer:TXN",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "33f75a642e",
+        "f5266da574"
+      ],
+      "alias": "Micron Technology",
+      "entity_id": "issuer:MU",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "726360f3e4",
+        "9ac3ac07e2"
+      ],
+      "alias": "Steel Dynamics",
+      "entity_id": "issuer:STLD",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "c13a7cdb51",
+        "a818bc76bc"
+      ],
+      "alias": "Target",
+      "entity_id": "issuer:TGT",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "51a9df4f6c"
+      ],
+      "alias": "ConocoPhillips",
+      "entity_id": "issuer:COP",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "2d4cd07176",
+        "a241a14741"
+      ],
+      "alias": "Lilly",
+      "entity_id": "issuer:LLY",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "8e7a66beb4",
+        "ac863883b6"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "0cc863a6f9",
+        "f3574edf00"
+      ],
+      "alias": "Oracle",
+      "entity_id": "issuer:ORCL",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "36c4f702ed",
+        "42131f3822"
+      ],
+      "alias": "3M",
+      "entity_id": "issuer:MMM",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "ddb4c28a53",
+        "2619fd4104"
+      ],
+      "alias": "IBM",
+      "entity_id": "issuer:IBM",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "e06bc60d1c",
+        "087d597e57"
+      ],
+      "alias": "Goldman Sachs",
+      "entity_id": "issuer:GS",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "92ec424499",
+        "f05fb64583"
+      ],
+      "alias": "Dominion Energy",
+      "entity_id": "issuer:D",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "7a2e91ef9f",
+        "65ed3f90c2"
+      ],
+      "alias": "General Dynamics",
+      "entity_id": "issuer:GD",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "665f7a781a",
+        "2abd404aa2"
+      ],
+      "alias": "Deere",
+      "entity_id": "issuer:DE",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "59d5dd2652"
+      ],
+      "alias": "Thermo Fisher Scientific",
+      "entity_id": "issuer:TMO",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "9153017953"
+      ],
+      "alias": "Lockheed Martin",
+      "entity_id": "issuer:LMT",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "cf043b2a5a",
+        "33474f6431",
+        "a1c3a190df"
+      ],
+      "alias": "CME Group",
+      "entity_id": "issuer:CME",
+      "event_type": "earnings"
+    },
+    {
+      "prefixes": [
+        "6604025f6c"
+      ],
+      "alias": "Target",
+      "entity_id": "issuer:TGT",
+      "event_type": "management_change",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "120893569e"
+      ],
+      "alias": "IBM",
+      "entity_id": "issuer:IBM",
+      "event_type": "product_launch",
+      "fields": {
+        "affected_products": [
+          "IBM Bob"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "920a71a53d"
+      ],
+      "alias": "Cisco",
+      "entity_id": "issuer:CSCO",
+      "event_type": "product_launch"
+    },
+    {
+      "prefixes": [
+        "6a5b278abd"
+      ],
+      "alias": "S&P Global",
+      "entity_id": "issuer:SPGI",
+      "event_type": "acquisition",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "b0bc9d1c1f"
+      ],
+      "alias": "Honeywell Technologies",
+      "entity_id": "issuer:HON",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "ae03c329e8"
+      ],
+      "alias": "AT&T",
+      "entity_id": "issuer:T",
+      "aliases": {
+        "Global Infrastructure Partners": "external:global_infrastructure_partners",
+        "CPP Investments": "external:cpp_investments"
+      },
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "0d19f7445e"
+      ],
+      "alias": "SLB",
+      "entity_id": "issuer:SLB",
+      "aliases": {
+        "Shell": "external:shell"
+      },
+      "event_type": "other",
+      "event_status": "announced_plan",
+      "quote": "SLB (NYSE: SLB) signed a strategic collaboration agreement with Shell to develop digital and AI solutions"
+    },
+    {
+      "prefixes": [
+        "ae4c43f036"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "aliases": {
+        "Dr. Falk Pharma GmbH": "external:dr_falk_pharma"
+      },
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "MK-8690"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "3eaa477fc3"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "other",
+      "event_status": "announced_plan"
+    },
+    {
+      "prefixes": [
+        "c1fba2c086"
+      ],
+      "alias": "Thermo Fisher Scientific",
+      "entity_id": "issuer:TMO",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "33ed5ed51b"
+      ],
+      "alias": "Micron",
+      "entity_id": "issuer:MU",
+      "event_type": "other"
+    },
+    {
+      "prefixes": [
+        "541e0f0d81"
+      ],
+      "alias": "Deere",
+      "entity_id": "issuer:DE",
+      "event_type": "regulation"
+    },
+    {
+      "prefixes": [
+        "749b5b3eee"
+      ],
+      "alias": "AMGEN",
+      "entity_id": "issuer:AMGN",
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "TEPEZZA®"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "7f73d28ef8"
+      ],
+      "alias": "AMGEN",
+      "entity_id": "issuer:AMGN",
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "DAZODALIBEP"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "f0f6bc8787"
+      ],
+      "alias": "Merck",
+      "entity_id": "issuer:MRK",
+      "event_type": "other",
+      "fields": {
+        "affected_products": [
+          "Doravirine/Islatravir"
+        ]
+      }
+    },
+    {
+      "prefixes": [
+        "95e3cb9c04",
+        "24a9416a32"
+      ],
+      "alias": "Goldman Sachs",
+      "entity_id": "issuer:GS",
+      "event_type": "management_change"
+    },
+    {
+      "prefixes": [
+        "6cb384978b"
+      ],
+      "alias": "Deere",
+      "entity_id": "issuer:DE",
+      "event_type": "other"
+    }
+  ],
+  "extra_facts": [
+    {
+      "prefix": "4176a35625",
+      "task": "C",
+      "quote": "Prologis, Inc. (NYSE: PLD) today announced the following results for the quarter ended March 31, 2026: Net earnings per diluted share was $1.05",
+      "fields": {
+        "company": "Prologis",
+        "metric": "EPS",
+        "statement_type": "reported_actual",
+        "value": 1.05,
+        "currency": "$",
+        "fiscal_period_end": "2026-03-31",
+        "fiscal_period_label": "quarter"
+      },
+      "note": "Net earnings per diluted share, not Core FFO of 1.50 or FFO excluding promote income of 1.52."
+    },
+    {
+      "prefix": "96f73ff08f",
+      "task": "C",
+      "quote": "Lowe's Companies, Inc. (NYSE: LOW) today reported net earnings of $1.6 billion and diluted earnings per share (EPS) of $2.90",
+      "fields": {
+        "company": "Lowe's",
+        "metric": "EPS",
+        "statement_type": "reported_actual",
+        "value": 2.9,
+        "currency": "$"
+      },
+      "note": "Reported diluted EPS, not adjusted 3.03. The short quote does not contain the fiscal end or quarter label; both remain null."
+    },
+    {
+      "prefix": "e129e02a21",
+      "task": "C",
+      "quote": "RTX (NYSE: RTX) reports first quarter 2026 results. First quarter 2026 Sales of $22.1 billion",
+      "fields": {
+        "company": "RTX",
+        "metric": "revenue",
+        "statement_type": "reported_actual",
+        "value": 22.1,
+        "currency": "$",
+        "unit_scale": "billion",
+        "fiscal_period_label": "first quarter 2026"
+      }
+    },
+    {
+      "prefix": "9153017953",
+      "task": "C",
+      "quote": "Lockheed Martin Corporation [NYSE: LMT] today reported first quarter 2026 sales of $18.0 billion",
+      "fields": {
+        "company": "Lockheed Martin",
+        "metric": "revenue",
+        "statement_type": "reported_actual",
+        "value": 18,
+        "currency": "$",
+        "unit_scale": "billion",
+        "fiscal_period_label": "first quarter 2026"
+      }
+    },
+    {
+      "prefix": "51a9df4f6c",
+      "task": "C",
+      "quote": "ConocoPhillips (NYSE: COP) today reported fourth-quarter 2025 earnings of $1.4 billion, or $1.17 per share",
+      "fields": {
+        "company": "ConocoPhillips",
+        "metric": "EPS",
+        "statement_type": "reported_actual",
+        "value": 1.17,
+        "currency": "$",
+        "fiscal_period_label": "fourth-quarter 2025"
+      },
+      "note": "Reported EPS, not adjusted EPS of 1.02; net income of 1.4 billion is not the EPS value."
+    },
+    {
+      "prefix": "e06bc60d1c",
+      "task": "C",
+      "quote": "Goldman Sachs Reports 2026 Second Quarter Earnings Per Common Share of $20.98",
+      "fields": {
+        "company": "Goldman Sachs",
+        "metric": "EPS",
+        "statement_type": "reported_actual",
+        "value": 20.98,
+        "currency": "$",
+        "fiscal_period_label": "2026 Second Quarter"
+      }
+    },
+    {
+      "prefix": "087d597e57",
+      "task": "C",
+      "quote": "Goldman Sachs Reports 2026 Third Quarter Earnings Per Common Share of $17.01",
+      "fields": {
+        "company": "Goldman Sachs",
+        "metric": "EPS",
+        "statement_type": "reported_actual",
+        "value": 17.01,
+        "currency": "$",
+        "fiscal_period_label": "2026 Third Quarter"
+      }
+    },
+    {
+      "prefix": "f3574edf00",
+      "task": "C",
+      "quote": "Oracle Corporation (NYSE: ORCL) today announced Q1 FY27 results with strong revenue growth. Total quarterly revenues increased 30% to $19.3 billion",
+      "fields": {
+        "company": "Oracle",
+        "metric": "revenue",
+        "statement_type": "reported_actual",
+        "value": 19.3,
+        "currency": "$",
+        "unit_scale": "billion",
+        "fiscal_period_label": "Q1 FY27"
+      },
+      "note": "Total quarterly revenue, not cloud infrastructure alone, RPO, or full-year revenue. Fiscal end is not inferred from Q1 FY27. The short quote does not explicitly identify a year-on-year comparison, so growth_rate_yoy stays null."
+    },
+    {
+      "prefix": "7224a585f5",
+      "task": "C",
+      "quote": "Steel Dynamics, Inc. (NASDAQ/GS: STLD) today provided fourth quarter 2025 earnings guidance in the range of $1.65 to $1.69 per diluted share",
+      "fields": {
+        "company": "Steel Dynamics",
+        "metric": "EPS",
+        "statement_type": "management_guidance",
+        "lower_bound": 1.65,
+        "upper_bound": 1.69,
+        "currency": "$",
+        "fiscal_period_label": "fourth quarter 2025"
+      }
+    },
+    {
+      "prefix": "c605199089",
+      "task": "C",
+      "quote": "Steel Dynamics, Inc. (NASDAQ/GS: STLD) today provided first quarter 2026 earnings guidance in the range of $2.73 to $2.77 per diluted share",
+      "fields": {
+        "company": "Steel Dynamics",
+        "metric": "EPS",
+        "statement_type": "management_guidance",
+        "lower_bound": 2.73,
+        "upper_bound": 2.77,
+        "currency": "$",
+        "fiscal_period_label": "first quarter 2026"
+      }
+    },
+    {
+      "prefix": "fa9685f3e1",
+      "task": "C",
+      "quote": "Steel Dynamics, Inc. (NASDAQ/GS: STLD) today provided second quarter 2026 earnings guidance in the range of $3.51 to $3.55 per diluted share",
+      "fields": {
+        "company": "Steel Dynamics",
+        "metric": "EPS",
+        "statement_type": "management_guidance",
+        "lower_bound": 3.51,
+        "upper_bound": 3.55,
+        "currency": "$",
+        "fiscal_period_label": "second quarter 2026"
+      }
+    },
+    {
+      "prefix": "26b2b84ea0",
+      "task": "C",
+      "quote": "Steel Dynamics, Inc. (NASDAQ/GS: STLD) today provided third quarter 2026 earnings guidance in the range of $5.34 to $5.38 per diluted share",
+      "fields": {
+        "company": "Steel Dynamics",
+        "metric": "EPS",
+        "statement_type": "management_guidance",
+        "lower_bound": 5.34,
+        "upper_bound": 5.38,
+        "currency": "$",
+        "fiscal_period_label": "third quarter 2026"
+      }
+    },
+    {
+      "prefix": "ae03c329e8",
+      "task": "A",
+      "quote": "AT&T, Global Infrastructure Partners, and CPP Investments to Form New Fiber Joint Venture",
+      "fields": {
+        "source_company": "AT&T",
+        "related_entity": "Global Infrastructure Partners",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "planned"
+      },
+      "note": "Closing expected in first half of 2027, not a currently completed JV transaction."
+    },
+    {
+      "prefix": "ae03c329e8",
+      "task": "A",
+      "quote": "AT&T, Global Infrastructure Partners, and CPP Investments to Form New Fiber Joint Venture",
+      "fields": {
+        "source_company": "AT&T",
+        "related_entity": "CPP Investments",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "planned"
+      }
+    },
+    {
+      "prefix": "0d19f7445e",
+      "task": "A",
+      "quote": "SLB (NYSE: SLB) signed a strategic collaboration agreement with Shell to develop digital and AI solutions",
+      "fields": {
+        "source_company": "SLB",
+        "related_entity": "Shell",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "planned"
+      }
+    },
+    {
+      "prefix": "ae4c43f036",
+      "task": "A",
+      "quote": "Dr. Falk Pharma GmbH (Falk) to discontinue an existing contract concerning co-development and co-commercialization rights in certain territories for MK-8690 (formerly PRA-052), and for Merck",
+      "fields": {
+        "source_company": "Merck",
+        "related_entity": "Dr. Falk Pharma GmbH",
+        "relation_type": "partner",
+        "certainty": "confirmed",
+        "effective_status": "terminated"
+      },
+      "note": "Body states Merck, through Prometheus BioSciences, agreed to discontinue the co-development/co-commercialization contract; not a new active partnership."
+    }
+  ],
+  "publication_reviews": [],
+  "title_reviews": [],
+  "excluded_reviews": [
+    {
+      "prefix": "0f6572072a",
+      "reason": "Same original Merck/Gilead June 8, 2026 Phase 3 release already admitted under a different URL. Existing source and event retained; no second article/event counted."
+    },
+    {
+      "prefix": "c4aa0f7697",
+      "reason": "Visible publication July 1, 2026 conflicts with announcement dateline September 3, 2026. Held rather than choosing the earlier date."
+    },
+    {
+      "prefix": "5ecf519a57",
+      "reason": "Syndicated mirror of P&G Q3 FY2026 release; original issuer source 8d09ca81b8 selected instead."
+    },
+    {
+      "prefix": "602cb63ef9",
+      "reason": "Syndicated mirror of P&G Q4/FY2026 release; original issuer source a8beb97024 selected instead."
+    },
+    {
+      "prefix": "e42b435c2c",
+      "reason": "Secondary results summary duplicates the event in original issuer release 59d5dd2652; not counted as another event."
+    },
+    {
+      "prefix": "ad11d6a2b1",
+      "reason": "Alternate URL of the same CVS Q3 2025 release; no second copy admitted in this lot."
+    },
+    {
+      "prefix": "24e52a907f",
+      "reason": "Delta Air Lines results proposed for AXP by the AI route; no verified American Express attribution supplied."
+    },
+    {
+      "prefix": "7ec520264f",
+      "reason": "Inherited hold: revised successful-launch heading reflects February 12 update, not February 10 publication."
+    },
+    {
+      "prefix": "bc2775251f",
+      "reason": "Inherited hold: fund-name mention does not prove a direct BlackRock commercial relationship."
+    }
+  ],
+  "source_qualification_notes": [
+    {
+      "url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/angiographic-catheter-recall-boston-scientific-removes-imager-ii-angiographic-catheters",
+      "retained_article_day_role": "Inherited Class I update on 2026-09-25, not earliest alert on 2026-08-28",
+      "historical_content_backfill_permitted": false
+    },
+    {
+      "url": "https://www.nbcuniversal.com/article/nbcuniversals-peacock-be-first-streamer-integrate-dolbys-full-suite-premium-picture-and-sound",
+      "retained_article_day_role": "Previously held: metadata and visible heading disagree; not reintroduced",
+      "historical_content_backfill_permitted": false
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-arianespace-first-mission-satellites",
+      "retained_article_day_role": "Held: successful-launch headline reflects explicit 2026-02-12 update, not original 2026-02-10 publication",
+      "historical_content_backfill_permitted": false
+    },
+    {
+      "url": "https://blogs.cisco.com/news/cisco-announces-intent-to-acquire-widefield-security",
+      "retained_article_day_role": "Original acquisition-intent heading only; explicit 2026-07-31 completion update not attributed to 2026-06-18 announcement",
+      "historical_content_backfill_permitted": false
+    },
+    {
+      "url": "https://www.goldmansachs.com/pressroom/press-releases/2026/dinesh-keswani-joins-gs-as-co-head-of-core-engineering",
+      "retained_article_day_role": "Held: visible publication 2026-07-01 conflicts with body announcement dateline 2026-09-03",
+      "historical_content_backfill_permitted": false
+    }
+  ]
+}
